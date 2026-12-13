@@ -66,7 +66,7 @@ Confidence tags:
 
 Slang decays within months and trend windows can close within 24 hours. Whenever the current date is **more than ~3 months past `2026-12-13` (after `2027-03-13`)**, or before adopting any `[V]` or unfamiliar meme:
 
-1. **Origin & Safety Check First (Anti-Toxicity Rule):** Check **Know Your Meme** (`knowyourmeme.com`) for origin before adopting a rising meme. Viral formats can hide toxic roots (e.g., *O Algo Keys* concealing a coded 4chan "KYS" caricature). If origin is unclear or hateful, skip it.
+1. **Origin & Safety Check First (Anti-Toxicity Rule):** Check **Know Your Meme** (`knowyourmeme.com`) for origin before adopting a rising meme. Viral formats can hide toxic roots (e.g., *O Algo Keys* concealing a coded self-harm caricature). If origin is unclear or hateful, skip it.
 2. **Staleness Check:** Verify active usage and whether a trend has hit backlash/saturation via:
    - **Global:** Reddit (`r/OutOfTheLoop`, `r/GenZ`), Know Your Meme, Later/SocialBee IG logs, ATProto/Bluesky discourse.
    - **Indonesia:** Antara News, Popbela, Hipwee, Katadata, IDN Times, or active Indonesian X/Threads usage.

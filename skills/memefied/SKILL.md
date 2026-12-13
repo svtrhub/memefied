@@ -12,7 +12,7 @@ compatibility: >-
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.2.0"
+  version: "1.2.1"
   snapshot_date: "2026-12-13"
 ---
 
@@ -86,7 +86,7 @@ Every deliverable is divided into two strict zones. Never blur them:
 
 ## 6. Meme Index (No-Shell Fallback)
 
-URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-{tier}/{id}.jpg`
+URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/{id}.jpg`
 
 ### Classic (53 — default `/memefied`)
 
@@ -144,18 +144,4 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `underwater-deep-learning` (en, inline-only) — pun, nerd, study, deadpan | "DEEP LEARNING"
 - `yellow-man-son-crying` (en) — dying-laughing, disbelief, comedic-despair, overwhelmed | "Son 😭"
 
-### Unhinged (13 — `/memefied --unhinged` only)
-
-- `anime-oh-my-fucking-god-bro` (en) — frustration, exasperation, meltdown, unhinged | "OH MY FUCKING GOD BRO"
-- `cartoon-buat-baik-dibalas-kontol` (id) — betrayal, frustration, unhinged-rant, irony | "Buat baik dibalas kontol"
-- `cat-nerd-belajar-goblok` (id) — roast, study-nag, blunt, nerd | "BELAJAR goblok"
-- `cat-okeee-hidden-profanity` (id) — passive-aggressive, frustration, malicious-compliance, unhinged | "OKEEE (over KONTOL)"
-- `cat-pepek` (id) — deadpan, absurd, unhinged, blunt | "pepek"
-- `cow-wah-singentot` (id) — betrayal, outrage, callout, unhinged | "WAH SINGENTOT"
-- `jokowi-tinju-dibalas-tinju` (id) — retaliation, defiance, banter, unhinged | "TINJU DIBALAS TINJU"
-- `knuckles-kocak-profanity` (id, inline-only) — mockery, absurd, laughing, unhinged | "kocak kontol cicak"
-- `prabowo-udah-nyawitnya` (id) — satire, deadpan, teasing, unhinged | "Udah nyawit nya?"
-- `prabowo-woy-gwe-ikut` (id) — joining-in, intrusion, banter, unhinged | "WOY GWE IKUT"
-- `sonic-jualan-pentol-profanity` (id) — roast, pantun, frustration, unhinged | "Liat ayam jualan pentol LO KONTOL"
-- `sonic-sabar-hidden-profanity` (id) — barely-suppressed-rage, frustration, patience-tested, unhinged | "SABAR (over KONTOL)"
-- `sonic-sok-tau-profanity` (id) — callout, roast, frustration, unhinged | "SOK TAU KONTOL"
+> **Unhinged tier (`meme-approved/meme-unhinged/`):** Accessed locally via `node scripts/select-meme.mjs --unhinged` (or `assets/manifest.json`) and omitted from this inline index.

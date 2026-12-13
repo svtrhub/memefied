@@ -11,7 +11,7 @@ List all files in `assets/meme-pending/` excluding `.gitkeep`. If empty, tell th
 
 ### Step 2: Visually Inspect Every Pending Image
 Call `read_file` on **each** image in `assets/meme-pending/` and check:
-1. **Readable text & hidden overlays:** Is there profanity or offensive text pasted behind/under another word (e.g., `"SABAR"` over `"KONTOL"`)?
+1. **Readable text & hidden overlays:** Is there profanity or offensive text pasted behind/under another word (e.g., a polite word pasted over explicit profanity)?
 2. **Format & language:** `reaction_frame` (captionless) vs `macro_template` (embedded caption); `textless`, `en`, `id`, or `id-en`.
 3. **Safety & origin check (`origin_checked`):**
    - Check for political figures (`political: true`), explicit/mild profanity (`profanity: "mild" | "explicit"`), watermarks, or toxic/coded roots (verify unfamiliar templates on Know Your Meme before approving).
