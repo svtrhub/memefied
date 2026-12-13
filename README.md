@@ -2,7 +2,7 @@
 
 **your project got boring? memefied your babiezz**
 
-Your docs read like an HR handbook from 2009. Your slide deck put three people to sleep before slide four. Drop `skills/memefied` into your AI agent to get deadpan Gen Z prose and 66 curated memes on jsDelivr CDN, while your code, formulas, citations, and data tables stay untouched.
+Your docs read like an HR handbook from 2009. Your slide deck put three people to sleep before slide four. Drop [skills/memefied/SKILL.md](skills/memefied/SKILL.md) into your AI agent to get deadpan Gen Z prose and 66 curated memes on jsDelivr CDN, while your code, formulas, citations, and data tables stay untouched.
 
 <img src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-mwehehehe.jpg" alt="Close-up of a squinting cream cat sticking out the tip of its pink tongue in a mischievous grin" width="240" />
 
@@ -50,6 +50,10 @@ npx skills add svtrhub/memefied
 ### Claude Code / Cursor / Codex
 
 Copy `skills/memefied/` into `.claude/skills/memefied/` (or your agent's skills folder).
+
+### Web Agents (Gemini / ChatGPT / Claude)
+
+Paste or link [skills/memefied/SKILL.md](skills/memefied/SKILL.md). All 66 meme IDs and CDN URLs live inside that single file.
 
 ---
 

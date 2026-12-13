@@ -12,7 +12,7 @@ compatibility: >-
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.1.0"
+  version: "1.2.0"
   snapshot_date: "2026-12-13"
 ---
 
@@ -62,14 +62,14 @@ Every deliverable is divided into two strict zones. Never blur them:
 
 ## 4. Meme Selection & Embedding Protocol
 
-1. **Pick by emotion and context, not keyword.** Run the selector script (or read `assets/manifest.json` directly if shell execution is unavailable):
+1. **Pick by emotion and context, not keyword.** With shell access, run the selector script; without shell access (web agents), pick directly from **Section 6: Meme Index** below:
    ```bash
    node scripts/select-meme.mjs --emotion skepticism,deadpan --lang en --limit 5
    # Add --unhinged ONLY when /memefied --unhinged is active:
    node scripts/select-meme.mjs --emotion frustration --lang id --unhinged --limit 5
    ```
 2. **Prefer captionless `reaction_frame`s** when surrounding copy already carries the wit; use `macro_template`s when the image caption completes the beat.
-3. **Embed via jsDelivr CDN URLs only** (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`). Never reference local filesystem paths or Google Drive links in deliverables.
+3. **Embed via jsDelivr CDN URLs only** (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`). Never reference local filesystem paths, Google Drive links, or emit `[Meme: ...]` / `[Insert meme]` placeholder text—either embed a verified jsDelivr URL from Section 6 or omit the meme.
 4. **Enforce anti-slop placement, timing, and sizing:**
    - **Bare memes only—zero side-context:** Embed the image alone (`![](...)` or bare `<img />`). Never wrap memes in side-by-side commentary cards, dashed boxes, `CATEGORY // TAG` pill headers, or explanatory blurbs next to or below the image. If a meme needs surrounding commentary to land, pick another meme or skip it.
    - **Setup → Bare Reaction → Silence:** Let the existing heading, formula, or punchy bullet serve as the setup; drop the bare meme right after the exact line it reacts to, then move on.
@@ -83,3 +83,79 @@ Every deliverable is divided into two strict zones. Never blur them:
 - **Perishable `[E]`/`[A]`/`[V]` slang lexicon & 3-month verification rules:** [references/slang-lexicon.md](references/slang-lexicon.md)
 - **Markdown/Docs, PDF, Slides, Landing Page & Web App embedding rules:** [references/deliverable-guides.md](references/deliverable-guides.md)
 - **Triaging & approving new memes from `assets/meme-pending/`:** [references/curate-memes.md](references/curate-memes.md)
+
+## 6. Meme Index (No-Shell Fallback)
+
+URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-{tier}/{id}.jpg`
+
+### Classic (53 — default `/memefied`)
+
+- `aku-unair` (id) — pride, hype, campus-flex, ironic-flex | "AKU UNAIR"
+- `anime-exasperated-facepalm` (textless) — exasperation, cooked, disbelief, despair
+- `barbie-screaming-phone-brainrot` (textless) — unhinged-joy, cackling, chaotic, overwhelmed
+- `bed-of-nails-beban-akademik` (id) — burnout, stress, pain, campus | "tidur dengan beban akademik"
+- `blob-brainrot-colorful` (textless) — chaotic, euphoria, brainrot, sensory-overload
+- `cat-explosion-time-to-lock-in` (en) — focus, determination, crunch, locked-in | "time to lock in."
+- `cat-gacor-shaka` (textless) — win, approval, hype, gacor
+- `cat-ingpo-diterima` (id, inline-only) — acknowledgment, approval, chill, agreement | "INGPO DITERIMA"
+- `cat-is-this-ragebait` (en) — skepticism, suspicion, disbelief, deadpan | "is this ragebait?"
+- `cat-let-me-think` (en) — thinking, curiosity, pondering, analysis | "Let me think"
+- `cat-mewing` (textless) — aura, smug, locked-in, playful
+- `cat-mwehehehe` (textless) — mischief, cheeky, gleeful, playful
+- `cat-nerd-glasses-1` (textless) — nerd, ackchyually, pedantic, explanatory
+- `cat-nerd-glasses-2` (textless) — nerd, ackchyually, pedantic, explanatory
+- `cat-sorry-praying` (textless) — apology, pleading, humility, caveat
+- `cat-thinking-chin-paw` (textless) — thinking, curiosity, pondering, skepticism
+- `chill-dog-sunset` (textless) — peace, acceptance, unbothered, relief
+- `classroom-sekedar-informasi` (id) — announcement, deadpan, mock-formal, fyi | "sekedar informasi"
+- `crow-an-iq-too-high` (en) — clever, ironic-genius, smug, nerd | "AN IQ TOO HIGH?"
+- `crying-glowing-paper-peak` (textless) — awe, masterpiece, moved, peak
+- `gauge-truth-lie` (en) — skepticism, cap, callout, irony | "TRUTH / LIE"
+- `hamster-brainrot-unicorn` (textless) — delulu, whimsy, joy, optimism
+- `hamster-sip-sya-catat` (id) — noted, diligent, playful, takeaways | "SIP SYA CATAT"
+- `ipk-lu-gimana-aman` (id) — teasing, campus-dread, self-deprecation, nervous | "IPK LU GIMANA aman?"
+- `jarvis-balas-semester-depan` (id) — determination, copium, comeback, campus | "Jarvis, kita balas semester depan"
+- `jcole-hold-up` (textless) — pause, curiosity, let-him-cook, skepticism
+- `kevin-hart-yth-kesuksesan` (id) — mock-formal, manifesting, ambition, ready | "Yth. Kesuksesan Ditunggu kehadirannya, saya sudah siap."
+- `leclerc-ekspektasinya-tolong-dijaga` (id) — caution, realism, deadpan, caveat | "ekspektasinya tolong dijaga"
+- `lego-bukankah-ini-my` (id-en) — admiration, awe, excitement, crush | "BUKANKAH INI... MY..."
+- `mail-kebal-when-yah` (id-en) — tired, melodrama, burnout, relatable-pain | "KEBAL WHEN YAH"
+- `monkey-mischievous-wink` (textless) — mischief, scheming, playful, smug
+- `monkey-verifikasi-berhasil` (id) — approval, passed, auth, deadpan | "VERIFIKASI BERHASIL"
+- `nerd-owalah-iya-paham` (id) — realization, understanding, nerd, ironic-nod | "OWALAH IYA PAHAM PAHAM"
+- `patrick-drooling-dumb` (textless) — confusion, brain-melt, 404-coded, overwhelmed
+- `patrick-monk-peak` (en) — praise, awe, masterpiece, deadpan | "Peak."
+- `patrick-water-jug-dumb` (textless) — clueless, brain-empty, 404-coded, goofy
+- `physics-banyak-gaya` (id) — teasing, pun, receh, skepticism | "banyak gaya"
+- `shannon-sharpe-suit-welcome` (textless) — confidence, ready, welcome, smug
+- `shaq-semester-aint-done` (en) — burnout, exhaustion, timeout, deadpan | "the semester ain't done but i am"
+- `skeleton-duh-gusti` (id, inline-only) — exasperation, drama, despair, tired | "DUH GUSTI 😭"
+- `smiley-cihuyyy` (id) — celebration, relief, playful-win, hype | "CIHUYYY"
+- `sonic-singkat-ajh` (id) — irony, tldr, verbose, self-aware | "SINGKAT AJH"
+- `spongebob-reading-long-script` (textless) — deadpan, exhaustion, overwhelmed, unimpressed
+- `squid-game-cheering` (textless) — celebration, victory, team-win, relief
+- `squidward-kelas-king` (id-en) — praise, classy, smug, respect | "KELAS KING 👑"
+- `streamers-feels-the-aura` (en) — aura, awe, hype, dramatic | "*FEELS THE AURA*"
+- `subway-magnifying-glass-peak` (textless) — discovery, gem, praise, curiosity
+- `tai-lung-shocked-mild` (textless) — shock, disbelief, concern, debugging
+- `tai-lung-shocked-panic` (textless) — panic, horror, meltdown, debugging
+- `thousand-yard-stare-war` (textless) — shellshocked, exhaustion, dread, traumatized-by-code
+- `umbrella-wo-ya-boleh-wong-ditawari` (id) — eager, yes, opportunistic, playful | "WO YA BOLEH WONG DITAWARI"
+- `underwater-deep-learning` (en, inline-only) — pun, nerd, study, deadpan | "DEEP LEARNING"
+- `yellow-man-son-crying` (en) — dying-laughing, disbelief, comedic-despair, overwhelmed | "Son 😭"
+
+### Unhinged (13 — `/memefied --unhinged` only)
+
+- `anime-oh-my-fucking-god-bro` (en) — frustration, exasperation, meltdown, unhinged | "OH MY FUCKING GOD BRO"
+- `cartoon-buat-baik-dibalas-kontol` (id) — betrayal, frustration, unhinged-rant, irony | "Buat baik dibalas kontol"
+- `cat-nerd-belajar-goblok` (id) — roast, study-nag, blunt, nerd | "BELAJAR goblok"
+- `cat-okeee-hidden-profanity` (id) — passive-aggressive, frustration, malicious-compliance, unhinged | "OKEEE (over KONTOL)"
+- `cat-pepek` (id) — deadpan, absurd, unhinged, blunt | "pepek"
+- `cow-wah-singentot` (id) — betrayal, outrage, callout, unhinged | "WAH SINGENTOT"
+- `jokowi-tinju-dibalas-tinju` (id) — retaliation, defiance, banter, unhinged | "TINJU DIBALAS TINJU"
+- `knuckles-kocak-profanity` (id, inline-only) — mockery, absurd, laughing, unhinged | "kocak kontol cicak"
+- `prabowo-udah-nyawitnya` (id) — satire, deadpan, teasing, unhinged | "Udah nyawit nya?"
+- `prabowo-woy-gwe-ikut` (id) — joining-in, intrusion, banter, unhinged | "WOY GWE IKUT"
+- `sonic-jualan-pentol-profanity` (id) — roast, pantun, frustration, unhinged | "Liat ayam jualan pentol LO KONTOL"
+- `sonic-sabar-hidden-profanity` (id) — barely-suppressed-rage, frustration, patience-tested, unhinged | "SABAR (over KONTOL)"
+- `sonic-sok-tau-profanity` (id) — callout, roast, frustration, unhinged | "SOK TAU KONTOL"
