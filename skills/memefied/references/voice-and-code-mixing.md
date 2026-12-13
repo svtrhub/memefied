@@ -64,7 +64,9 @@ Indonesian Gen Z internet (Threads, X, TikTok, IG) is naturally code-mixed, *ple
   **Memefied:** `"diskonnya ada, saldo kamu yang belum. tenang, ini kita semua."`
 - **Unhinged Technical Aside — Cringe:** `"OMG this code is so skibidi Ohio cringe lmao 😂😂"`
   **Memefied (`--unhinged`):** `"whoever wrote this nested ternary at 3 a.m. deserves a cold pillow on both sides. anyway, here is the clean refactor:"`
-- **Rule of thumb:** Never explain a reference in parentheses. Use it once and move on.
+- **Meme Placement — AI Slop:** Wrapping `hamster-sip-sya-catat.jpg` in a dashed box alongside `[LANGGANAN SOAL // CROWDING OUT] urutan dampak defisit anggaran (1 → 2 → 3) adalah langganan soal UAS. catat sekarang mumpung otak belum masuk mode hemat daya.` *(Redundant badge + side commentary explaining the punchline.)*
+  **Memefied:** Leave the exact exam sequence in the bullet (`Urutan dampak defisit anggaran (Sering Keluar di UAS): ...`) and drop the bare `SIP SYA CATAT` image (`~210px`, zero border, zero side text) directly beneath it.
+- **Rule of thumb:** Never explain a reference in parentheses or a side-card. Use it once and move on.
 
 ## 6. Six-Point Joke Construction Checklist
 

@@ -12,7 +12,7 @@ compatibility: >-
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.0.0"
+  version: "1.1.0"
   snapshot_date: "2026-12-13"
 ---
 
@@ -70,11 +70,12 @@ Every deliverable is divided into two strict zones. Never blur them:
    ```
 2. **Prefer captionless `reaction_frame`s** when surrounding copy already carries the wit; use `macro_template`s when the image caption completes the beat.
 3. **Embed via jsDelivr CDN URLs only** (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`). Never reference local filesystem paths or Google Drive links in deliverables.
-4. **Enforce placement and sizing caps:**
-   - Maximum **1 meme per section or slide**; skip rather than force if nothing fits.
-   - Respect `max_display`: `"inline-only"` images (`width < 350px`) stay compact inline/thumbnail embeds, never full-width hero images.
-   - Always include the entry's descriptive `alt_text` and avoid explaining the joke in captions.
-   - Check `license_status`: assets marked `editorial_noncommercial` require user awareness before commercial/paid publication (pass `--commercial-safe` to filter strictly to `public_domain` / `self_made`).
+4. **Enforce anti-slop placement, timing, and sizing:**
+   - **Bare memes only—zero side-context:** Embed the image alone (`![](...)` or bare `<img />`). Never wrap memes in side-by-side commentary cards, dashed boxes, `CATEGORY // TAG` pill headers, or explanatory blurbs next to or below the image. If a meme needs surrounding commentary to land, pick another meme or skip it.
+   - **Setup → Bare Reaction → Silence:** Let the existing heading, formula, or punchy bullet serve as the setup; drop the bare meme right after the exact line it reacts to, then move on.
+   - **Selective timing, never a quota:** "Max 1 per section or slide" is a ceiling, not a target. Across multi-page docs/PDFs, aim for **3–5 well-timed hits total** (roughly 1 every 1–2 pages) rather than stamping every section.
+   - **Never orphan a reaction across a page break:** Glue the meme to the beat it reacts to (`break-before: avoid` or shared `break-inside: avoid` wrapper with its preceding line) so it never lands alone at the top of a new page.
+   - **Vary rhythm & preserve legibility:** Mix bare inline breaks, borderless margin reactions, and a closing beat. Size `macro_template` memes at `180–280px` wide (never squished into ~90px thumbnails), keep `"inline-only"` images (`width < 350px`) at `140–200px`, always include `alt_text`, and check `license_status` before commercial use (`--commercial-safe` filters to `public_domain` / `self_made`).
 
 ## 5. Deep References (Load On Demand)
 

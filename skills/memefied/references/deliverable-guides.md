@@ -6,11 +6,19 @@ Load this reference when embedding memes from `assets/manifest.json` into specif
 
 1. **CDN URLs only:** Always embed memes using the entry's `url` field (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`). Never embed local disk paths or Google Drive links.
 2. **Respect `max_display`:**
-   - `"card"` — safe up to standard content width (max ~480–560px in docs/web, or half-slide).
-   - `"inline-only"` (`width < 350px`) — keep compact (`<= 240px` wide) as an inline reaction or corner badge so it never upscales blurrily.
+   - `"card"` / `macro_template` — size at `180–280px` in docs/PDFs (up to `480px` on dedicated reaction slides/web cards) so embedded text stays readable—never squish captioned memes into ~90px thumbnails.
+   - `"inline-only"` (`width < 350px`) — keep compact (`140–200px` wide) as an inline reaction or borderless corner sticker so it never upscales blurrily.
 3. **One meme per section or slide max.** Leave breathing room; skip a slot rather than forcing an average match.
-4. **Always include `alt_text`:** Copy the manifest entry's `alt_text`. Keep visible captions short or omit them completely—never explain the meme.
+4. **Always include `alt_text`:** Copy the manifest entry's `alt_text`. Leave visible captions absent—never explain the meme.
 5. **Commercial license check:** Most pop-culture entries carry `license_status: "editorial_noncommercial"`. For paid ads, commercial products, or public brand campaigns, run `select-meme.mjs --commercial-safe` or flag the licensing caveat to the user.
+
+### Anti-Slop Placement Rules
+
+1. **No side-context or wrapper widgets:** Never wrap a meme inside a side-by-side `[thumbnail + ALL-CAPS badge + 2-line commentary]` card, dashed box, or callout text that re-summarizes the section above. The image stands bare.
+2. **Setup → Bare Reaction → Move On:** Drop the bare meme immediately after the specific sentence, formula, or bullet it reacts to, and let silence deliver the punchline.
+3. **Pacing over quotas:** In a 5–8 page doc or PDF, **3–5 sharp hits total** beat 8 predictable stamps. Skip sections where a joke feels forced.
+4. **Anti-orphan pagination:** Keep the meme glued to the preceding setup line (`break-before: avoid` and `break-inside: avoid`) so a reaction never detaches onto the top of the next page.
+5. **Varied visual rhythm:** Alternate between bare left/center breaks, borderless floated margin stickers, and a clean closing beat instead of repeating one container template everywhere.
 
 ---
 
@@ -30,14 +38,17 @@ Load this reference when embedding memes from `assets/manifest.json` into specif
 
 ### 2. PDFs & Reports (HTML-to-PDF / Typst / LaTeX / Pandoc)
 - Keep charts, tables, citations, and executive numbers untouched in Protected Zones.
-- Place at most one meme on section divider pages, appendix breaks, or margin callouts.
-- Always set explicit CSS constraints so pagination never splits a meme from its section:
+- Place 3–5 bare memes total across a multi-page report—no side-by-side explainer cards, no pill badges, and no dashed wrapper boxes.
+- Glue each bare `<figure>` to its setup beat using `break-before: avoid; break-inside: avoid;` so reactions never orphan onto the top of the next page:
   ```html
-  <figure style="margin: 1rem 0; break-inside: avoid; text-align: left;">
+  <p style="margin-bottom: 0.4rem;">
+    Urutan dampak defisit anggaran (1 → 2 → 3): menurunkan penawaran dana pinjaman → menaikkan suku bunga → crowding out investasi swasta.
+  </p>
+  <figure style="margin: 0.35rem 0 1rem; break-before: avoid; break-inside: avoid; text-align: left;">
     <img
       src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/hamster-sip-sya-catat.jpg"
       alt="Cartoon hamster furiously jotting notes on a small notepad with bold caption SIP SYA CATAT"
-      style="max-width: 280px; height: auto; border-radius: 6px;"
+      style="width: 210px; height: auto; border-radius: 6px; display: block;"
     />
   </figure>
   ```
