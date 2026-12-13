@@ -4,7 +4,7 @@
 
 Your docs read like an HR handbook from 2009. Your slide deck put three people to sleep before slide four. Drop `skills/memefied` into your AI agent to get deadpan Gen Z prose and 66 curated memes on jsDelivr CDN, while your code, formulas, citations, and data tables stay untouched.
 
-<img src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/spongebob-reading-long-script.jpg" alt="SpongeBob edited with a deadpan wojak face holding and staring at an impossibly long scroll" width="240" />
+<img src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-mwehehehe.jpg" alt="Close-up of a squinting cream cat sticking out the tip of its pink tongue in a mischievous grin" width="240" />
 
 Run it in **Antigravity**, **Claude Code**, **Cursor**, **Codex**, or any agent built on the open [Agent Skills](https://agentskills.io) standard.
 
