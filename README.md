@@ -1,50 +1,70 @@
 # memefied
 
-A portable **Agent Skill** (`skills/memefied`) that gives AI coding and writing agents a witty, self-aware Gen Z / chronically online style—with a curated **66-meme visual library** served over jsDelivr CDN—while keeping technical accuracy, formulas, code, citations, and structure 100% intact.
+**your project got boring? memefied your babiezz**
 
-Works natively in **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and any tool supporting the open [Agent Skills](https://agentskills.io) standard.
+Your docs read like an HR handbook from 2009. Your slide deck put three people to sleep before slide four. Drop `skills/memefied` into your AI agent to get deadpan Gen Z prose and 66 curated memes on jsDelivr CDN, while your code, formulas, citations, and data tables stay untouched.
 
----
+<img src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/spongebob-reading-long-script.jpg" alt="SpongeBob edited with a deadpan wojak face holding and staring at an impossibly long scroll" width="240" />
 
-## Features
-
-- **Technical Firewall:** Separates every deliverable into a **Protected Zone** (formulas, code, metrics, citations, legal/safety disclaimers — 0% overlay) and an **Overlay Zone** (transitions, asides, slide dividers, microcopy, ≤1 meme per section).
-- **Two Clean Modes:**
-  - `/memefied` *(default)* — dry, deadpan internet wit + `meme-approved/meme-classic/` (**53** clean memes).
-  - `/memefied --unhinged` — roasty, exasperated banter aimed at bugs/deadlines + unlocks `meme-approved/meme-unhinged/` (**13** explicit/mild-insult/political-satire memes).
-- **EN + Indonesian (*Campur Kode*) Native:** Grounded in late-2026 research (`docs/research/`) covering structural humor moves, syntax cadence, natural ID–EN code-mixing, and 3-month slang freshness rules.
-- **CDN-First Asset Delivery:** Every meme resolves via `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...` so Markdown, PDFs, Slides, and Web Apps render everywhere with zero local path breaks.
-- **Zero-Dependency Node.js Scripts:** `select-meme.mjs`, `approve-meme.mjs`, and `validate-manifest.mjs` run with Node 18+ out of the box (optional `ffmpeg` for image optimization).
+Run it in **Antigravity**, **Claude Code**, **Cursor**, **Codex**, or any agent built on the open [Agent Skills](https://agentskills.io) standard.
 
 ---
 
-## Installation
+## Under the Hood
 
-### Option 1: `skills` CLI (Cross-Agent)
+### Technical Firewall
+
+Your agent splits each deliverable into two zones:
+
+- **Protected Zone (0% jokes):** code blocks, CLI flags, equations, API contracts, data tables, metrics, citations, and legal or safety disclaimers. Your agent leaves this zone literal and exact.
+- **Overlay Zone:** section openers, transitions, side notes, slide dividers, empty states, and at most one meme per section or slide.
+
+### Two Modes
+
+- **`/memefied` (default):** dry, understated internet prose plus `meme-approved/meme-classic/` (53 clean memes). No profanity, no politics, safe for docs and client decks.
+- **`/memefied --unhinged`:** roasty banter aimed at broken builds, legacy code, and 2 a.m. deadlines, plus `meme-approved/meme-unhinged/` (13 explicit, mild-insult, and political-satire memes). Hard limits stay locked: zero slurs, hate speech, or tragedy jokes.
+
+### Built for EN + Indonesian (*Campur Kode*)
+
+You get global deadpan structure plus Indonesian *campur kode*, *receh* wordplay, and late-2026 *orang ___* framing (`docs/research/`). Your agent embeds memes over `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`, so Markdown, PDFs, Slides, and Web Apps render without dead local paths.
+
+Run three zero-dependency Node.js 18+ scripts out of the box: `select-meme.mjs`, `approve-meme.mjs`, and `validate-manifest.mjs` (add `ffmpeg` if you want `.jpg` compression).
+
+---
+
+## Install
+
+<img src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-explosion-time-to-lock-in.jpg" alt="Tabby cat sitting upright with an intense locked-in stare in front of a huge fiery explosion with caption time to lock in." width="220" />
+
+### `skills` CLI (Cross-Agent)
+
 ```bash
 npx skills add svtrhub/memefied
 ```
 
-### Option 2: Antigravity
-- **Global (all projects):** Copy or symlink `skills/memefied` into `~/.gemini/config/skills/memefied`
-- **Workspace-only:** Copy `skills/memefied` into `.agents/skills/memefied` inside your repository
+### Antigravity
 
-### Option 3: Claude Code / Cursor / Codex
-Copy `skills/memefied/` into `.claude/skills/memefied/` (or your agent's configured skills directory).
+- **Global (all repos):** copy or symlink `skills/memefied` into `~/.gemini/config/skills/memefied`
+- **Single workspace:** copy `skills/memefied` into `.agents/skills/memefied`
+
+### Claude Code / Cursor / Codex
+
+Copy `skills/memefied/` into `.claude/skills/memefied/` (or your agent's skills folder).
 
 ---
 
-## Usage
+## Use It
 
-Invoke the skill in your prompt with either mode:
+Pick your mode in any prompt:
 
-- **Default clean mode:**
+- **Clean mode:**
   > `/memefied` Write a README and onboarding guide for this CLI tool. Keep all CLI flags and benchmark numbers exact.
 - **Unhinged mode:**
-  > `/memefied --unhinged` Turn our sprint retrospective notes into a slide deck (ID–EN mix). Roast the legacy auth bug, keep the latency metrics untouched.
+  > `/memefied --unhinged` Turn our sprint retro into a slide deck in ID-EN mix. Roast the legacy auth bug, leave the latency metrics alone.
 - **Optional modifiers:** `--lang en|id|mix`, `--no-memes`, `--triage`
 
-You can also query the meme library directly:
+Query the vault from your terminal:
+
 ```bash
 node skills/memefied/scripts/select-meme.mjs --emotion skepticism --lang en
 node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --unhinged
@@ -52,7 +72,7 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 
 ---
 
-## Repository Structure
+## Repo Layout
 
 ```text
 ├── docs/research/                         # Field guide & late-2026 meme research reports
@@ -73,22 +93,22 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 
 ---
 
-## Adding New Memes
+## Add Your Own Memes
 
 1. Drop raw images (`.jpg`, `.png`, `.webp`) into `skills/memefied/assets/meme-pending/`.
-2. Tell your agent: **`triage meme-pending`** (follows `references/curate-memes.md` to visually inspect for hidden text/profanity, propose clean kebab-case slugs + tags, and run `approve-meme.mjs` after your confirmation).
+2. Tell your agent `triage meme-pending`. It inspects each image for hidden profanity or watermarks, proposes a clean kebab-case slug and tags, waits for your green light, and runs `approve-meme.mjs`.
 3. Validate and push:
    ```bash
    node skills/memefied/scripts/validate-manifest.mjs
    git add -A && git commit -m "feat(memes): add <slug>" && git push
    ```
-   Once pushed to `main`, new memes go live on jsDelivr automatically.
+   Push to `main` and jsDelivr serves the new `.jpg` within seconds.
 
-External contributors can submit memes via Pull Request or the **Submit a Meme** GitHub Issue form — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Got a reaction image worth keeping? Open a Pull Request or use the **Submit a Meme** issue form. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full checklist.
 
 ---
 
 ## License
 
-- Skill instructions, documentation, and scripts: **MIT License** ([LICENSE](LICENSE)).
-- Curated meme images: Third-party pop-culture/editorial stills carry `license_status: "editorial_noncommercial"` in `manifest.json` (except public-domain works marked `"public_domain"`). Review licensing before paid commercial use.
+- You can reuse the skill instructions, docs, and scripts under the **MIT License** ([LICENSE](LICENSE)).
+- Curated memes carry `license_status: "editorial_noncommercial"` in `manifest.json` (except public-domain art tagged `"public_domain"`). Check clearance before running pop-culture frames in paid campaigns.
