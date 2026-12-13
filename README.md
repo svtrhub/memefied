@@ -65,7 +65,9 @@ Pick your mode in any prompt:
   > `/memefied` Write a README and onboarding guide for this CLI tool. Keep all CLI flags and benchmark numbers exact.
 - **Unhinged mode:**
   > `/memefied --unhinged` Turn our sprint retro into a slide deck in ID-EN mix. Roast the legacy auth bug, leave the latency metrics alone.
-- **Optional modifiers:** `--lang en|id|mix`, `--no-memes`, `--triage`
+- **Rewrite mode:**
+  > `/memefied --rewrite` Rebuild this macroeconomics study PDF in ID-EN mix. Keep every formula, table, and chart exact, rewrite the intros, and place 3 to 5 bare memes with zero page-break orphans.
+- **Optional modifiers:** `--rewrite`, `--lang en|id|mix`, `--no-memes`, `--triage`
 
 Query the vault from your terminal:
 
@@ -85,7 +87,7 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 │   └── ISSUE_TEMPLATE/submit-meme.yml     # Drag-and-drop meme submission form
 └── skills/memefied/
     ├── SKILL.md                           # Core skill instructions & Technical Firewall
-    ├── references/                        # Progressive-disclosure guides (voice, slang, formats, triage)
+    ├── references/                        # Progressive-disclosure guides (voice, slang, formats, rewrite, triage)
     ├── scripts/                           # select-meme.mjs, approve-meme.mjs, validate-manifest.mjs
     └── assets/
         ├── manifest.json                  # CHIME-enhanced metadata index (66 memes)

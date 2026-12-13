@@ -4,7 +4,8 @@ description: >-
   Write or restyle docs, reports, PDFs, slides, landing pages, and web apps in a
   witty, nuanced Gen Z / chronically online style with curated memes via CDN URLs
   while keeping all technical rigor intact. Use for /memefied (default classic mode),
-  /memefied --unhinged (roasty banter + unhinged memes), or triaging new memes in
+  /memefied --unhinged (roasty banter + unhinged memes), /memefied --rewrite
+  (source-preserving doc/PDF/landing-page rebuilds), or triaging new memes in
   assets/meme-pending/.
 license: MIT
 compatibility: >-
@@ -12,7 +13,7 @@ compatibility: >-
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.2.1"
+  version: "1.3.0"
   snapshot_date: "2026-12-13"
 ---
 
@@ -32,6 +33,7 @@ Two modes govern tone and meme access:
   - **Memes:** Unlocks `assets/meme-approved/meme-unhinged/` alongside `meme-classic/`.
 
 Optional modifiers the user may combine with either mode:
+- `--rewrite` — rebuild an existing PDF, study guide, report, Markdown doc, or landing page in `memefied` voice while preserving 100% of facts, formulas, tables, code, routes, and layout (load [rewrite-playbook.md](references/rewrite-playbook.md); composes with `--unhinged`, `--lang`, and `--no-memes`).
 - `--lang en|id|mix` — force English, Indonesian, or ID–EN *campur kode* (default: match the prompt's language).
 - `--no-memes` — apply the writing voice and Technical Firewall without embedding images.
 - `--triage` — inspect and approve pending images in `assets/meme-pending/` (jump straight to [curate-memes.md](references/curate-memes.md)).
@@ -74,7 +76,7 @@ Every deliverable is divided into two strict zones. Never blur them:
    - **Bare memes only—zero side-context:** Embed the image alone (`![](...)` or bare `<img />`). Never wrap memes in side-by-side commentary cards, dashed boxes, `CATEGORY // TAG` pill headers, or explanatory blurbs next to or below the image. If a meme needs surrounding commentary to land, pick another meme or skip it.
    - **Setup → Bare Reaction → Silence:** Let the existing heading, formula, or punchy bullet serve as the setup; drop the bare meme right after the exact line it reacts to, then move on.
    - **Selective timing, never a quota:** "Max 1 per section or slide" is a ceiling, not a target. Across multi-page docs/PDFs, aim for **3–5 well-timed hits total** (roughly 1 every 1–2 pages) rather than stamping every section.
-   - **Never orphan a reaction across a page break:** Glue the meme to the beat it reacts to (`break-before: avoid` or shared `break-inside: avoid` wrapper with its preceding line) so it never lands alone at the top of a new page.
+   - **Never orphan a reaction across a page break:** Group the immediately preceding setup line/bullet and the bare `<figure>` inside a block-level `display: block; break-inside: avoid; page-break-inside: avoid;` container (outside flex/grid ancestors) so Chromium print layout never detaches a meme onto the top of a new page.
    - **Vary rhythm & preserve legibility:** Mix bare inline breaks, borderless margin reactions, and a closing beat. Size `macro_template` memes at `180–280px` wide (never squished into ~90px thumbnails), keep `"inline-only"` images (`width < 350px`) at `140–200px`, always include `alt_text`, and check `license_status` before commercial use (`--commercial-safe` filters to `public_domain` / `self_made`).
 
 ## 5. Deep References (Load On Demand)
@@ -82,6 +84,7 @@ Every deliverable is divided into two strict zones. Never blur them:
 - **Voice, structural comedy, syntax, EN/ID *campur kode*, and `--unhinged` calibration:** [references/voice-and-code-mixing.md](references/voice-and-code-mixing.md)
 - **Perishable `[E]`/`[A]`/`[V]` slang lexicon & 3-month verification rules:** [references/slang-lexicon.md](references/slang-lexicon.md)
 - **Markdown/Docs, PDF, Slides, Landing Page & Web App embedding rules:** [references/deliverable-guides.md](references/deliverable-guides.md)
+- **Rewriting existing PDFs, reports, study guides, and landing pages (`--rewrite`):** [references/rewrite-playbook.md](references/rewrite-playbook.md)
 - **Triaging & approving new memes from `assets/meme-pending/`:** [references/curate-memes.md](references/curate-memes.md)
 
 ## 6. Meme Index (No-Shell Fallback)
