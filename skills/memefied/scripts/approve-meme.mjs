@@ -21,6 +21,8 @@ const VALID_TIERS = new Set(['classic', 'unhinged']);
 const VALID_FORMATS = new Set(['reaction_frame', 'macro_template']);
 const VALID_LANGS = new Set(['textless', 'en', 'id', 'id-en']);
 const VALID_PROFANITY = new Set(['none', 'mild', 'explicit']);
+const VALID_LIFECYCLES = new Set(['evergreen', 'fresh', 'saturated', 'retired']);
+const VALID_LICENSES = new Set(['editorial_noncommercial', 'public_domain', 'self_made', 'cc0', 'cc-by']);
 
 function printHelp() {
   console.log(`Usage: node approve-meme.mjs --input <file> --slug <kebab-case> --tier <classic|unhinged> --meta <json-or-file> [--dry-run]
@@ -138,6 +140,10 @@ function validateMeta(meta, tier) {
   if (!VALID_FORMATS.has(meta.format_type)) throw new Error(`Invalid format_type: ${meta.format_type}`);
   if (!VALID_LANGS.has(meta.language)) throw new Error(`Invalid language: ${meta.language}`);
   if (!VALID_PROFANITY.has(meta.profanity)) throw new Error(`Invalid profanity: ${meta.profanity}`);
+  if (!VALID_LICENSES.has(meta.license_status)) throw new Error(`Invalid license_status: ${meta.license_status}`);
+  if (meta.lifecycle !== undefined && !VALID_LIFECYCLES.has(meta.lifecycle)) {
+    throw new Error(`Invalid lifecycle: ${meta.lifecycle}`);
+  }
   if (typeof meta.political !== 'boolean') throw new Error('Metadata "political" must be boolean');
   if (meta.origin_checked !== true) throw new Error('Metadata "origin_checked" must be true before approval');
   if (tier === 'classic' && (meta.profanity !== 'none' || meta.political !== false)) {
@@ -266,16 +272,24 @@ function main() {
     }
 
     const dstPath = path.join(ASSETS_DIR, relPath);
+    const tmpManifest = `${MANIFEST_PATH}.${process.pid}.tmp`;
     fs.copyFileSync(tmpOut, dstPath);
+
+    try {
+      manifest.memes.push(entry);
+      manifest.memes.sort((a, b) => a.tier.localeCompare(b.tier) || a.id.localeCompare(b.id));
+      fs.writeFileSync(tmpManifest, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+      fs.renameSync(tmpManifest, MANIFEST_PATH);
+    } catch (writeErr) {
+      if (fs.existsSync(tmpManifest)) fs.unlinkSync(tmpManifest);
+      if (fs.existsSync(dstPath)) fs.unlinkSync(dstPath);
+      throw writeErr;
+    }
 
     const resolvedPending = path.resolve(PENDING_DIR) + path.sep;
     if (path.resolve(srcPath).startsWith(resolvedPending)) {
       fs.unlinkSync(srcPath);
     }
-
-    manifest.memes.push(entry);
-    manifest.memes.sort((a, b) => a.tier.localeCompare(b.tier) || a.id.localeCompare(b.id));
-    fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
 
     console.log(`Approved "${entry.id}" -> ${relPath} (${dims.width}x${dims.height})`);
   } finally {
@@ -283,4 +297,9 @@ function main() {
   }
 }
 
-main();
+try {
+  main();
+} catch (err) {
+  console.error(`ERROR: ${err.message}`);
+  process.exit(1);
+}

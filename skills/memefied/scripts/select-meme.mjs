@@ -5,6 +5,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseArgs as utilParseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -28,53 +29,59 @@ Options:
 }
 
 function parseArgs(argv) {
-  const opts = {
-    emotions: [],
-    query: '',
-    lang: 'any',
-    format: 'any',
-    unhinged: false,
-    audience: '',
-    commercialSafe: false,
-    maxDisplay: 'any',
-    limit: 5,
-    json: false
-  };
-
-  for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
-    if (arg === '--help' || arg === '-h') {
-      printHelp();
-      process.exit(0);
-    } else if (arg === '--emotion' && argv[i + 1]) {
-      opts.emotions = argv[++i]
-        .split(',')
-        .map((s) => s.trim().toLowerCase())
-        .filter(Boolean);
-    } else if (arg === '--query' && argv[i + 1]) {
-      opts.query = argv[++i].trim().toLowerCase();
-    } else if (arg === '--lang' && argv[i + 1]) {
-      opts.lang = argv[++i].trim().toLowerCase();
-    } else if (arg === '--format' && argv[i + 1]) {
-      opts.format = argv[++i].trim().toLowerCase();
-    } else if (arg === '--unhinged') {
-      opts.unhinged = true;
-    } else if (arg === '--audience' && argv[i + 1]) {
-      opts.audience = argv[++i].trim().toLowerCase();
-    } else if (arg === '--commercial-safe') {
-      opts.commercialSafe = true;
-    } else if (arg === '--max-display' && argv[i + 1]) {
-      opts.maxDisplay = argv[++i].trim().toLowerCase();
-    } else if (arg === '--limit' && argv[i + 1]) {
-      opts.limit = Math.max(1, Number.parseInt(argv[++i], 10) || 5);
-    } else if (arg === '--json') {
-      opts.json = true;
-    } else {
-      console.error(`Unknown argument: ${arg}`);
-      process.exit(1);
-    }
+  let values;
+  try {
+    ({ values } = utilParseArgs({
+      args: argv,
+      strict: true,
+      allowPositionals: false,
+      options: {
+        emotion: { type: 'string' },
+        query: { type: 'string' },
+        lang: { type: 'string', default: 'any' },
+        format: { type: 'string', default: 'any' },
+        unhinged: { type: 'boolean', default: false },
+        audience: { type: 'string', default: '' },
+        'commercial-safe': { type: 'boolean', default: false },
+        'max-display': { type: 'string', default: 'any' },
+        limit: { type: 'string', default: '5' },
+        json: { type: 'boolean', default: false },
+        help: { type: 'boolean', short: 'h', default: false }
+      }
+    }));
+  } catch (err) {
+    console.error(`ERROR: ${err.message}`);
+    process.exit(1);
   }
-  return opts;
+
+  if (values.help) {
+    printHelp();
+    process.exit(0);
+  }
+
+  const limitRaw = values.limit.trim();
+  if (!/^[1-9]\d*$/.test(limitRaw)) {
+    console.error(`ERROR: --limit must be a positive integer (got "${values.limit}")`);
+    process.exit(1);
+  }
+
+  return {
+    emotions: values.emotion
+      ? values.emotion
+          .split(',')
+          .map((s) => s.trim().toLowerCase())
+          .filter(Boolean)
+      : [],
+    query: (values.query || '').trim().toLowerCase(),
+    lang: values.lang.trim().toLowerCase(),
+    format: values.format.trim().toLowerCase(),
+    unhinged: values.unhinged,
+    audience: values.audience.trim().toLowerCase(),
+    commercialSafe: values['commercial-safe'],
+    maxDisplay: values['max-display'].trim().toLowerCase(),
+    limit: Number.parseInt(limitRaw, 10),
+    json: values.json
+  };
 }
 
 const COMMERCIAL_LICENSES = new Set(['public_domain', 'self_made', 'cc0', 'cc-by']);
@@ -88,23 +95,22 @@ function isLanguageMatch(memeLang, targetLang) {
 }
 
 function scoreMeme(meme, opts) {
-  let score = 0;
+  let relevance = 0;
+  let bonus = 0;
 
-  // Emotion match
+  // Emotion hits (exact match or hyphen-word match; no arbitrary substrings)
   if (opts.emotions.length > 0) {
     const memeEmotions = meme.emotions.map((e) => e.toLowerCase());
     for (const target of opts.emotions) {
       if (memeEmotions.includes(target)) {
-        score += 10;
-      } else if (memeEmotions.some((e) => e.includes(target) || target.includes(e))) {
-        score += 5;
+        relevance += 10;
+      } else if (memeEmotions.some((e) => e.split('-').includes(target))) {
+        relevance += 5;
       }
     }
-  } else {
-    score += 1;
   }
 
-  // Free-text query match
+  // Free-text query hits
   if (opts.query) {
     const tokens = opts.query.split(/\s+/).filter(Boolean);
     const haystack = [
@@ -117,27 +123,23 @@ function scoreMeme(meme, opts) {
       .join(' ')
       .toLowerCase();
     for (const tok of tokens) {
-      if (haystack.includes(tok)) score += 4;
+      if (haystack.includes(tok)) relevance += 4;
     }
   }
 
-  // Language preference bonus (exact non-textless match slightly ahead of textless if requested)
-  if (opts.lang !== 'any' && meme.language === opts.lang) {
-    score += 2;
-  }
-
-  // Audience boost; softly penalize hyper-niche UNAIR tag unless requested
+  // Audience hit vs non-requested niche penalty
   if (opts.audience) {
-    if (meme.audience.map((a) => a.toLowerCase()).includes(opts.audience)) score += 6;
+    if (meme.audience.map((a) => a.toLowerCase()).includes(opts.audience)) relevance += 6;
   } else if (meme.audience.length === 1 && meme.audience[0] === 'id-campus-unair') {
-    score -= 4;
+    bonus -= 4;
   }
 
-  // Prefer reaction_frame slightly when tied (captionless frames integrate cleaner)
-  if (meme.format_type === 'reaction_frame') score += 1;
-  if (meme.lifecycle === 'evergreen') score += 1;
+  // Tie-breakers (never inflate relevance past the filter gate)
+  if (opts.lang !== 'any' && meme.language === opts.lang) bonus += 2;
+  if (meme.format_type === 'reaction_frame') bonus += 1;
+  if (meme.lifecycle === 'evergreen') bonus += 1;
 
-  return score;
+  return { relevance, score: relevance + bonus };
 }
 
 function main() {
@@ -156,9 +158,10 @@ function main() {
     return true;
   });
 
+  const hasSearchCriteria = opts.emotions.length > 0 || Boolean(opts.query) || Boolean(opts.audience);
   const ranked = filtered
-    .map((m) => ({ meme: m, score: scoreMeme(m, opts) }))
-    .filter((r) => (opts.emotions.length > 0 || opts.query ? r.score > 1 : true))
+    .map((m) => ({ meme: m, ...scoreMeme(m, opts) }))
+    .filter((r) => (hasSearchCriteria ? r.relevance > 0 : true))
     .sort((a, b) => b.score - a.score || a.meme.id.localeCompare(b.meme.id))
     .slice(0, opts.limit);
 

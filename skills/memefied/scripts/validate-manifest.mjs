@@ -149,7 +149,11 @@ function main() {
 
   for (let idx = 0; idx < manifest.memes.length; idx++) {
     const entry = manifest.memes[idx];
-    const label = entry?.id || `index[${idx}]`;
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
+      errors.push(`index[${idx}]: entry is not an object`);
+      continue;
+    }
+    const label = entry.id || `index[${idx}]`;
 
     for (const field of REQUIRED_FIELDS) {
       if (entry[field] === undefined || entry[field] === null || entry[field] === '') {
@@ -255,6 +259,16 @@ function main() {
       const rel = `meme-approved/meme-${tier}/${file}`;
       if (!expectedRelPaths.has(rel)) {
         errors.push(`Orphan file not in manifest.json: ${rel}`);
+      }
+    }
+  }
+
+  const skillMdPath = path.resolve(__dirname, '..', 'SKILL.md');
+  if (fs.existsSync(skillMdPath)) {
+    const skillText = fs.readFileSync(skillMdPath, 'utf8');
+    for (const m of manifest.memes) {
+      if (m && m.tier === 'classic' && !skillText.includes(`\`${m.id}\``)) {
+        errors.push(`${m.id}: missing from SKILL.md Section 6 inline classic index`);
       }
     }
   }
