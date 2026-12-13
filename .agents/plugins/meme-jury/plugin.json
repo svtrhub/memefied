@@ -1,0 +1,13 @@
+{
+  "name": "meme-jury",
+  "displayName": "Meme Jury",
+  "version": "1.0.0",
+  "description": "Dedicated Meme Jury agent for visually auditing, judging, optimizing, and publishing pending memes in the memefied repository.",
+  "author": "svtrhub",
+  "repository": "https://github.com/svtrhub/memefied",
+  "suggestedPrompts": [
+    "Run the meme jury",
+    "Audit pending memes in meme-pending/",
+    "Check if any memes are waiting for triage"
+  ]
+}

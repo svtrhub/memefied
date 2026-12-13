@@ -15,6 +15,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ASSETS_DIR = path.resolve(__dirname, '..', 'assets');
 const PENDING_DIR = path.join(ASSETS_DIR, 'meme-pending');
 const MANIFEST_PATH = path.join(ASSETS_DIR, 'manifest.json');
+const SKILL_MD_PATH = path.resolve(__dirname, '..', 'SKILL.md');
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const VALID_TIERS = new Set(['classic', 'unhinged']);
@@ -191,6 +192,42 @@ function optimizeToJpeg(srcPath, tmpDst) {
   }
 }
 
+function syncSkillClassicIndex(manifest, entry) {
+  if (entry.tier !== 'classic' || !fs.existsSync(SKILL_MD_PATH)) return;
+  const raw = fs.readFileSync(SKILL_MD_PATH, 'utf8');
+  const eol = raw.includes('\r\n') ? '\r\n' : '\n';
+  const metaTag = entry.max_display === 'inline-only' ? `${entry.language}, inline-only` : entry.language;
+  const cleanCaption = entry.caption_text
+    ? String(entry.caption_text).replace(/\r?\n/g, ' ').replace(/"/g, "'").trim()
+    : '';
+  const bullet = `- \`${entry.id}\` (${metaTag}) — ${entry.emotions.join(', ')}${cleanCaption ? ` | "${cleanCaption}"` : ''}`;
+
+  const sectionRe = /^(### Classic \(\d+ — default `\/memefied`\)\r?\n\r?\n)((?:- `[^`]+`[^\r\n]*(?:\r?\n|$))+)/m;
+  const match = raw.match(sectionRe);
+  if (!match) {
+    throw new Error('Could not locate Section 6 Classic index in SKILL.md');
+  }
+
+  const bullets = match[2].split(/\r?\n/).filter((line) => line.trim().length > 0);
+  const prefix = `- \`${entry.id}\` `;
+  if (!bullets.some((line) => line.startsWith(prefix))) {
+    bullets.push(bullet);
+  }
+  bullets.sort((a, b) => {
+    const slugA = (a.match(/^-\s*`([^`]+)`/) || ['', a])[1];
+    const slugB = (b.match(/^-\s*`([^`]+)`/) || ['', b])[1];
+    return slugA.localeCompare(slugB);
+  });
+
+  const classicCount = manifest.memes.filter((m) => m.tier === 'classic').length;
+  const replacement = `### Classic (${classicCount} — default \`/memefied\`)${eol}${eol}${bullets.join(eol)}${eol}`;
+  const updated = raw.replace(sectionRe, replacement);
+
+  const tmpSkill = `${SKILL_MD_PATH}.${process.pid}.tmp`;
+  fs.writeFileSync(tmpSkill, updated, 'utf8');
+  fs.renameSync(tmpSkill, SKILL_MD_PATH);
+}
+
 function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (!opts.input || !opts.slug || !opts.tier || !opts.meta) {
@@ -273,6 +310,7 @@ function main() {
 
     const dstPath = path.join(ASSETS_DIR, relPath);
     const tmpManifest = `${MANIFEST_PATH}.${process.pid}.tmp`;
+    const prevManifestRaw = fs.readFileSync(MANIFEST_PATH, 'utf8');
     fs.copyFileSync(tmpOut, dstPath);
 
     try {
@@ -280,8 +318,14 @@ function main() {
       manifest.memes.sort((a, b) => a.tier.localeCompare(b.tier) || a.id.localeCompare(b.id));
       fs.writeFileSync(tmpManifest, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
       fs.renameSync(tmpManifest, MANIFEST_PATH);
+      if (opts.tier === 'classic') {
+        syncSkillClassicIndex(manifest, entry);
+      }
     } catch (writeErr) {
       if (fs.existsSync(tmpManifest)) fs.unlinkSync(tmpManifest);
+      const tmpSkill = `${SKILL_MD_PATH}.${process.pid}.tmp`;
+      if (fs.existsSync(tmpSkill)) fs.unlinkSync(tmpSkill);
+      fs.writeFileSync(MANIFEST_PATH, prevManifestRaw, 'utf8');
       if (fs.existsSync(dstPath)) fs.unlinkSync(dstPath);
       throw writeErr;
     }
