@@ -1,0 +1,65 @@
+name: Submit a Meme
+description: Propose a new meme image for the memefied curated library
+title: "[Meme]: "
+labels: ["meme-submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to **memefied**! Drop your image below and describe when an agent should use it.
+        Maintainers review every submission before adding it to `meme-approved/`.
+
+  - type: textarea
+    id: image
+    attributes:
+      label: Meme Image
+      description: Drag and drop your meme image (.jpg, .png, or .webp) here.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Suggested Tier
+      options:
+        - meme-classic (clean, safe for general docs/slides)
+        - meme-unhinged (profanity, insults, or political satire)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - textless
+        - en
+        - id
+        - id-en
+    validations:
+      required: true
+
+  - type: input
+    id: emotions
+    attributes:
+      label: Emotions / Vibe
+      description: Comma-separated emotions (e.g., skepticism, burnout, celebration)
+      placeholder: skepticism, deadpan
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_when
+    attributes:
+      label: When should an agent use this meme?
+      placeholder: Reacting to an absurd requirement or a 400-line error log...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety Check
+      options:
+        - label: This image contains no slurs, hate speech, tragedy mockery, or private non-public individuals.
+          required: true
