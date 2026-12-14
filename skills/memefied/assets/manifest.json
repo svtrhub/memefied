@@ -4,6 +4,51 @@
   "cdn_base": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets",
   "memes": [
     {
+      "id": "akal-akalan-hopeless-romantic",
+      "tier": "classic",
+      "file": "akal-akalan-hopeless-romantic.jpg",
+      "rel_path": "meme-approved/meme-classic/akal-akalan-hopeless-romantic.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/akal-akalan-hopeless-romantic.jpg",
+      "source_filename": "akal-akalan hopeless romantic.jpg",
+      "sha256": "ba422eef47edf0140d8867d0f699fdd3ce474974e114518f47bea1703f86f7fd",
+      "dimensions": {
+        "height": 736,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "akal-akalan hopeless romantic",
+      "alt_text": "Minimalist white background with bold dark sans-serif stacked text reading akal-akalan hopeless romantic",
+      "emotions": [
+        "teasing",
+        "hopeless-romantic",
+        "ironic-excuse",
+        "playful"
+      ],
+      "use_when": [
+        "ID-EN banter poking fun at overly idealistic expectations",
+        "playfully calling out delulu optimism in specs or plans"
+      ],
+      "avoid_when": [
+        "strictly formal technical specs",
+        "non-Indonesian audiences"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian Twitter/TikTok brat-style text card poking fun at hopeless-romantic excuses; clean ID-EN slang.",
+      "source": "id-text-card-meme",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "aku-unair",
       "tier": "classic",
       "file": "aku-unair.jpg",
@@ -186,6 +231,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "blackbeard-writing-quill",
+      "tier": "classic",
+      "file": "blackbeard-writing-quill.jpg",
+      "rel_path": "meme-approved/meme-classic/blackbeard-writing-quill.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/blackbeard-writing-quill.jpg",
+      "source_filename": "shakespeare 2.jpg",
+      "sha256": "886d50c2cd1d81fdc6a71bb5c858cd255aa2464e9e7c28a9803430224967a36f",
+      "dimensions": {
+        "height": 800,
+        "width": 640
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Dramatic painterly illustration of Blackbeard with gold rings grinning intently while writing on parchment with a feather quill beside a glowing oil lamp",
+      "emotions": [
+        "locked-in",
+        "peak-writing",
+        "scheming",
+        "poetic"
+      ],
+      "use_when": [
+        "captionless frame for drafting an intense spec, cooking up a clever fix, or peak writing",
+        "locked-in creative focus"
+      ],
+      "avoid_when": [
+        "casual low-stakes small talk"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "One Piece Blackbeard fan art (OP - The map by jen-and-kris, 2012) widely used as Blackbeard Writing meme; textless.",
+      "source": "one-piece-blackbeard-writing",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "blob-brainrot-colorful",
       "tier": "classic",
       "file": "blob-brainrot-colorful.jpg",
@@ -232,6 +322,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "bocchi-alamak",
+      "tier": "classic",
+      "file": "bocchi-alamak.jpg",
+      "rel_path": "meme-approved/meme-classic/bocchi-alamak.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/bocchi-alamak.jpg",
+      "source_filename": "alamak.jpg",
+      "sha256": "74c615a752d09f893d4618ddd64afdc6d7e6df92f036241c5c320a418cde771b",
+      "dimensions": {
+        "height": 320,
+        "width": 320
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "ALAMAK",
+      "alt_text": "Pink-haired anime character holding her head in wide-mouthed panic with bold white Indonesian caption ALAMAK",
+      "emotions": [
+        "panic",
+        "dismay",
+        "shock",
+        "oh-no"
+      ],
+      "use_when": [
+        "compact inline Indonesian reaction when something breaks or goes sideways",
+        "sudden panic over a surprise error or regression"
+      ],
+      "avoid_when": [
+        "grief, disasters, or medical emergencies"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Bocchi the Rock (Hitori Gotoh) panic frame with Indonesian exclamation ALAMAK; 320px width auto-marks inline-only.",
+      "source": "bocchi-the-rock",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "cat-crt-locked-in",
       "tier": "classic",
       "file": "cat-crt-locked-in.jpg",
@@ -275,6 +410,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "cat-explosion-life-update",
+      "tier": "classic",
+      "file": "cat-explosion-life-update.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-explosion-life-update.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-explosion-life-update.jpg",
+      "source_filename": "cat life update.jpg",
+      "sha256": "afcb4bb3418e0469b9d9fe00520f1e29f852b5c4c2a3653d445a69c58d0feedd",
+      "dimensions": {
+        "height": 714,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Life update.",
+      "alt_text": "Orange tabby cat with closed eyes and raised tiny human hands meditating calmly in front of a massive orange explosion with caption Life update.",
+      "emotions": [
+        "chaotic-calm",
+        "status-update",
+        "irony",
+        "unfazed"
+      ],
+      "use_when": [
+        "opening a status update or postmortem when everything is on fire behind the scenes",
+        "deadpan zen acceptance amid chaos"
+      ],
+      "avoid_when": [
+        "literal disaster or tragedy news"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Zen orange cat meditating over explosion backdrop with Life update. caption; distinct from cat-explosion-time-to-lock-in.",
+      "source": "cat-explosion-zen",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
     },
     {
       "id": "cat-explosion-time-to-lock-in",
@@ -369,6 +549,96 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "cat-gavel-approved",
+      "tier": "classic",
+      "file": "cat-gavel-approved.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-gavel-approved.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-gavel-approved.jpg",
+      "source_filename": "cat approved.jpg",
+      "sha256": "efad234e528f36500d978917907632cd63657624f8a8f64e518fd203126161b7",
+      "dimensions": {
+        "height": 200,
+        "width": 200
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Approved!",
+      "alt_text": "Wide-eyed cream-and-white cat banging a wooden judge gavel with top caption Approved!",
+      "emotions": [
+        "approval",
+        "stamp",
+        "consensus",
+        "verdict"
+      ],
+      "use_when": [
+        "compact inline stamp for passed checks, green-lit PRs, or approved specs",
+        "playful final sign-off"
+      ],
+      "avoid_when": [
+        "formal legal or compliance sign-offs"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Cat with wooden gavel Approved! sticker meme; 200px width auto-marks inline-only.",
+      "source": "cat-gavel-approved",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
+      "id": "cat-gigachad-sigma",
+      "tier": "classic",
+      "file": "cat-gigachad-sigma.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-gigachad-sigma.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-gigachad-sigma.jpg",
+      "source_filename": "cat sigma.jpg",
+      "sha256": "d2865cbcc67b2883988d684d0f3f00a7145efc86aef18c7aabb55a79461377f8",
+      "dimensions": {
+        "height": 664,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Black-and-white tuxedo cat edited with a sculpted Gigachad jawline staring stoically at the camera",
+      "emotions": [
+        "smug",
+        "aura",
+        "stoic",
+        "locked-in"
+      ],
+      "use_when": [
+        "captionless stoic flex after a clean refactor or benchmark win",
+        "confident deadpan aura"
+      ],
+      "avoid_when": [
+        "apologies or incident postmortems"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Gigachad tuxedo cat edit; textless and distinct from cat-mewing.",
+      "source": "gigachad-cat",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
     },
     {
       "id": "cat-ingpo-diterima",
@@ -738,6 +1008,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "cat-sajadah-ya-allah-tolong",
+      "tier": "classic",
+      "file": "cat-sajadah-ya-allah-tolong.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-sajadah-ya-allah-tolong.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-sajadah-ya-allah-tolong.jpg",
+      "source_filename": "i know im strong.jpg",
+      "sha256": "8978092f10d1997812dac42b4891d632611687f2509329f64c8743b39d09f6a3",
+      "dimensions": {
+        "height": 736,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "i know i'm strong but, ya Allah tolong",
+      "alt_text": "Grey cat sitting quietly on a green prayer rug with ID-EN caption i know im strong but, ya Allah tolong",
+      "emotions": [
+        "pleading",
+        "overwhelmed",
+        "desperation",
+        "relatable-pain"
+      ],
+      "use_when": [
+        "relatable ID-EN exasperation facing brutal deadlines or gnarly bugs",
+        "comedic overwhelm with a tough task"
+      ],
+      "avoid_when": [
+        "mocking religion or serious personal grief"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Grey cat on green sajadah meme with @yaelahbadut watermark; clean relatable ID-EN caption.",
+      "source": "cat-prayer-rug",
+      "license_status": "editorial_noncommercial",
+      "watermark": "@yaelahbadut",
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "cat-sorry-praying",
       "tier": "classic",
       "file": "cat-sorry-praying.jpg",
@@ -872,6 +1187,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "chimp-no-thanks-i-use-ai",
+      "tier": "classic",
+      "file": "chimp-no-thanks-i-use-ai.jpg",
+      "rel_path": "meme-approved/meme-classic/chimp-no-thanks-i-use-ai.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/chimp-no-thanks-i-use-ai.jpg",
+      "source_filename": "no thanks i use ai.jpg",
+      "sha256": "4904e6d73d1bade766f38fce3d9afa715a79a390f328e00ba792bcd2fee5849e",
+      "dimensions": {
+        "height": 699,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "No thanks i use ai",
+      "alt_text": "Chimpanzee holding up a hand to politely refuse a human brain offered on a palm under caption No thanks i use ai",
+      "emotions": [
+        "self-deprecation",
+        "satire",
+        "irony",
+        "tech-humor"
+      ],
+      "use_when": [
+        "self-aware joke about blindly trusting AI outputs or vibe-coding without reading docs",
+        "satirizing over-reliance on LLMs"
+      ],
+      "avoid_when": [
+        "insulting specific real individuals"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Viral AI-parody chimpanzee refusing a brain meme; clean tech satire.",
+      "source": "chimp-refusing-brain-ai",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
     },
     {
       "id": "classroom-sekedar-informasi",
@@ -1558,6 +1918,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "jerry-cheese-gak-ngotak",
+      "tier": "classic",
+      "file": "jerry-cheese-gak-ngotak.jpg",
+      "rel_path": "meme-approved/meme-classic/jerry-cheese-gak-ngotak.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/jerry-cheese-gak-ngotak.jpg",
+      "source_filename": "gak ngotak.jpg",
+      "sha256": "2ec9d9372e6e88e8ec3dbe5a5e9000a7c7a4abdb75c425681c2a98b45aadcb5f",
+      "dimensions": {
+        "height": 652,
+        "width": 680
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "GAK NGOTAK..",
+      "alt_text": "Jerry mouse shaped like a wedge of cheese smiling oddly with bottom Indonesian caption GAK NGOTAK..",
+      "emotions": [
+        "disbelief",
+        "absurd",
+        "exasperation",
+        "surreal"
+      ],
+      "use_when": [
+        "Indonesian reaction to an absurdly unreasonable requirement, edge case, or bug",
+        "calling out bizarre math or logic"
+      ],
+      "avoid_when": [
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Tom and Jerry cheese-wedge Jerry edit with colloquial Indonesian caption GAK NGOTAK.. (no profanity).",
+      "source": "tom-and-jerry-cheese",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "kevin-hart-yth-kesuksesan",
       "tier": "classic",
       "file": "kevin-hart-yth-kesuksesan.jpg",
@@ -2061,6 +2466,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "patrick-mantap-jejak-digital",
+      "tier": "classic",
+      "file": "patrick-mantap-jejak-digital.jpg",
+      "rel_path": "meme-approved/meme-classic/patrick-mantap-jejak-digital.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-mantap-jejak-digital.jpg",
+      "source_filename": "mantap jejak digital.jpg",
+      "sha256": "f3bb4162bfdbbcfe115e596ec61930e8f0fbda7b261186f5405af06f68282c96",
+      "dimensions": {
+        "height": 540,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "MANTAP JEJAK DIGITAL",
+      "alt_text": "Patrick Star smugly operating a large blue film camera with Indonesian caption MANTAP JEJAK DIGITAL",
+      "emotions": [
+        "callout",
+        "receipts",
+        "smug",
+        "caught-in-4k"
+      ],
+      "use_when": [
+        "Indonesian saved-to-git-history or audit-log humor when pointing to receipts or logs",
+        "caught-in-4k callouts"
+      ],
+      "avoid_when": [
+        "privacy violations or doxxing"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob Patrick Star camera frame with Indonesian caption MANTAP JEJAK DIGITAL.",
+      "source": "spongebob-patrick",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "patrick-monk-peak",
       "tier": "classic",
       "file": "patrick-monk-peak.jpg",
@@ -2105,6 +2555,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "patrick-syap-sya-catat",
+      "tier": "classic",
+      "file": "patrick-syap-sya-catat.jpg",
+      "rel_path": "meme-approved/meme-classic/patrick-syap-sya-catat.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-syap-sya-catat.jpg",
+      "source_filename": "syap sya catat.jpg",
+      "sha256": "47c0e1caffbbdad43fdefe00e80d9f140a55fbe9e82c05a54c26044f21a88472",
+      "dimensions": {
+        "height": 512,
+        "width": 512
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "SYAP SYA CATAT",
+      "alt_text": "Grumpy half-lidded Patrick Star holding a pencil and notepad with Indonesian caption SYAP SYA CATAT",
+      "emotions": [
+        "noted",
+        "deadpan",
+        "reluctant-compliance",
+        "takeaways"
+      ],
+      "use_when": [
+        "Indonesian noted or writing-this-down beat with deadpan Patrick tone",
+        "reluctant takeaway acknowledgment"
+      ],
+      "avoid_when": [
+        "overusing alongside hamster-sip-sya-catat in the same document"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob Patrick Star notepad frame with Indonesian caption SYAP SYA CATAT; character variant of hamster-sip-sya-catat.",
+      "source": "spongebob-patrick",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
     },
     {
       "id": "patrick-water-jug-dumb",
@@ -2201,6 +2696,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "rock-mona-lisa-eyebrow",
+      "tier": "classic",
+      "file": "rock-mona-lisa-eyebrow.jpg",
+      "rel_path": "meme-approved/meme-classic/rock-mona-lisa-eyebrow.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/rock-mona-lisa-eyebrow.jpg",
+      "source_filename": "rock mona lisa.jpg",
+      "sha256": "30975db996571c6e8e9e47019b8441daf9d275d2c0dedc6696f1483a7692520a",
+      "dimensions": {
+        "height": 800,
+        "width": 450
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Mona Lisa painting edited with Dwayne The Rock Johnsons face raising one skeptical eyebrow",
+      "emotions": [
+        "skepticism",
+        "deadpan",
+        "suspicion",
+        "absurd-class"
+      ],
+      "use_when": [
+        "captionless raised-eyebrow skepticism toward questionable claims dressed up in fancy prose",
+        "mock-classical disbelief"
+      ],
+      "avoid_when": [
+        "solemn or grief contexts"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Photoshop mashup of Mona Lisa and The Rock eyebrow raise; textless and clean.",
+      "source": "rock-eyebrow-mashup",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "roll-safe-cerdas",
       "tier": "classic",
       "file": "roll-safe-cerdas.jpg",
@@ -2244,6 +2784,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "shakespeare-peeking-you",
+      "tier": "classic",
+      "file": "shakespeare-peeking-you.jpg",
+      "rel_path": "meme-approved/meme-classic/shakespeare-peeking-you.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/shakespeare-peeking-you.jpg",
+      "source_filename": "shakespeare 1.jpg",
+      "sha256": "5e8393acbb773960d3a3146c02d2efee345538c03139a6647af430929c57534b",
+      "dimensions": {
+        "height": 573,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Shakespeare You",
+      "alt_text": "Cartoon student labeled Shakespeare stretching his neck to peek suspiciously at another student labeled You writing with a pencil",
+      "emotions": [
+        "praise",
+        "poetic",
+        "ironic-genius",
+        "writing"
+      ],
+      "use_when": [
+        "playfully praising surprisingly eloquent copy, clean docs, or a poetic commit message",
+        "ironic literary praise"
+      ],
+      "avoid_when": [
+        "actual plagiarism accusations"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Cheating student long-neck meme labeled Shakespeare and You; clean writing-praise format.",
+      "source": "cheating-student-peeking",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
     },
     {
       "id": "shannon-sharpe-suit-welcome",
@@ -2887,6 +3472,96 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "tom-lu-itu-ga-diajak",
+      "tier": "classic",
+      "file": "tom-lu-itu-ga-diajak.jpg",
+      "rel_path": "meme-approved/meme-classic/tom-lu-itu-ga-diajak.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/tom-lu-itu-ga-diajak.jpg",
+      "source_filename": "lu itu ga diajak.jpg",
+      "sha256": "d1a8e42061e0ecdad6680968d526bd9ede28d23c7f38b831dc061adbd17f2f55",
+      "dimensions": {
+        "height": 300,
+        "width": 300
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "LU ITU GA DI AJAK",
+      "alt_text": "Cartoon Tom cat holding another Tom by the chest with bold white Indonesian caption LU ITU GA DI AJAK",
+      "emotions": [
+        "dismissive",
+        "teasing",
+        "deadpan",
+        "scope-creep"
+      ],
+      "use_when": [
+        "compact inline Indonesian joke rejecting scope creep or uninvited side effects",
+        "playfully excluding an unwanted dependency or feature"
+      ],
+      "avoid_when": [
+        "excluding real people harshly"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Tom and Jerry confrontation frame with Indonesian caption LU ITU GA DI AJAK; 300px width auto-marks inline-only.",
+      "source": "tom-and-jerry",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
+      "id": "udah-yapping-nya",
+      "tier": "classic",
+      "file": "udah-yapping-nya.jpg",
+      "rel_path": "meme-approved/meme-classic/udah-yapping-nya.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/udah-yapping-nya.jpg",
+      "source_filename": "udah yapping nya.jpg",
+      "sha256": "3a8d64986b1023cc0b8c2b0e69f855bdda559ccb0df51b2f81321c6ffc604f08",
+      "dimensions": {
+        "height": 702,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "UDAH YAPPING NYA?",
+      "alt_text": "Man resting his forehead against his hand looking exasperated at the camera with ID-EN caption UDAH YAPPING NYA?",
+      "emotions": [
+        "impatient",
+        "tldr",
+        "deadpan",
+        "exasperation"
+      ],
+      "use_when": [
+        "ID-EN callout cutting off rambling prose or verbose boilerplate before a TL;DR",
+        "impatient wrap-it-up reaction"
+      ],
+      "avoid_when": [
+        "sensitive personal discussions or formal executive intros"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Non-political exasperated reaction meme with ID-EN caption UDAH YAPPING NYA? and Google Lens icon in bottom-left; distinct from prabowo-udah-nyawitnya.",
+      "source": "udah-yapping-nya",
+      "license_status": "editorial_noncommercial",
+      "watermark": "Google Lens icon (bottom-left)",
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "umbrella-wo-ya-boleh-wong-ditawari",
       "tier": "classic",
       "file": "umbrella-wo-ya-boleh-wong-ditawari.jpg",
@@ -3332,6 +4007,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "diddy-pigeon-toilet",
+      "tier": "unhinged",
+      "file": "diddy-pigeon-toilet.jpg",
+      "rel_path": "meme-approved/meme-unhinged/diddy-pigeon-toilet.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/diddy-pigeon-toilet.jpg",
+      "source_filename": "diddy toilet.jpg",
+      "sha256": "6e8edb86ddef83b91def11c9239acf916b8f0739237e6285eb0b56f513b6899e",
+      "dimensions": {
+        "height": 800,
+        "width": 533
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "AI-generated surreal composite of Sean Combs head on a grey pigeon perched on the rim of a white toilet outdoors",
+      "emotions": [
+        "absurd",
+        "brainrot",
+        "shock",
+        "wtf"
+      ],
+      "use_when": [
+        "unhinged surreal brainrot non-sequitur or peak cursed debugging moments"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "serious or brand-sensitive deliverables",
+        "sensitive crime or abuse topics"
+      ],
+      "audience": [
+        "global"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "AI-generated surreal brainrot composite of Sean Combs head on a pigeon perched on a toilet; placed in unhinged by explicit user override.",
+      "source": "ai-brainrot-composite",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
+    },
+    {
       "id": "diem-lo-kontol",
       "tier": "unhinged",
       "file": "diem-lo-kontol.jpg",
@@ -3460,6 +4180,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "ngetik-apa-ngentot",
+      "tier": "unhinged",
+      "file": "ngetik-apa-ngentot.jpg",
+      "rel_path": "meme-approved/meme-unhinged/ngetik-apa-ngentot.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/ngetik-apa-ngentot.jpg",
+      "source_filename": "ngetik apa ngentot.jpg",
+      "sha256": "de11692927df91489ee7bd47c3af99df7c9aff5ba518b5d9bbba41fd5f8113e1",
+      "dimensions": {
+        "height": 724,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "NGETIK APA NGENTOT",
+      "alt_text": "Blurred smiling man in glasses against a brick wall with bold white explicit Indonesian caption NGETIK APA NGENTOT",
+      "emotions": [
+        "disbelief",
+        "roast",
+        "frustration",
+        "unhinged"
+      ],
+      "use_when": [
+        "unhinged-mode Indonesian reaction to baffling code, broken prompts, or absurd takes"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "explicit",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian explicit profanity reaction macro with play overlay watermark and blurred edit band; strictly unhinged.",
+      "source": "indonesian-brickwall-macro",
+      "license_status": "editorial_noncommercial",
+      "watermark": "play (center overlay)",
+      "date_added": "2026-12-14",
+      "review_after": "2027-03-14"
     },
     {
       "id": "otak-dipake-anjing",

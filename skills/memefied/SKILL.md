@@ -91,16 +91,22 @@ Every deliverable is divided into two strict zones. Never blur them:
 
 URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/{id}.jpg`
 
-### Classic (66 — default `/memefied`)
+### Classic (81 — default `/memefied`)
 
+- `akal-akalan-hopeless-romantic` (id-en) — teasing, hopeless-romantic, ironic-excuse, playful | "akal-akalan hopeless romantic"
 - `aku-unair` (id) — pride, hype, campus-flex, ironic-flex | "AKU UNAIR"
 - `anime-exasperated-facepalm` (textless) — exasperation, cooked, disbelief, despair
 - `barbie-screaming-phone-brainrot` (textless) — unhinged-joy, cackling, chaotic, overwhelmed
 - `bed-of-nails-beban-akademik` (id) — burnout, stress, pain, campus | "tidur dengan beban akademik"
+- `blackbeard-writing-quill` (textless) — locked-in, peak-writing, scheming, poetic
 - `blob-brainrot-colorful` (textless) — chaotic, euphoria, brainrot, sensory-overload
+- `bocchi-alamak` (id, inline-only) — panic, dismay, shock, oh-no | "ALAMAK"
 - `cat-crt-locked-in` (en) — focus, locked-in, grind, determination | "LOCKED IN"
+- `cat-explosion-life-update` (en) — chaotic-calm, status-update, irony, unfazed | "Life update."
 - `cat-explosion-time-to-lock-in` (en) — focus, determination, crunch, locked-in | "time to lock in."
 - `cat-gacor-shaka` (textless) — win, approval, hype, gacor
+- `cat-gavel-approved` (en, inline-only) — approval, stamp, consensus, verdict | "Approved!"
+- `cat-gigachad-sigma` (textless) — smug, aura, stoic, locked-in
 - `cat-ingpo-diterima` (id, inline-only) — acknowledgment, approval, chill, agreement | "INGPO DITERIMA"
 - `cat-is-this-ragebait` (en) — skepticism, suspicion, disbelief, deadpan | "is this ragebait?"
 - `cat-let-me-think` (en) — thinking, curiosity, pondering, analysis | "Let me think"
@@ -109,9 +115,11 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `cat-my-reaction-to-that-information` (en) — shock, deadpan, overwhelmed, disbelief | "My reaction to that information"
 - `cat-nerd-glasses-1` (textless) — nerd, ackchyually, pedantic, explanatory
 - `cat-nerd-glasses-2` (textless) — nerd, ackchyually, pedantic, explanatory
+- `cat-sajadah-ya-allah-tolong` (id-en) — pleading, overwhelmed, desperation, relatable-pain | "i know i'm strong but, ya Allah tolong"
 - `cat-sorry-praying` (textless) — apology, pleading, humility, caveat
 - `cat-thinking-chin-paw` (textless) — thinking, curiosity, pondering, skepticism
 - `chill-dog-sunset` (textless) — peace, acceptance, unbothered, relief
+- `chimp-no-thanks-i-use-ai` (en) — self-deprecation, satire, irony, tech-humor | "No thanks i use ai"
 - `classroom-sekedar-informasi` (id) — announcement, deadpan, mock-formal, fyi | "sekedar informasi"
 - `crow-an-iq-too-high` (en) — clever, ironic-genius, smug, nerd | "AN IQ TOO HIGH?"
 - `crying-glowing-paper-peak` (textless) — awe, masterpiece, moved, peak
@@ -127,6 +135,7 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `itu-gak-respek-banget-wok` (id) — disapproval, teasing, disappointment, playful | "ITU GAK RESPEK BANGET WOK.. 😓"
 - `jarvis-balas-semester-depan` (id) — determination, copium, comeback, campus | "Jarvis, kita balas semester depan"
 - `jcole-hold-up` (textless) — pause, curiosity, let-him-cook, skepticism
+- `jerry-cheese-gak-ngotak` (id) — disbelief, absurd, exasperation, surreal | "GAK NGOTAK.."
 - `kevin-hart-yth-kesuksesan` (id) — mock-formal, manifesting, ambition, ready | "Yth. Kesuksesan Ditunggu kehadirannya, saya sudah siap."
 - `leclerc-ekspektasinya-tolong-dijaga` (id) — caution, realism, deadpan, caveat | "ekspektasinya tolong dijaga"
 - `lego-bruce-wayne-awe` (textless) — awe, admiration, speechless, starstruck
@@ -138,10 +147,14 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `monkey-verifikasi-berhasil` (id) — approval, passed, auth, deadpan | "VERIFIKASI BERHASIL"
 - `nerd-owalah-iya-paham` (id) — realization, understanding, nerd, ironic-nod | "OWALAH IYA PAHAM PAHAM"
 - `patrick-drooling-dumb` (textless) — confusion, brain-melt, 404-coded, overwhelmed
+- `patrick-mantap-jejak-digital` (id) — callout, receipts, smug, caught-in-4k | "MANTAP JEJAK DIGITAL"
 - `patrick-monk-peak` (en) — praise, awe, masterpiece, deadpan | "Peak."
+- `patrick-syap-sya-catat` (id) — noted, deadpan, reluctant-compliance, takeaways | "SYAP SYA CATAT"
 - `patrick-water-jug-dumb` (textless) — clueless, brain-empty, 404-coded, goofy
 - `physics-banyak-gaya` (id) — teasing, pun, receh, skepticism | "banyak gaya"
+- `rock-mona-lisa-eyebrow` (textless) — skepticism, deadpan, suspicion, absurd-class
 - `roll-safe-cerdas` (id, inline-only) — clever, ironic-genius, smug, sarcastic | "CERDAS"
+- `shakespeare-peeking-you` (en) — praise, poetic, ironic-genius, writing | "Shakespeare You"
 - `shannon-sharpe-suit-welcome` (textless) — confidence, ready, welcome, smug
 - `shaq-semester-aint-done` (en) — burnout, exhaustion, timeout, deadpan | "the semester ain't done but i am"
 - `skeleton-duh-gusti` (id, inline-only) — exasperation, drama, despair, tired | "DUH GUSTI 😭"
@@ -156,6 +169,8 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `tai-lung-shocked-panic` (textless) — panic, horror, meltdown, debugging
 - `telepathic-brains-connection` (textless) — sync, shared-braincell, scheming, telepathy
 - `thousand-yard-stare-war` (textless) — shellshocked, exhaustion, dread, traumatized-by-code
+- `tom-lu-itu-ga-diajak` (id, inline-only) — dismissive, teasing, deadpan, scope-creep | "LU ITU GA DI AJAK"
+- `udah-yapping-nya` (id-en) — impatient, tldr, deadpan, exasperation | "UDAH YAPPING NYA?"
 - `umbrella-wo-ya-boleh-wong-ditawari` (id) — eager, yes, opportunistic, playful | "WO YA BOLEH WONG DITAWARI"
 - `underwater-deep-learning` (en, inline-only) — pun, nerd, study, deadpan | "DEEP LEARNING"
 - `yellow-man-son-crying` (en) — dying-laughing, disbelief, comedic-despair, overwhelmed | "Son 😭"
