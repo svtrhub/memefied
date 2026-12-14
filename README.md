@@ -44,7 +44,7 @@ npx skills add svtrhub/memefied
 
 ### Antigravity
 
-- **Global (all repos):** copy or symlink `skills/memefied` into `~/.gemini/config/skills/memefied`
+- **Global (all repos):** copy `skills/memefied` into `~/.gemini/config/skills/memefied` (use a real folder copy on Windows, not a symlink or junction)
 - **Single workspace:** copy `skills/memefied` into `.agents/skills/memefied`
 
 ### Claude Code / Cursor / Codex
@@ -53,7 +53,7 @@ Copy `skills/memefied/` into `.claude/skills/memefied/` (or your agent's skills 
 
 ### Web Agents (Gemini / ChatGPT / Claude)
 
-Paste or link [skills/memefied/SKILL.md](skills/memefied/SKILL.md). All 81 classic meme IDs and CDN URLs live inside that single file.
+Paste or import the raw [SKILL.md](https://raw.githubusercontent.com/svtrhub/memefied/main/skills/memefied/SKILL.md) file (source: [skills/memefied/SKILL.md](skills/memefied/SKILL.md)). All 81 classic meme IDs and CDN URLs live inside that single file.
 
 ---
 
