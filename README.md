@@ -21,8 +21,8 @@ Your agent splits each deliverable into two zones:
 
 ### Two Modes
 
-- **`/memefied` (default):** dry, understated internet prose plus `meme-approved/meme-classic/` (53 clean memes). No profanity, no politics, safe for docs and client decks.
-- **`/memefied --unhinged`:** roasty banter aimed at broken builds, legacy code, and 2 a.m. deadlines, plus `meme-approved/meme-unhinged/` (13 explicit, mild-insult, and political-satire memes). Hard limits stay locked: zero slurs, hate speech, or tragedy jokes.
+- **`/memefied` (default):** dry, understated internet prose plus `meme-approved/meme-classic/` (81 clean memes). No profanity, no politics, safe for docs and client decks.
+- **`/memefied --unhinged`:** roasty banter aimed at broken builds, legacy code, and 2 a.m. deadlines, plus `meme-approved/meme-unhinged/` (21 explicit, mild-insult, and political-satire memes). Hard limits stay locked: zero slurs, hate speech, or tragedy jokes.
 
 ### Built for EN + Indonesian (*Campur Kode*)
 
@@ -53,7 +53,7 @@ Copy `skills/memefied/` into `.claude/skills/memefied/` (or your agent's skills 
 
 ### Web Agents (Gemini / ChatGPT / Claude)
 
-Paste or link [skills/memefied/SKILL.md](skills/memefied/SKILL.md). All 66 meme IDs and CDN URLs live inside that single file.
+Paste or link [skills/memefied/SKILL.md](skills/memefied/SKILL.md). All 81 classic meme IDs and CDN URLs live inside that single file.
 
 ---
 
@@ -64,7 +64,7 @@ Pick your mode in any prompt:
 - **Clean mode:**
   > `/memefied` To add some classic witty memes
 - **Unhinged mode:**
-  > `/memefied --unhinged` To turn your agents into a meaner version of that Reza Auditore addcicted friend
+  > `/memefied --unhinged` To turn your agents into a meaner version of that Reza Auditore addicted friend
 - **Rewrite mode:**
   > `/memefied --rewrite` Rewrite your boring sh*t into actually enjoyable stuff 
 - **Optional modifiers:** `--lang en|id|mix`, `--no-memes`, `--triage`
@@ -90,10 +90,10 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
     ├── references/                        # Progressive-disclosure guides (voice, slang, formats, rewrite, triage)
     ├── scripts/                           # select-meme.mjs, approve-meme.mjs, validate-manifest.mjs
     └── assets/
-        ├── manifest.json                  # CHIME-enhanced metadata index (66 memes)
+        ├── manifest.json                  # CHIME-enhanced metadata index (102 memes)
         ├── meme-approved/
-        │   ├── meme-classic/              # 53 clean memes (default)
-        │   └── meme-unhinged/             # 13 explicit / mild-insult / political-satire memes
+        │   ├── meme-classic/              # 81 clean memes (default)
+        │   └── meme-unhinged/             # 21 explicit / mild-insult / political-satire memes
         └── meme-pending/                  # Drop zone for new & PR-submitted memes awaiting review
 ```
 

@@ -1,7 +1,6 @@
 name: Submit a Meme
 description: Propose a new meme image for the memefied curated library
 title: "[Meme]: "
-labels: ["meme-submission", "triage"]
 body:
   - type: markdown
     attributes:

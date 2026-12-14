@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-THIRD-PARTY MEME ASSET NOTICE
-
-The MIT License above applies to the skill instructions, documentation, metadata
-schemas, and helper scripts in this repository. Individual meme images under
-`skills/memefied/assets/meme-approved/` may depict third-party copyrighted
-characters, media stills, artwork, or public figures and are tagged with their
-respective `license_status` (`editorial_noncommercial` or `public_domain`) in
-`skills/memefied/assets/manifest.json`. Users are responsible for verifying
-rights and clearances prior to commercial or paid distribution.
