@@ -23,6 +23,5 @@ jobs:
       - name: Validate meme manifest and image assets
         run: node skills/memefied/scripts/validate-manifest.mjs
 
-      - name: Selector CLI regression checks
-        run: |
-          node -e "const { execFileSync } = require('node:child_process'); const r = JSON.parse(execFileSync('node', ['skills/memefied/scripts/select-meme.mjs', '--emotion', 'zzzznomatch', '--json'], { encoding: 'utf8' })); if (r.count !== 0) process.exit(1); const ok = JSON.parse(execFileSync('node', ['skills/memefied/scripts/select-meme.mjs', '--emotion', 'skepticism', '--lang', 'en', '--json'], { encoding: 'utf8' })); if (ok.count < 1 || ok.results.some((x) => x.tier !== 'classic')) process.exit(1); console.log('Selector regression checks passed.');"
+      - name: Run script smoke tests
+        run: node --test skills/memefied/scripts/smoke.test.mjs

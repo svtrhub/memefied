@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-13",
+  "schema_version": "1.1.0",
+  "snapshot_date": "2026-12-14",
   "cdn_base": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets",
   "memes": [
     {
@@ -11,6 +11,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/akal-akalan-hopeless-romantic.jpg",
       "source_filename": "akal-akalan hopeless romantic.jpg",
       "sha256": "ba422eef47edf0140d8867d0f699fdd3ce474974e114518f47bea1703f86f7fd",
+      "dhash": "2b3b1b0b0d150505",
       "dimensions": {
         "height": 736,
         "width": 736
@@ -56,6 +57,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/aku-unair.jpg",
       "source_filename": "Aku UNAIR.jpg",
       "sha256": "12a5834a1fca5988ea9b89992da859f075a360d2fda89d8d229797318bfb2965",
+      "dhash": "472d2e1b3b5c1b59",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -101,6 +103,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/anime-exasperated-facepalm.jpg",
       "source_filename": "you cooked bruh.jpg",
       "sha256": "d5d1c8eba602f54a12e431956fa643d58064fa87b07cc8e1a0394e9a9429ac0c",
+      "dhash": "796968e8ec557113",
       "dimensions": {
         "width": 735,
         "height": 592
@@ -147,6 +150,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/barbie-screaming-phone-brainrot.jpg",
       "source_filename": "barbie brainrot.jpg",
       "sha256": "598311cd2b803275fecda655e1a3169fea7f9540ae0d10db0a6012ce9c700aa4",
+      "dhash": "2b6e5947327271c3",
       "dimensions": {
         "width": 720,
         "height": 720
@@ -193,6 +197,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/bed-of-nails-beban-akademik.jpg",
       "source_filename": "tidur dengan bebas akademik.jpg",
       "sha256": "4c0b9566595345247a027c008cc05b8142e83ff118172e682b7eca8b7f78057d",
+      "dhash": "0c0f0f151b1c0000",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -238,6 +243,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/blackbeard-writing-quill.jpg",
       "source_filename": "shakespeare 2.jpg",
       "sha256": "886d50c2cd1d81fdc6a71bb5c858cd255aa2464e9e7c28a9803430224967a36f",
+      "dhash": "3cbc48374fffefef",
       "dimensions": {
         "height": 800,
         "width": 640
@@ -283,6 +289,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/blob-brainrot-colorful.jpg",
       "source_filename": "brainrot colorful.jpg",
       "sha256": "6858b050c589256f22627ba35d2aeb92d7acc61f20b796d6f07e275d2a735c98",
+      "dhash": "4626452c8d05d5e8",
       "dimensions": {
         "width": 735,
         "height": 593
@@ -329,6 +336,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/bocchi-alamak.jpg",
       "source_filename": "alamak.jpg",
       "sha256": "74c615a752d09f893d4618ddd64afdc6d7e6df92f036241c5c320a418cde771b",
+      "dhash": "94a5a4615595d4e8",
       "dimensions": {
         "height": 320,
         "width": 320
@@ -374,6 +382,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-crt-locked-in.jpg",
       "source_filename": "lock in.jpg",
       "sha256": "db05949edcf959b12215e7cdd8b0c74415c70dabd2eb28485155a2af94bf2273",
+      "dhash": "13133b3713170f17",
       "dimensions": {
         "height": 512,
         "width": 512
@@ -419,6 +428,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-explosion-life-update.jpg",
       "source_filename": "cat life update.jpg",
       "sha256": "afcb4bb3418e0469b9d9fe00520f1e29f852b5c4c2a3653d445a69c58d0feedd",
+      "dhash": "1b1a18183c3968e8",
       "dimensions": {
         "height": 714,
         "width": 735
@@ -464,6 +474,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-explosion-time-to-lock-in.jpg",
       "source_filename": "time to lock in.jpg",
       "sha256": "161b8b992e54d8146d550ac4dbfba49c89334d31946736d74f78045ac2d6e95e",
+      "dhash": "5f5f78585915cc60",
       "dimensions": {
         "width": 607,
         "height": 800
@@ -511,6 +522,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-gacor-shaka.jpg",
       "source_filename": "gacor.jpg",
       "sha256": "15630def872449b64671997cd53e452d7a2b17325236dcff99f625f39168fa42",
+      "dhash": "8e8e65494113577a",
       "dimensions": {
         "width": 735,
         "height": 688
@@ -558,6 +570,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-gavel-approved.jpg",
       "source_filename": "cat approved.jpg",
       "sha256": "efad234e528f36500d978917907632cd63657624f8a8f64e518fd203126161b7",
+      "dhash": "076f471d3e2c5616",
       "dimensions": {
         "height": 200,
         "width": 200
@@ -603,6 +616,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-gigachad-sigma.jpg",
       "source_filename": "cat sigma.jpg",
       "sha256": "d2865cbcc67b2883988d684d0f3f00a7145efc86aef18c7aabb55a79461377f8",
+      "dhash": "385c343333131733",
       "dimensions": {
         "height": 664,
         "width": 736
@@ -648,6 +662,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-ingpo-diterima.jpg",
       "source_filename": "cat Ingpo diterima.jpg",
       "sha256": "f7101c45be61b5ed97ebf764e1513087b4d6f333f4b776bd9651eb267b18f153",
+      "dhash": "aaa8b2236323cdc8",
       "dimensions": {
         "width": 321,
         "height": 275
@@ -694,6 +709,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-is-this-ragebait.jpg",
       "source_filename": "cat is this ragebait.jpg",
       "sha256": "4c89e933866c911836785f14049da162e3fed73081d755f5fc40f550e7327ba0",
+      "dhash": "301000080101191b",
       "dimensions": {
         "width": 735,
         "height": 723
@@ -741,6 +757,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-let-me-think.jpg",
       "source_filename": "cat let me think.jpg",
       "sha256": "b842f3ce59f06b81d31668661fefe04c999393e71b49f3351e50e5eb2315da83",
+      "dhash": "0a07070b27273137",
       "dimensions": {
         "width": 736,
         "height": 753
@@ -787,6 +804,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-mewing.jpg",
       "source_filename": "cat mewing.jpg",
       "sha256": "862635664313fc72346c86fb449bfb8dec98649b716e0030d1543346b58a7e17",
+      "dhash": "6a28cccc8ec98800",
       "dimensions": {
         "width": 735,
         "height": 639
@@ -832,6 +850,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-mwehehehe.jpg",
       "source_filename": "cat mwehehehe.jpg",
       "sha256": "ab16ac7312569c5c09426a2b6cfc2802981e1ebfeaefe5cf31f33f6480d45c02",
+      "dhash": "dc9e8e76e6ee38dc",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -877,6 +896,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-my-reaction-to-that-information.jpg",
       "source_filename": "cat my reaction to that information.jpg",
       "sha256": "f63a591786ad62d9765fb6d30a99449e1236a72d1ee7e656ed9127cfb807fe4d",
+      "dhash": "962859a9e8e01765",
       "dimensions": {
         "height": 800,
         "width": 641
@@ -923,6 +943,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-nerd-glasses-1.jpg",
       "source_filename": "cat nerd 1.jpg",
       "sha256": "9bfadf13f3f5370f1444efb6d1d41c43da343b5a20d12a3047a171956d095ef0",
+      "dhash": "79dea3334859a868",
       "dimensions": {
         "width": 564,
         "height": 553
@@ -969,6 +990,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-nerd-glasses-2.jpg",
       "source_filename": "cat nerd 2.jpg",
       "sha256": "273d5d9605d67a1c6688b8e3b1ed2bb6fcd1f1b941a7d11764bd2de31b431de0",
+      "dhash": "60a341c94c081c00",
       "dimensions": {
         "width": 512,
         "height": 512
@@ -1015,6 +1037,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-sajadah-ya-allah-tolong.jpg",
       "source_filename": "i know im strong.jpg",
       "sha256": "8978092f10d1997812dac42b4891d632611687f2509329f64c8743b39d09f6a3",
+      "dhash": "821818c84b9b33cc",
       "dimensions": {
         "height": 736,
         "width": 736
@@ -1060,6 +1083,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-sorry-praying.jpg",
       "source_filename": "cat sorry.jpg",
       "sha256": "9c6e6caaaa2476205fa66a7507377f75cad1d9744e197e199fbb8b7280f7461f",
+      "dhash": "f9fa5e2a1a3e3af1",
       "dimensions": {
         "width": 735,
         "height": 717
@@ -1105,6 +1129,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-thinking-chin-paw.jpg",
       "source_filename": "cat thinking.jpg",
       "sha256": "78f4eb6fbf6ad77472890dd7fa6026fd6eac587da2a93aa2fd5bd57e6312787f",
+      "dhash": "ce98103010080101",
       "dimensions": {
         "width": 713,
         "height": 800
@@ -1151,6 +1176,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/chill-dog-sunset.jpg",
       "source_filename": "chill dog.jpg",
       "sha256": "228cc11245acdfa007815e1eb5c12de2140dae3eaca79dc8b85b17cd4b49bc83",
+      "dhash": "3e3d3e3e7e3e1e91",
       "dimensions": {
         "width": 736,
         "height": 522
@@ -1196,6 +1222,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/chimp-no-thanks-i-use-ai.jpg",
       "source_filename": "no thanks i use ai.jpg",
       "sha256": "4904e6d73d1bade766f38fce3d9afa715a79a390f328e00ba792bcd2fee5849e",
+      "dhash": "5f3b5b596d6b4b10",
       "dimensions": {
         "height": 699,
         "width": 736
@@ -1241,6 +1268,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/classroom-sekedar-informasi.jpg",
       "source_filename": "sekedar informasi.jpg",
       "sha256": "1836a11beee09df142e59866b8391df660f5d4e99fe7026d347f2a0cd29daf30",
+      "dhash": "33acac1518183210",
       "dimensions": {
         "width": 735,
         "height": 766
@@ -1287,6 +1315,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/crow-an-iq-too-high.jpg",
       "source_filename": "an iq too high.jpg",
       "sha256": "00ce2ee8cc5c1a2e22c675549629f3bdce7d7449e0a613b464c79ba801d43c8d",
+      "dhash": "327acee0a0a86240",
       "dimensions": {
         "width": 735,
         "height": 490
@@ -1334,6 +1363,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/crying-glowing-paper-peak.jpg",
       "source_filename": "peak 2.jpg",
       "sha256": "c71f304862a3368fad1e84ea51fd8033ad14af75aa2c18f415d731ec4b961699",
+      "dhash": "f8cccecccec6c2c0",
       "dimensions": {
         "width": 735,
         "height": 561
@@ -1380,6 +1410,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/emo-mewing.jpg",
       "source_filename": "emo mewing.jpg",
       "sha256": "49fec7ed240da5fe0fefa40edc65dac4b0496b6f28ce6ce3a989f445db6cccda",
+      "dhash": "3f0f0b3b3f371f0e",
       "dimensions": {
         "height": 428,
         "width": 481
@@ -1425,6 +1456,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/emo-sad-downcast.jpg",
       "source_filename": "emo sad.jpg",
       "sha256": "1ea666ce11e577c51f755d4b1984e98b0110cea73777027b55be4468d30f226e",
+      "dhash": "610f330b0b0b0b06",
       "dimensions": {
         "height": 536,
         "width": 736
@@ -1470,6 +1502,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/emo-shrug-dont-know.jpg",
       "source_filename": "emo dont know.jpg",
       "sha256": "fb9b8f5e800d37cad42df2e1d75472f08bdefbc9c16d98f1ffe2d4e72a825e11",
+      "dhash": "06060e475b1f1f06",
       "dimensions": {
         "height": 619,
         "width": 637
@@ -1515,6 +1548,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/gauge-truth-lie.jpg",
       "source_filename": "truth lie.jpg",
       "sha256": "b30d3f5363aeee734d4531efa8b4284a87500d0dab6e1e2cbd75a100a75a9264",
+      "dhash": "e8e8b05479393b0e",
       "dimensions": {
         "width": 736,
         "height": 414
@@ -1561,6 +1595,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/hamster-brainrot-unicorn.jpg",
       "source_filename": "brainrot unicorn.jpg",
       "sha256": "a16ec578b7f6941e85ee99659e815e6d6d7c0870e652083a0a3b09f8d3c9e991",
+      "dhash": "977369efa3ea9739",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -1606,6 +1641,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/hamster-sip-sya-catat.jpg",
       "source_filename": "sip sya catat.jpg",
       "sha256": "85abc161455edcd665e4aff82b2ba746ede5a3d4bd3ee7ee784891d17e5bca8c",
+      "dhash": "eac2e0e0e0e0e060",
       "dimensions": {
         "width": 720,
         "height": 778
@@ -1653,6 +1689,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/ipk-lu-gimana-aman.jpg",
       "source_filename": "IPK lu gimana aman.jpg",
       "sha256": "853bd5512d5a74c647f4ce0ea5d2debf22336194dba75bc105dad3f068f849a8",
+      "dhash": "92f4f57571797365",
       "dimensions": {
         "width": 735,
         "height": 732
@@ -1698,6 +1735,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/ishowspeed-suspicious-point.jpg",
       "source_filename": "ishowspeed 2.jpg",
       "sha256": "2edcb1af717294020e3939efd4259c4d9c0ef253aace16d231e3d8a8b447eee0",
+      "dhash": "7163a387e6055098",
       "dimensions": {
         "height": 630,
         "width": 736
@@ -1743,6 +1781,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/ishowspeed-trying-not-to-laugh.jpg",
       "source_filename": "Ishowspeed 1.jpg",
       "sha256": "84bc2ca5cffb54e54d25299ad48da77a7f9d0fe577c97a0ff5ef747cb9ee73de",
+      "dhash": "e64d1eb03bb39286",
       "dimensions": {
         "height": 667,
         "width": 736
@@ -1788,6 +1827,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/itu-gak-respek-banget-wok.jpg",
       "source_filename": "itu gak respek banget wok.jpg",
       "sha256": "3f8b3fbbe6443d8ac7d1f7d533acb91a0dc2560e1b8409626e65cfad4559b9b3",
+      "dhash": "6a0d1630313393ae",
       "dimensions": {
         "height": 734,
         "width": 661
@@ -1833,6 +1873,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/jarvis-balas-semester-depan.jpg",
       "source_filename": "kita balas di semester depan 😈.jpg",
       "sha256": "06648808494ce08ff15ea91c70552ec2eed9c468baf70585f10f7557ea972c54",
+      "dhash": "b27af070f061292b",
       "dimensions": {
         "width": 720,
         "height": 634
@@ -1879,6 +1920,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/jcole-hold-up.jpg",
       "source_filename": "hold up.jpg",
       "sha256": "b75960ff56144bbad9ca05300652c32936fa70707256dc439fc4cd2fc38f66c4",
+      "dhash": "0e0a051505070e06",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -1925,6 +1967,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/jerry-cheese-gak-ngotak.jpg",
       "source_filename": "gak ngotak.jpg",
       "sha256": "2ec9d9372e6e88e8ec3dbe5a5e9000a7c7a4abdb75c425681c2a98b45aadcb5f",
+      "dhash": "5445119393cf6f2c",
       "dimensions": {
         "height": 652,
         "width": 680
@@ -1970,6 +2013,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/kevin-hart-yth-kesuksesan.jpg",
       "source_filename": "yth kesuksesan.jpg",
       "sha256": "0f2dc4d0cf0fffc194b5d80c7b54f9d5fcd0db782402fdcf0419cba2dc161c4d",
+      "dhash": "d69ad4f0f0f0f0f0",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -2016,6 +2060,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/leclerc-ekspektasinya-tolong-dijaga.jpg",
       "source_filename": "ekspektasinya tolong dijaga.jpg",
       "sha256": "1118514e90285c2817f86c3aa472f2c61ce62c028bd6b5db8f24f29c450cb766",
+      "dhash": "d81f8d4f1b4e6e47",
       "dimensions": {
         "width": 735,
         "height": 726
@@ -2062,6 +2107,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/lego-bruce-wayne-awe.jpg",
       "source_filename": "lego in love.jpg",
       "sha256": "02853a1ab6a930794db4cea784bc50470a64768e10ba7a49976e982f1d10035c",
+      "dhash": "b4948c483a4edbc2",
       "dimensions": {
         "height": 703,
         "width": 736
@@ -2107,6 +2153,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/lego-bukankah-ini-my.jpg",
       "source_filename": "lego bukankah ini my....jpg",
       "sha256": "785288ac5cdae7e8060ea3ab51a7a53edc036b822c66a8016edb4fe0d79caaed",
+      "dhash": "70e0c8d4ccc44e60",
       "dimensions": {
         "width": 720,
         "height": 796
@@ -2152,6 +2199,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/mail-kebal-when-yah.jpg",
       "source_filename": "Kebal when yh 😭.jpg",
       "sha256": "12cab77ea621ccf2eb5e02c68935a24178ba226f0d0a62482d987708e459ad33",
+      "dhash": "e462273c79fb7778",
       "dimensions": {
         "width": 459,
         "height": 460
@@ -2198,6 +2246,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/minion-hoverboard-how-bro-felt.jpg",
       "source_filename": "tuff minion.jpg",
       "sha256": "0b7dc83c360bc28799b92456bafd2d0aeb6961856fd7822c7ffdd1e8fadf5d3c",
+      "dhash": "f668de2e2d3db3ea",
       "dimensions": {
         "height": 451,
         "width": 498
@@ -2243,6 +2292,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/monkey-mischievous-wink.jpg",
       "source_filename": "[mischeavous].jpg",
       "sha256": "b8b967c96b44a31d59f5e12dabbd6275c7a8ef44f2019efc858a2d5e996f1da0",
+      "dhash": "b3227236d4b5af0f",
       "dimensions": {
         "width": 456,
         "height": 456
@@ -2290,6 +2340,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/monkey-neuron-activation.jpg",
       "source_filename": "monkey neuron activation.jpg",
       "sha256": "2d1ffe306757e0dc1fff85462d4cfec991cb2999e606c4f57db57a5f5391f2d9",
+      "dhash": "8e070787191d0e39",
       "dimensions": {
         "height": 354,
         "width": 374
@@ -2335,6 +2386,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/monkey-verifikasi-berhasil.jpg",
       "source_filename": "verifikasi berhasil.jpg",
       "sha256": "7a103bc9b7a0fecdd4073432d24274e84318a5c1c15e47fb27223c64526c1376",
+      "dhash": "49471f1b272b0f0f",
       "dimensions": {
         "width": 735,
         "height": 740
@@ -2381,6 +2433,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/nerd-owalah-iya-paham.jpg",
       "source_filename": "owalah iya paham paham.jpg",
       "sha256": "1b7610ec364ec0c3bbf22d6f4c7c3a61f5a196e3829482ee82d078fef965cc7e",
+      "dhash": "33370f0707170704",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -2427,6 +2480,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-drooling-dumb.jpg",
       "source_filename": "patrick dumb 2.jpg",
       "sha256": "5babdcba7c8423676fc6e0f31fa424709824f37ac5c33cea2ae3a7043d6a884c",
+      "dhash": "51d3d0d01d666ae4",
       "dimensions": {
         "width": 399,
         "height": 392
@@ -2473,6 +2527,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-mantap-jejak-digital.jpg",
       "source_filename": "mantap jejak digital.jpg",
       "sha256": "f3bb4162bfdbbcfe115e596ec61930e8f0fbda7b261186f5405af06f68282c96",
+      "dhash": "c8888ad89a98b878",
       "dimensions": {
         "height": 540,
         "width": 720
@@ -2518,6 +2573,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-monk-peak.jpg",
       "source_filename": "peak 1.jpg",
       "sha256": "f09d312d19d9c4819a40dedd70a24862dbc7cb003b46163dc82c21e4fe869a0b",
+      "dhash": "0b21a3abdae2f0f0",
       "dimensions": {
         "width": 480,
         "height": 476
@@ -2564,6 +2620,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-syap-sya-catat.jpg",
       "source_filename": "syap sya catat.jpg",
       "sha256": "47c0e1caffbbdad43fdefe00e80d9f140a55fbe9e82c05a54c26044f21a88472",
+      "dhash": "dc96282678397cf2",
       "dimensions": {
         "height": 512,
         "width": 512
@@ -2609,6 +2666,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-water-jug-dumb.jpg",
       "source_filename": "patrick dumb 1.jpg",
       "sha256": "76c38fd419798b0b5d2fe2fc4a747d3a1f6a243d0921ebb60c15bd4d28b4b50a",
+      "dhash": "e1e8f0742ce5c284",
       "dimensions": {
         "width": 735,
         "height": 725
@@ -2655,6 +2713,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/physics-banyak-gaya.jpg",
       "source_filename": "banyak gaya.jpg",
       "sha256": "74b089d1cdc23f63cae7ee5803fd27d9108a79dd9fa504fdcef680b8b319f92a",
+      "dhash": "6f0b0e4f2f182755",
       "dimensions": {
         "width": 379,
         "height": 385
@@ -2703,6 +2762,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/rock-mona-lisa-eyebrow.jpg",
       "source_filename": "rock mona lisa.jpg",
       "sha256": "30975db996571c6e8e9e47019b8441daf9d275d2c0dedc6696f1483a7692520a",
+      "dhash": "fcbcd9f173323899",
       "dimensions": {
         "height": 800,
         "width": 450
@@ -2748,6 +2808,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/roll-safe-cerdas.jpg",
       "source_filename": "mas bro cerdas.jpg",
       "sha256": "12e2d8bd5e10b53720e60bde103672152fc5b8e3c6485d16d74cb05b6bc52ee4",
+      "dhash": "d5ddcb5f2e2c2c3d",
       "dimensions": {
         "height": 226,
         "width": 213
@@ -2793,6 +2854,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/shakespeare-peeking-you.jpg",
       "source_filename": "shakespeare 1.jpg",
       "sha256": "5e8393acbb773960d3a3146c02d2efee345538c03139a6647af430929c57534b",
+      "dhash": "3031716326666701",
       "dimensions": {
         "height": 573,
         "width": 736
@@ -2838,6 +2900,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/shannon-sharpe-suit-welcome.jpg",
       "source_filename": "man haha.jpg",
       "sha256": "9e6ded802e72dd926a280dc5b41e3563ef6027a97da0dbb285b1b9e3fa9a224e",
+      "dhash": "d4cd4e0f1614cccc",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -2883,6 +2946,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/shaq-semester-aint-done.jpg",
       "source_filename": "the semester aint done but i am.jpg",
       "sha256": "474b82d16cbc6e3631e1ddb53135aa2b67537985291776981eba0e37656c4094",
+      "dhash": "f8f0b49cf49cb8d8",
       "dimensions": {
         "width": 735,
         "height": 753
@@ -2929,6 +2993,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/skeleton-duh-gusti.jpg",
       "source_filename": "DUH GUSTI 😭.jpg",
       "sha256": "ba811d6d11f4dccb32e296e68c31ebb59de86801a4ff12b47ecef568e62d72d9",
+      "dhash": "b2e230ccc0c0c040",
       "dimensions": {
         "width": 217,
         "height": 232
@@ -2975,6 +3040,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/smiley-cihuyyy.jpg",
       "source_filename": "cihuyyy.jpg",
       "sha256": "5b347e540578cf3bd41fcd43c60de4e586a65e21b0975655f62842a1948cbb59",
+      "dhash": "0e17333b2d031317",
       "dimensions": {
         "width": 512,
         "height": 512
@@ -3020,6 +3086,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/sonic-singkat-ajh.jpg",
       "source_filename": "sonic singkat ajh.jpg",
       "sha256": "8239d3c9dcb277c013b26d9d5dcb4c73e9494bef6555fd1c044edf08836db260",
+      "dhash": "d8ec2e8ece2e9c3c",
       "dimensions": {
         "width": 736,
         "height": 740
@@ -3067,6 +3134,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/spongebob-reading-long-script.jpg",
       "source_filename": "ai reading the script.jpg",
       "sha256": "07e451d3b876edfcd5e67ad37e856ed5e901065677b49cc8eea7961d733e52fa",
+      "dhash": "9ebb3ce4e54c8dc3",
       "dimensions": {
         "width": 735,
         "height": 731
@@ -3114,6 +3182,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/squid-game-cheering.jpg",
       "source_filename": "squid game yessss.jpg",
       "sha256": "4b8ce06ec034e7881d33524802592cf8e1f3bc2697700ed1a4a1b1b30ed8776e",
+      "dhash": "9ee6958a1b1ad8d1",
       "dimensions": {
         "width": 557,
         "height": 554
@@ -3160,6 +3229,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/squidward-kelas-king.jpg",
       "source_filename": "squidward kelas king.jpg",
       "sha256": "194dc22a14976417e0220fc38f8f08bd188c173acf4012e1495ebb8df412e925",
+      "dhash": "9a9ae8740a517068",
       "dimensions": {
         "width": 649,
         "height": 649
@@ -3205,6 +3275,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/streamers-feels-the-aura.jpg",
       "source_filename": "feels the aura.jpg",
       "sha256": "4eebe46045c168d848f698f5806b61bbf8485bda9c6d366b717462591943d394",
+      "dhash": "4cdc58579aaaa29a",
       "dimensions": {
         "width": 735,
         "height": 634
@@ -3250,6 +3321,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/subway-magnifying-glass-peak.jpg",
       "source_filename": "peak 3.jpg",
       "sha256": "acdd49fd02719cb0e28877b35c9011929a887f9f43506af9431185ccea972903",
+      "dhash": "5973327a70e45689",
       "dimensions": {
         "width": 736,
         "height": 711
@@ -3296,6 +3368,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/tai-lung-shocked-mild.jpg",
       "source_filename": "tai lung shocked 1.jpg",
       "sha256": "51e77594183c916226db1056fda531a06d4997ef3a7556295abc03b4f6aa004f",
+      "dhash": "7e77c7262c9292e2",
       "dimensions": {
         "width": 424,
         "height": 424
@@ -3342,6 +3415,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/tai-lung-shocked-panic.jpg",
       "source_filename": "tai lung shocked 2.jpg",
       "sha256": "55fc43d320b5fd9e0e0c29736779902dee5e09e0430681ceaca72e27f4b1275f",
+      "dhash": "982c4c0c88c1d1a9",
       "dimensions": {
         "width": 520,
         "height": 342
@@ -3388,6 +3462,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/telepathic-brains-connection.jpg",
       "source_filename": "mind.jpg",
       "sha256": "b46545b1b8d03a4eee6c9d028fe180162f66b115736c08c498caed3aac886bf3",
+      "dhash": "cc05076f2eae8680",
       "dimensions": {
         "height": 507,
         "width": 735
@@ -3433,6 +3508,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/thousand-yard-stare-war.jpg",
       "source_filename": "war.jpg",
       "sha256": "b0be54c6eb9492d0eda4352a320b79e95a9224e7435eb8b220aa6d98fbe3ff43",
+      "dhash": "67a9989c1e2e9f9b",
       "dimensions": {
         "width": 735,
         "height": 718
@@ -3479,6 +3555,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/tom-lu-itu-ga-diajak.jpg",
       "source_filename": "lu itu ga diajak.jpg",
       "sha256": "d1a8e42061e0ecdad6680968d526bd9ede28d23c7f38b831dc061adbd17f2f55",
+      "dhash": "3171a8ab1b362626",
       "dimensions": {
         "height": 300,
         "width": 300
@@ -3524,6 +3601,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/udah-yapping-nya.jpg",
       "source_filename": "udah yapping nya.jpg",
       "sha256": "3a8d64986b1023cc0b8c2b0e69f855bdda559ccb0df51b2f81321c6ffc604f08",
+      "dhash": "0713b336a6269d5c",
       "dimensions": {
         "height": 702,
         "width": 720
@@ -3569,6 +3647,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/umbrella-wo-ya-boleh-wong-ditawari.jpg",
       "source_filename": "Wo ya boleh Wong Ditawari.jpg",
       "sha256": "2448c2b1a840b19474701fbf4441964efe5fd76595271183d659f4dfe696d45c",
+      "dhash": "84922292c0450a42",
       "dimensions": {
         "width": 538,
         "height": 513
@@ -3614,6 +3693,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/underwater-deep-learning.jpg",
       "source_filename": "deep learning.jpg",
       "sha256": "2df3870af78941bba5b274c4534dba51af121acdb0318bd16bc83541e3a0ba48",
+      "dhash": "5f1f6363777c7997",
       "dimensions": {
         "width": 236,
         "height": 313
@@ -3661,6 +3741,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/yellow-man-son-crying.jpg",
       "source_filename": "son im crine.jpg",
       "sha256": "ec2cf1b6838d97f1866136be87329c34c919e961f75847b4276bf15e3043187d",
+      "dhash": "38b0bcecd4e478f3",
       "dimensions": {
         "width": 736,
         "height": 729
@@ -3706,6 +3787,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/anime-oh-my-fucking-god-bro.jpg",
       "source_filename": "oh my fucking god bro.jpg",
       "sha256": "40568e5d53d16da13272a481d0b58c2d49e0d928df9db4d5e02fa3df202f1192",
+      "dhash": "1c581858725cb8b8",
       "dimensions": {
         "width": 735,
         "height": 700
@@ -3751,6 +3833,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/bahlil-terus-terang.jpg",
       "source_filename": "bahlil terus terang.jpg",
       "sha256": "f3dcde2bbb819427e0740e0a2b7add76c53b70cfea5005df57b639e31b820f36",
+      "dhash": "4c4c0c0c0e0e1e0e",
       "dimensions": {
         "height": 715,
         "width": 715
@@ -3796,6 +3879,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cartoon-buat-baik-dibalas-kontol.jpg",
       "source_filename": "buat baik dibalas kontol.jpg",
       "sha256": "38b2cd795559bd45ee0879488844fc31b5e0ce3a97b8a9715fc5f26b71f3cd59",
+      "dhash": "36f5b797a3da3e16",
       "dimensions": {
         "width": 736,
         "height": 722
@@ -3840,6 +3924,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cat-nerd-belajar-goblok.jpg",
       "source_filename": "belajar goblok.jpg",
       "sha256": "0b6fdfcaf296d5d3ac6eb5643b949b3dd90faef031a2cc200a2940b5d1383820",
+      "dhash": "c94ac6e4a0e9af05",
       "dimensions": {
         "width": 736,
         "height": 729
@@ -3885,6 +3970,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cat-okeee-hidden-profanity.jpg",
       "source_filename": "cat okeee.jpg",
       "sha256": "edfe7b56125ee2f7c1dee11117d50bc2a13609304ef97d9814fa73045c2f90b1",
+      "dhash": "f1d5af61b3b34d6c",
       "dimensions": {
         "width": 736,
         "height": 720
@@ -3928,6 +4014,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cat-pepek.jpg",
       "source_filename": "cat pepek.jpg",
       "sha256": "f1fbd7b3687b1570d5b3ca3a4c6b45c7a6d9ef64fe5978bdf35709be1d08191d",
+      "dhash": "2eaf272323213b0e",
       "dimensions": {
         "width": 603,
         "height": 463
@@ -3971,6 +4058,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cow-wah-singentot.jpg",
       "source_filename": "wah singentot.jpg",
       "sha256": "f58872beaf44aba61dd6df964cf6f741798613f0bd0459eb6e556e4bd47ddddc",
+      "dhash": "ecd46c14949464c8",
       "dimensions": {
         "width": 735,
         "height": 712
@@ -4014,6 +4102,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/diddy-pigeon-toilet.jpg",
       "source_filename": "diddy toilet.jpg",
       "sha256": "6e8edb86ddef83b91def11c9239acf916b8f0739237e6285eb0b56f513b6899e",
+      "dhash": "6160e1c91a0e0c5c",
       "dimensions": {
         "height": 800,
         "width": 533
@@ -4059,6 +4148,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/diem-lo-kontol.jpg",
       "source_filename": "diem lo kontol.jpg",
       "sha256": "f39d6d81d5ee43f003717cb18afeaf9fe4dbcf6fca3855ebc54de57361a397f4",
+      "dhash": "ccb1f2e20e45c707",
       "dimensions": {
         "height": 508,
         "width": 497
@@ -4103,6 +4193,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/jokowi-tinju-dibalas-tinju.jpg",
       "source_filename": "tinju dibalas tinju.jpg",
       "sha256": "aa51c2a702e2865d134c7123acaa1df2d47fdf374ebb81c90fa061097548d10b",
+      "dhash": "438a9ddbd3f2f6c7",
       "dimensions": {
         "width": 540,
         "height": 540
@@ -4146,6 +4237,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/knuckles-kocak-profanity.jpg",
       "source_filename": "kocak.jpg",
       "sha256": "ce9ec5fd69e75f6b7ea7b04a618c42de842e293ce2e39bf33489a1893725a40c",
+      "dhash": "ab070696070f0f13",
       "dimensions": {
         "width": 280,
         "height": 276
@@ -4189,6 +4281,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/ngetik-apa-ngentot.jpg",
       "source_filename": "ngetik apa ngentot.jpg",
       "sha256": "de11692927df91489ee7bd47c3af99df7c9aff5ba518b5d9bbba41fd5f8113e1",
+      "dhash": "ddd5d31858485812",
       "dimensions": {
         "height": 724,
         "width": 735
@@ -4234,6 +4327,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/otak-dipake-anjing.jpg",
       "source_filename": "otak dipake anjing.jpg",
       "sha256": "04bb20be739db9b007f9b09d3c9c77bc5340afae345145da6c5f87ea3e23b360",
+      "dhash": "753e168c0e0e4a64",
       "dimensions": {
         "height": 266,
         "width": 256
@@ -4279,6 +4373,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/prabowo-udah-nyawitnya.jpg",
       "source_filename": "udah nyawitnya.jpg",
       "sha256": "e4c78471f1d0e1a3cc9533118780e3a1bf5ae8d8f443e966811f8edd591719af",
+      "dhash": "e54f0f2fac3c4c38",
       "dimensions": {
         "width": 736,
         "height": 736
@@ -4322,6 +4417,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/prabowo-woy-gwe-ikut.jpg",
       "source_filename": "woy gwe ikut.jpg",
       "sha256": "00a764e8a95a93afce1d2418adc8c77a127fba9073e036d0acb4109aa3cf3650",
+      "dhash": "c6d6c6f6d2d26af8",
       "dimensions": {
         "width": 720,
         "height": 716
@@ -4365,6 +4461,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/roll-safe-dongo.jpg",
       "source_filename": "mas bro dongo.jpg",
       "sha256": "cc2a17b3a922b8fabe76274957194c0193df09c81ed0c6f10fb816d2e6bbabe6",
+      "dhash": "b4b5cb5b2f6e2c3d",
       "dimensions": {
         "height": 672,
         "width": 735
@@ -4410,6 +4507,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/small-dih-big-dreams.jpg",
       "source_filename": "small dih big dreams.jpg",
       "sha256": "d0f61a5160126f20aee023f43eab0202fb5236ca859b77c42f4b37850cd58b43",
+      "dhash": "3a7b7e7e3cbcbc94",
       "dimensions": {
         "height": 657,
         "width": 720
@@ -4455,6 +4553,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/sonic-jualan-pentol-profanity.jpg",
       "source_filename": "sonic jualan pentol.jpg",
       "sha256": "cdf9f400df644f30b51bcc55f1a9b79bbec03e2a5a96776312bd16a6cb6a93cc",
+      "dhash": "a48703f8a8b61353",
       "dimensions": {
         "width": 357,
         "height": 375
@@ -4498,6 +4597,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/sonic-sabar-hidden-profanity.jpg",
       "source_filename": "sonic sabar.jpg",
       "sha256": "61dc2f3ca2f65ee144e4f885c40b74195b2b80cb3e48eaee467891362cf067ae",
+      "dhash": "250b050b0e1b1b0b",
       "dimensions": {
         "width": 720,
         "height": 628
@@ -4541,6 +4641,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/sonic-sok-tau-profanity.jpg",
       "source_filename": "sonic sok tau.jpg",
       "sha256": "a2b7bb58847e025c5d755efdf0ae3c316cb6cb8f2a36b6ddf662b8f8726e49fa",
+      "dhash": "0d2d0f1e3b330b2f",
       "dimensions": {
         "width": 614,
         "height": 769
@@ -4584,6 +4685,7 @@
       "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/suka-suka-lu-kontol.jpg",
       "source_filename": "suka suka lu kontol.jpg",
       "sha256": "cee1eeabef01337ae437881b18538a6fa0e626ae270794f2f6fc535767d8f47d",
+      "dhash": "372933338acece49",
       "dimensions": {
         "height": 720,
         "width": 720

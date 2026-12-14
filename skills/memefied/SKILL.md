@@ -9,11 +9,11 @@ description: >-
   assets/meme-pending/.
 license: MIT
 compatibility: >-
-  Requires Node.js 18+ for optional helper scripts; works without scripts by
+  Requires Node.js 20+ for optional helper scripts; works without scripts by
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.5.0"
+  version: "1.6.0"
   snapshot_date: "2026-12-14"
 ---
 

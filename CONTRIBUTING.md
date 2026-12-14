@@ -15,7 +15,7 @@ New memes are always welcome! Every submission is visually inspected by the main
 3. The maintainer will triage, rename, optimize, and merge it into `meme-approved/`.
 
 ### Full PR (Pre-Tagged)
-1. Run `approve-meme.mjs` locally (requires Node 18+ and `ffmpeg` recommended):
+1. Run `approve-meme.mjs` locally (requires Node 20+ and `ffmpeg` recommended):
    ```bash
    node skills/memefied/scripts/approve-meme.mjs \
      --input path/to/image.jpg \

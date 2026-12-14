@@ -10,7 +10,7 @@ Never blindly rename or approve files by filename alone—filenames frequently h
 List all files in `assets/meme-pending/` excluding `.gitkeep`. If empty, tell the user nothing is waiting and stop.
 
 ### Step 2: Visually Inspect & Deduplicate Every Pending Image
-First run `node skills/memefied/scripts/check-duplicates.mjs` to flag exact SHA-256, perceptual dHash (`VISUAL_DUP` / `NEAR_MATCH`), filename/caption (`NAME_MATCH`), and within-batch (`BATCH_DUP`) duplicates against `assets/manifest.json` and `meme-approved/`. Call `read_file` on **each** image in `assets/meme-pending/` (plus any matched `skills/memefied/assets/<rel_path>` for side-by-side comparison) and check:
+First run `node skills/memefied/scripts/check-duplicates.mjs` to flag exact SHA-256, perceptual dHash (`VISUAL_DUP` / `NEAR_MATCH`), and within-batch (`BATCH_DUP`) duplicates against `assets/manifest.json` and `meme-approved/`. Call `read_file` on **each** image in `assets/meme-pending/` (plus any matched `skills/memefied/assets/<rel_path>` for side-by-side comparison) and check:
 1. **Readable text & hidden overlays:** Is there profanity or offensive text pasted behind/under another word (e.g., a polite word pasted over explicit profanity)?
 2. **Format & language:** `reaction_frame` (captionless) vs `macro_template` (embedded caption); `textless`, `en`, `id`, or `id-en`.
 3. **Safety & origin check (`origin_checked`):**
@@ -29,7 +29,7 @@ Present a concise table to the user showing every pending file:
 Wait for the user to confirm (or adjust slugs/tiers, or reject any item).
 
 ### Step 4: Optimize, Move & Register via `approve-meme.mjs`
-For each approved image, run `scripts/approve-meme.mjs` (never manually edit `sha256`, `dimensions`, or `url`):
+For each approved image, run `scripts/approve-meme.mjs` (never manually edit `sha256`, `dhash`, `dimensions`, or `url`):
 
 ```bash
 node skills/memefied/scripts/approve-meme.mjs \

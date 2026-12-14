@@ -1,17 +1,31 @@
 #!/usr/bin/env node
 /**
  * Validates skills/memefied/assets/manifest.json against meme-approved/ files,
- * schema constraints, JPEG headers, dimensions, SHA-256 hashes, and CDN URLs.
+ * schema constraints, JPEG headers, dimensions, SHA-256/dHash values, CDN URLs,
+ * and bidirectional SKILL.md Section 6 sync.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { fileURLToPath } from 'node:url';
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ASSETS_DIR = path.resolve(__dirname, '..', 'assets');
-const DEFAULT_MANIFEST = path.join(ASSETS_DIR, 'manifest.json');
-const EXPECTED_CDN_BASE = 'https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets';
+import { parseArgs as utilParseArgs } from 'node:util';
+import {
+  ASSETS_DIR,
+  PENDING_DIR,
+  MANIFEST_PATH,
+  SKILL_MD_PATH,
+  EXPECTED_CDN_BASE,
+  SLUG_RE,
+  DATE_RE,
+  DHASH_RE,
+  VALID_TIERS,
+  VALID_MAX_DISPLAY,
+  VALID_FORMAT_TYPES,
+  VALID_LANGUAGES,
+  VALID_PROFANITY,
+  VALID_LIFECYCLES,
+  VALID_LICENSES,
+  getJpegDimensions
+} from './_shared.mjs';
 
 const REQUIRED_FIELDS = [
   'id',
@@ -20,6 +34,7 @@ const REQUIRED_FIELDS = [
   'rel_path',
   'url',
   'sha256',
+  'dhash',
   'dimensions',
   'max_display',
   'format_type',
@@ -38,76 +53,36 @@ const REQUIRED_FIELDS = [
   'review_after'
 ];
 
-const VALID_TIERS = new Set(['classic', 'unhinged']);
-const VALID_MAX_DISPLAY = new Set(['inline-only', 'card']);
-const VALID_FORMAT_TYPES = new Set(['reaction_frame', 'macro_template']);
-const VALID_LANGUAGES = new Set(['textless', 'en', 'id', 'id-en']);
-const VALID_PROFANITY = new Set(['none', 'mild', 'explicit']);
-const VALID_LIFECYCLES = new Set(['evergreen', 'fresh', 'saturated', 'retired']);
-const VALID_LICENSES = new Set(['editorial_noncommercial', 'public_domain', 'self_made', 'cc0', 'cc-by']);
-const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-
 function printHelp() {
   console.log(`Usage: node validate-manifest.mjs [--manifest <path>] [--help]
 
-Validates manifest.json schema, JPEG magic bytes, dimensions, SHA-256 hashes,
-CDN URLs, duplicate IDs/hashes, and orphan files in meme-approved/.`);
-}
-
-function getJpegDimensions(buf) {
-  if (buf.length < 4 || buf[0] !== 0xff || buf[1] !== 0xd8) {
-    throw new Error('Missing JPEG SOI header (0xFF 0xD8)');
-  }
-  let offset = 2;
-  while (offset + 3 < buf.length) {
-    if (buf[offset] !== 0xff) {
-      offset++;
-      continue;
-    }
-    const marker = buf[offset + 1];
-    if (marker === 0x00 || (marker >= 0xd0 && marker <= 0xd9)) {
-      offset += 2;
-      continue;
-    }
-    if (marker === 0xff) {
-      offset++;
-      continue;
-    }
-    if (offset + 4 > buf.length) break;
-    const len = buf.readUInt16BE(offset + 2);
-    const isSof =
-      (marker >= 0xc0 && marker <= 0xc3) ||
-      (marker >= 0xc5 && marker <= 0xc7) ||
-      (marker >= 0xc9 && marker <= 0xcb) ||
-      (marker >= 0xcd && marker <= 0xcf);
-    if (isSof && offset + 9 <= buf.length) {
-      return {
-        height: buf.readUInt16BE(offset + 5),
-        width: buf.readUInt16BE(offset + 7)
-      };
-    }
-    if (len < 2) break;
-    offset += 2 + len;
-  }
-  throw new Error('Could not find JPEG SOF dimension marker');
+Validates manifest.json schema, JPEG magic bytes, dimensions, SHA-256 & dHash values,
+CDN URLs, duplicate IDs/hashes, orphan files in meme-approved/, and SKILL.md Section 6.`);
 }
 
 function parseArgs(argv) {
-  let manifestPath = DEFAULT_MANIFEST;
-  for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
-    if (arg === '--help' || arg === '-h') {
-      printHelp();
-      process.exit(0);
-    } else if (arg === '--manifest' && argv[i + 1]) {
-      manifestPath = path.resolve(argv[++i]);
-    } else {
-      console.error(`Unknown argument: ${arg}`);
-      process.exit(1);
-    }
+  let values;
+  try {
+    ({ values } = utilParseArgs({
+      args: argv,
+      strict: true,
+      allowPositionals: false,
+      options: {
+        manifest: { type: 'string', default: MANIFEST_PATH },
+        help: { type: 'boolean', short: 'h', default: false }
+      }
+    }));
+  } catch (err) {
+    console.error(`ERROR: ${err.message}`);
+    process.exit(1);
   }
-  return { manifestPath };
+
+  if (values.help) {
+    printHelp();
+    process.exit(0);
+  }
+
+  return { manifestPath: path.resolve(values.manifest) };
 }
 
 function main() {
@@ -142,6 +117,7 @@ function main() {
   const seenFiles = new Set();
   const seenHashes = new Set();
   const expectedRelPaths = new Set();
+  const classicIds = new Set();
   const today = new Date().toISOString().slice(0, 10);
 
   let classicCount = 0;
@@ -165,7 +141,10 @@ function main() {
 
     if (!SLUG_RE.test(entry.id || '')) errors.push(`${label}: id must be ASCII kebab-case`);
     if (!VALID_TIERS.has(entry.tier)) errors.push(`${label}: invalid tier "${entry.tier}"`);
-    if (entry.tier === 'classic') classicCount++;
+    if (entry.tier === 'classic') {
+      classicCount++;
+      classicIds.add(entry.id);
+    }
     if (entry.tier === 'unhinged') unhingedCount++;
 
     if (entry.file !== `${entry.id}.jpg`) {
@@ -181,6 +160,9 @@ function main() {
       errors.push(`${label}: url "${entry.url}" must equal "${expectedUrl}"`);
     }
 
+    if (entry.dhash && !DHASH_RE.test(entry.dhash)) {
+      errors.push(`${label}: invalid dhash "${entry.dhash}" (expected 16-char lowercase hex)`);
+    }
     if (!VALID_MAX_DISPLAY.has(entry.max_display)) errors.push(`${label}: invalid max_display "${entry.max_display}"`);
     if (!VALID_FORMAT_TYPES.has(entry.format_type)) errors.push(`${label}: invalid format_type "${entry.format_type}"`);
     if (!VALID_LANGUAGES.has(entry.language)) errors.push(`${label}: invalid language "${entry.language}"`);
@@ -249,35 +231,55 @@ function main() {
     }
   }
 
-  for (const tier of ['classic', 'unhinged']) {
-    const dir = path.join(ASSETS_DIR, 'meme-approved', `meme-${tier}`);
-    if (!fs.existsSync(dir)) {
-      errors.push(`Missing directory: ${dir}`);
-      continue;
-    }
-    for (const file of fs.readdirSync(dir)) {
-      const rel = `meme-approved/meme-${tier}/${file}`;
-      if (!expectedRelPaths.has(rel)) {
-        errors.push(`Orphan file not in manifest.json: ${rel}`);
+  if (manifestPath === path.resolve(MANIFEST_PATH)) {
+    for (const tier of ['classic', 'unhinged']) {
+      const dir = path.join(ASSETS_DIR, 'meme-approved', `meme-${tier}`);
+      if (!fs.existsSync(dir)) {
+        errors.push(`Missing directory: ${dir}`);
+        continue;
+      }
+      for (const file of fs.readdirSync(dir)) {
+        const rel = `meme-approved/meme-${tier}/${file}`;
+        if (!expectedRelPaths.has(rel)) {
+          errors.push(`Orphan file not in manifest.json: ${rel}`);
+        }
       }
     }
-  }
 
-  const skillMdPath = path.resolve(__dirname, '..', 'SKILL.md');
-  if (fs.existsSync(skillMdPath)) {
-    const skillText = fs.readFileSync(skillMdPath, 'utf8');
-    for (const m of manifest.memes) {
-      if (m && m.tier === 'classic' && !skillText.includes(`\`${m.id}\``)) {
-        errors.push(`${m.id}: missing from SKILL.md Section 6 inline classic index`);
+    if (fs.existsSync(SKILL_MD_PATH)) {
+      const skillText = fs.readFileSync(SKILL_MD_PATH, 'utf8');
+      const sectionRe = /^### Classic \((\d+) — default `\/memefied`\)\r?\n\r?\n((?:- `[^`]+`[^\r\n]*(?:\r?\n|$))+)/m;
+      const sectionMatch = skillText.match(sectionRe);
+      if (!sectionMatch) {
+        errors.push('Could not locate SKILL.md Section 6 Classic index');
+      } else {
+        const headerCount = Number.parseInt(sectionMatch[1], 10);
+        if (headerCount !== classicCount) {
+          errors.push(`SKILL.md Section 6 header count (${headerCount}) does not match classicCount (${classicCount})`);
+        }
+        const listedIds = new Set();
+        for (const line of sectionMatch[2].split(/\r?\n/)) {
+          const m = line.match(/^-\s*`([^`]+)`/);
+          if (m) listedIds.add(m[1]);
+        }
+        for (const id of classicIds) {
+          if (!listedIds.has(id)) {
+            errors.push(`${id}: missing from SKILL.md Section 6 inline classic index`);
+          }
+        }
+        for (const id of listedIds) {
+          if (!classicIds.has(id)) {
+            errors.push(`${id}: stale or non-classic ID listed in SKILL.md Section 6 inline classic index`);
+          }
+        }
       }
     }
-  }
 
-  const pendingDir = path.join(ASSETS_DIR, 'meme-pending');
-  if (fs.existsSync(pendingDir)) {
-    const pending = fs.readdirSync(pendingDir).filter((f) => f !== '.gitkeep');
-    if (pending.length > 0) {
-      warnings.push(`${pending.length} untriaged file(s) in meme-pending/: ${pending.join(', ')}`);
+    if (fs.existsSync(PENDING_DIR)) {
+      const pending = fs.readdirSync(PENDING_DIR).filter((f) => f !== '.gitkeep');
+      if (pending.length > 0) {
+        warnings.push(`${pending.length} untriaged file(s) in meme-pending/: ${pending.join(', ')}`);
+      }
     }
   }
 

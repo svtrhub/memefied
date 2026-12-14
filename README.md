@@ -28,7 +28,7 @@ Your agent splits each deliverable into two zones:
 
 You get global deadpan structure plus Indonesian *campur kode*, *receh* wordplay, and late-2026 *orang ___* framing (`docs/research/`). Your agent embeds memes over `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`, so Markdown, PDFs, Slides, and Web Apps render without dead local paths.
 
-Run three zero-dependency Node.js 18+ scripts out of the box: `select-meme.mjs`, `approve-meme.mjs`, and `validate-manifest.mjs` (add `ffmpeg` if you want `.jpg` compression).
+Run four zero-dependency Node.js 20+ scripts out of the box: `select-meme.mjs`, `check-duplicates.mjs`, `approve-meme.mjs`, and `validate-manifest.mjs` (add `ffmpeg` if you want `.jpg` compression and dHash screening).
 
 ---
 
@@ -88,7 +88,7 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 └── skills/memefied/
     ├── SKILL.md                           # Core skill instructions & Technical Firewall
     ├── references/                        # Progressive-disclosure guides (voice, slang, formats, rewrite, triage)
-    ├── scripts/                           # select-meme.mjs, approve-meme.mjs, validate-manifest.mjs
+    ├── scripts/                           # select-meme.mjs, check-duplicates.mjs, approve-meme.mjs, validate-manifest.mjs
     └── assets/
         ├── manifest.json                  # CHIME-enhanced metadata index (102 memes)
         ├── meme-approved/

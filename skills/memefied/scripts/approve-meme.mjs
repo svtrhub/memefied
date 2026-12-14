@@ -2,28 +2,31 @@
 /**
  * Optimizes a raw image from meme-pending/ (or given path) to clean JPEG,
  * checks duplicates via SHA-256 and slug, moves it into meme-approved/<tier>/,
- * and registers full CHIME metadata in skills/memefied/assets/manifest.json.
+ * computes its perceptual dHash, and registers full metadata in manifest.json.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ASSETS_DIR = path.resolve(__dirname, '..', 'assets');
-const PENDING_DIR = path.join(ASSETS_DIR, 'meme-pending');
-const MANIFEST_PATH = path.join(ASSETS_DIR, 'manifest.json');
-const SKILL_MD_PATH = path.resolve(__dirname, '..', 'SKILL.md');
-
-const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const VALID_TIERS = new Set(['classic', 'unhinged']);
-const VALID_FORMATS = new Set(['reaction_frame', 'macro_template']);
-const VALID_LANGS = new Set(['textless', 'en', 'id', 'id-en']);
-const VALID_PROFANITY = new Set(['none', 'mild', 'explicit']);
-const VALID_LIFECYCLES = new Set(['evergreen', 'fresh', 'saturated', 'retired']);
-const VALID_LICENSES = new Set(['editorial_noncommercial', 'public_domain', 'self_made', 'cc0', 'cc-by']);
+import { parseArgs as utilParseArgs } from 'node:util';
+import {
+  ASSETS_DIR,
+  PENDING_DIR,
+  MANIFEST_PATH,
+  SKILL_MD_PATH,
+  SLUG_RE,
+  VALID_TIERS,
+  VALID_FORMAT_TYPES,
+  VALID_LANGUAGES,
+  VALID_PROFANITY,
+  VALID_LIFECYCLES,
+  VALID_LICENSES,
+  getJpegDimensions,
+  buildOptimizeArgs,
+  computeDHashSync,
+  formatDHash
+} from './_shared.mjs';
 
 function printHelp() {
   console.log(`Usage: node approve-meme.mjs --input <file> --slug <kebab-case> --tier <classic|unhinged> --meta <json-or-file> [--dry-run]
@@ -40,67 +43,39 @@ Options:
   --help, -h        Show this help message`);
 }
 
-function getJpegDimensions(buf) {
-  if (buf.length < 4 || buf[0] !== 0xff || buf[1] !== 0xd8) {
-    throw new Error('Output is not a valid JPEG');
-  }
-  let offset = 2;
-  while (offset + 3 < buf.length) {
-    if (buf[offset] !== 0xff) {
-      offset++;
-      continue;
-    }
-    const marker = buf[offset + 1];
-    if (marker === 0x00 || (marker >= 0xd0 && marker <= 0xd9)) {
-      offset += 2;
-      continue;
-    }
-    if (marker === 0xff) {
-      offset++;
-      continue;
-    }
-    if (offset + 4 > buf.length) break;
-    const len = buf.readUInt16BE(offset + 2);
-    const isSof =
-      (marker >= 0xc0 && marker <= 0xc3) ||
-      (marker >= 0xc5 && marker <= 0xc7) ||
-      (marker >= 0xc9 && marker <= 0xcb) ||
-      (marker >= 0xcd && marker <= 0xcf);
-    if (isSof && offset + 9 <= buf.length) {
-      return {
-        height: buf.readUInt16BE(offset + 5),
-        width: buf.readUInt16BE(offset + 7)
-      };
-    }
-    if (len < 2) break;
-    offset += 2 + len;
-  }
-  throw new Error('Could not parse JPEG dimensions');
-}
-
 function parseArgs(argv) {
-  const opts = { dryRun: false };
-  for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
-    if (arg === '--help' || arg === '-h') {
-      printHelp();
-      process.exit(0);
-    } else if (arg === '--dry-run') {
-      opts.dryRun = true;
-    } else if (arg === '--input' && argv[i + 1]) {
-      opts.input = argv[++i];
-    } else if (arg === '--slug' && argv[i + 1]) {
-      opts.slug = argv[++i].trim();
-    } else if (arg === '--tier' && argv[i + 1]) {
-      opts.tier = argv[++i].trim();
-    } else if (arg === '--meta' && argv[i + 1]) {
-      opts.meta = argv[++i];
-    } else {
-      console.error(`Unknown argument: ${arg}`);
-      process.exit(1);
-    }
+  let values;
+  try {
+    ({ values } = utilParseArgs({
+      args: argv,
+      strict: true,
+      allowPositionals: false,
+      options: {
+        input: { type: 'string' },
+        slug: { type: 'string' },
+        tier: { type: 'string' },
+        meta: { type: 'string' },
+        'dry-run': { type: 'boolean', default: false },
+        help: { type: 'boolean', short: 'h', default: false }
+      }
+    }));
+  } catch (err) {
+    console.error(`ERROR: ${err.message}`);
+    process.exit(1);
   }
-  return opts;
+
+  if (values.help) {
+    printHelp();
+    process.exit(0);
+  }
+
+  return {
+    input: values.input,
+    slug: values.slug?.trim(),
+    tier: values.tier?.trim(),
+    meta: values.meta,
+    dryRun: values['dry-run']
+  };
 }
 
 function addMonthsIso(isoDate, months) {
@@ -138,8 +113,8 @@ function validateMeta(meta, tier) {
       throw new Error(`Metadata missing required field: ${key}`);
     }
   }
-  if (!VALID_FORMATS.has(meta.format_type)) throw new Error(`Invalid format_type: ${meta.format_type}`);
-  if (!VALID_LANGS.has(meta.language)) throw new Error(`Invalid language: ${meta.language}`);
+  if (!VALID_FORMAT_TYPES.has(meta.format_type)) throw new Error(`Invalid format_type: ${meta.format_type}`);
+  if (!VALID_LANGUAGES.has(meta.language)) throw new Error(`Invalid language: ${meta.language}`);
   if (!VALID_PROFANITY.has(meta.profanity)) throw new Error(`Invalid profanity: ${meta.profanity}`);
   if (!VALID_LICENSES.has(meta.license_status)) throw new Error(`Invalid license_status: ${meta.license_status}`);
   if (meta.lifecycle !== undefined && !VALID_LIFECYCLES.has(meta.lifecycle)) {
@@ -159,24 +134,7 @@ function validateMeta(meta, tier) {
 
 function optimizeToJpeg(srcPath, tmpDst) {
   try {
-    execFileSync(
-      'ffmpeg',
-      [
-        '-y',
-        '-v',
-        'error',
-        '-i',
-        srcPath,
-        '-vf',
-        "scale='min(800,iw)':'min(800,ih)':force_original_aspect_ratio=decrease",
-        '-map_metadata',
-        '-1',
-        '-q:v',
-        '4',
-        tmpDst
-      ],
-      { stdio: 'pipe' }
-    );
+    execFileSync('ffmpeg', buildOptimizeArgs(srcPath, tmpDst), { stdio: 'pipe' });
     return true;
   } catch (err) {
     if (err.code === 'ENOENT') {
@@ -258,7 +216,7 @@ function main() {
 
   const tmpOut = path.join(os.tmpdir(), `memefied-${opts.slug}-${Date.now()}.jpg`);
   try {
-    optimizeToJpeg(srcPath, tmpOut);
+    const hasFfmpeg = optimizeToJpeg(srcPath, tmpOut);
     const buf = fs.readFileSync(tmpOut);
     const dims = getJpegDimensions(buf);
     const sha256 = crypto.createHash('sha256').update(buf).digest('hex');
@@ -266,6 +224,13 @@ function main() {
     const dupHash = manifest.memes.find((m) => m.sha256 === sha256);
     if (dupHash) {
       throw new Error(`Duplicate image content (matches existing "${dupHash.id}" by sha256)`);
+    }
+
+    let dhash = null;
+    if (hasFfmpeg) {
+      dhash = formatDHash(computeDHashSync(tmpOut));
+    } else if (!opts.dryRun) {
+      throw new Error('ffmpeg is required to compute perceptual dhash when approving memes');
     }
 
     const file = `${opts.slug}.jpg`;
@@ -280,6 +245,7 @@ function main() {
       url: `${manifest.cdn_base}/${relPath}`,
       source_filename: path.basename(srcPath),
       sha256,
+      dhash,
       dimensions: dims,
       max_display: dims.width < 350 ? 'inline-only' : 'card',
       format_type: meta.format_type,
