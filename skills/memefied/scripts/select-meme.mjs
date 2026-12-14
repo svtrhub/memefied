@@ -174,8 +174,10 @@ function main() {
     url: meme.url,
     alt_text: meme.alt_text,
     caption_text: meme.caption_text,
+    dimensions: meme.dimensions,
     max_display: meme.max_display,
     license_status: meme.license_status,
+    use_when: meme.use_when,
     avoid_when: meme.avoid_when
   }));
 
@@ -190,10 +192,11 @@ function main() {
   }
 
   for (const r of results) {
-    console.log(`- **${r.id}** [${r.tier} | ${r.format_type} | ${r.language} | ${r.max_display}]`);
+    console.log(`- **${r.id}** [${r.tier} | ${r.format_type} | ${r.language} | ${r.max_display} | ${r.dimensions.width}x${r.dimensions.height}]`);
     console.log(`  URL: ${r.url}`);
     console.log(`  Alt: ${r.alt_text}`);
     if (r.caption_text) console.log(`  Caption: ${r.caption_text}`);
+    console.log(`  Use: ${r.use_when.join('; ')}`);
     console.log(`  License: ${r.license_status} | Avoid: ${r.avoid_when.join('; ')}`);
   }
 }

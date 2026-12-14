@@ -2,7 +2,7 @@
 
 **your project got boring? memefied your babiezz**
 
-Your docs read like an HR handbook from 2009. Your slide deck put three people to sleep before slide four. Drop [skills/memefied/SKILL.md](skills/memefied/SKILL.md) into your AI agent to get deadpan Gen Z prose and 66 curated memes on jsDelivr CDN, while your code, formulas, citations, and data tables stay untouched.
+Dont want your pdf look like horrible ai slop and your slide look like your mama create it? Drop [skills/memefied/SKILL.md](skills/memefied/SKILL.md) into your AI agent to get deadpan Gen Z writing and add curated list of memes on jsDelivr CDN, while your code, formulas, citations, and data tables stay untouched.
 
 <img src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-mwehehehe.jpg" alt="Close-up of a squinting cream cat sticking out the tip of its pink tongue in a mischievous grin" width="240" />
 
@@ -57,17 +57,17 @@ Paste or link [skills/memefied/SKILL.md](skills/memefied/SKILL.md). All 66 meme 
 
 ---
 
-## Use It
+## How to use meee 
 
 Pick your mode in any prompt:
 
 - **Clean mode:**
-  > `/memefied` Write a README and onboarding guide for this CLI tool. Keep all CLI flags and benchmark numbers exact.
+  > `/memefied` To add some classic witty memes
 - **Unhinged mode:**
-  > `/memefied --unhinged` Turn our sprint retro into a slide deck in ID-EN mix. Roast the legacy auth bug, leave the latency metrics alone.
+  > `/memefied --unhinged` To turn your agents into a meaner version of that Reza Auditore addcicted friend
 - **Rewrite mode:**
-  > `/memefied --rewrite` Rebuild this macroeconomics study PDF in ID-EN mix. Keep every formula, table, and chart exact, rewrite the intros, and place 3 to 5 bare memes with zero page-break orphans.
-- **Optional modifiers:** `--rewrite`, `--lang en|id|mix`, `--no-memes`, `--triage`
+  > `/memefied --rewrite` Rewrite your boring sh*t into actually enjoyable stuff 
+- **Optional modifiers:** `--lang en|id|mix`, `--no-memes`, `--triage`
 
 Query the vault from your terminal:
 
