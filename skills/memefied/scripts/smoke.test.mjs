@@ -153,3 +153,35 @@ test('approve-meme.mjs --dry-run: parses BOM metadata, validates output, and rej
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
 });
+
+test('skill hygiene, size budget, and evals.json schema', () => {
+  const skillRoot = path.resolve(__dirname, '..');
+  const skillText = fs.readFileSync(path.join(skillRoot, 'SKILL.md'), 'utf8');
+  const manifest = JSON.parse(fs.readFileSync(path.join(skillRoot, 'assets', 'manifest.json'), 'utf8'));
+  const evalsDoc = JSON.parse(fs.readFileSync(path.join(skillRoot, 'evals', 'evals.json'), 'utf8'));
+
+  const skillLines = skillText.split(/\r?\n/).length;
+  assert.ok(skillLines <= 220, `SKILL.md exceeded 220 lines (${skillLines})`);
+
+  const leakedUnhinged = manifest.memes
+    .filter((m) => m.tier === 'unhinged')
+    .map((m) => m.id)
+    .filter((id) => skillText.includes(id));
+  assert.deepEqual(leakedUnhinged, []);
+
+  assert.equal(evalsDoc.skill, 'memefied');
+  assert.ok(Array.isArray(evalsDoc.evals) && evalsDoc.evals.length >= 8);
+  for (const item of evalsDoc.evals) {
+    assert.equal(typeof item.name, 'string');
+    assert.ok(item.name.length > 0);
+    assert.equal(typeof item.input, 'string');
+    assert.ok(item.input.length > 0);
+    assert.ok(Array.isArray(item.expect) && item.expect.length > 0);
+  }
+
+  const readmePath = path.resolve(skillRoot, '..', '..', 'README.md');
+  if (fs.existsSync(readmePath)) {
+    const readme = fs.readFileSync(readmePath, 'utf8');
+    assert.equal((readme.match(/\u2014/g) || []).length, 0);
+  }
+});

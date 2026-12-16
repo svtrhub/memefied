@@ -8,9 +8,9 @@ Load this reference before embedding memes from `assets/manifest.json` or `scrip
 - **Textless `reaction_frame`:** Pick when the surrounding prose already carries the wit or punchline. The image adds expression without competing text.
 - **Captioned `macro_template`:** Pick when the prose sets up a straight fact or dilemma and the meme's caption completes the beat.
 
-### The Rule of Non-Echo
-Never repeat, summarize, or paraphrase a `macro_template`'s `caption_text` in the line directly before or beside it.
-- **Double-Punch (Skip):** *"Saatnya lock in buat UAS besok!"* -> `cat-explosion-time-to-lock-in.jpg` (*"time to lock in."*)
+### The Rule of Non-Echo & Meme as Held Silence
+Never repeat, summarize, or paraphrase a `macro_template`'s `caption_text` in the line directly before or beside it, and strip announcing/bridging filler (`"Accurate representation:"`, `"Mood right now:"`, `"As seen below:"`, `"Which brings us to..."`). Let the concrete setup sentence end cold so white space plus the bare meme act as a held silence:
+- **Double-Punch (Skip):** *"Saatnya lock in buat UAS besok! Mood right now:"* -> `cat-explosion-time-to-lock-in.jpg` (*"time to lock in."*)
 - **Clean Beat (Ship):** *"Week 9 sampai 15 masih tujuh bab lagi."* -> bare `cat-explosion-time-to-lock-in.jpg`
 
 ### Cognitive-Load Placement Map (IHPT & Seductive Details)
@@ -23,6 +23,13 @@ Instructional Humor Processing Theory and Harp & Mayer's seductive-details resea
 | Opening sentence of a new technical definition or proof | **No** | Disrupts schema formation before the concept is established |
 | Between a data table or chart and its explanatory caption | **No** | Splits visual evidence from its reading key |
 | Payment errors, security notices, legal/OJK disclaimers, crisis text | **No** | High-Friction & Sensitive-Context Lock (`0` memes) |
+
+### Go / No-Go "Sit It Out" Gate (Before Embedding Any Meme)
+A forced meme erodes trust faster than no meme. Density budgets are ceilings, never quotas; ship `0` memes for a section if any check fails:
+1. **Format understood:** Origin and connotation fit cleanly with zero explanation.
+2. **In-group specificity:** Hits a genuine pain point for *this* audience/topic (works even without the brand or doc title), not generic decoration.
+3. **Held-silence fit:** Zero caption echo and zero announcing lead-in filler.
+4. **Safety & license clear:** Outside Calm Literal zones; commercial routes cleared via `--commercial-safe`.
 
 ### Deliverable Density Budgets
 
@@ -42,7 +49,7 @@ Instructional Humor Processing Theory and Harp & Mayer's seductive-details resea
    - `"card"` / `macro_template`: `180 to 260px` wide in docs/PDFs (`320 to 420px` on dedicated reaction slides/web cards) so embedded text stays sharp.
    - `"inline-only"` (`width < 350px`): `120 to 170px` wide as a borderless corner sticker or compact inline beat so it never upscales blurrily.
 3. **Zero side-context or wrapper widgets:** Never wrap a meme inside a `[thumbnail + ALL-CAPS badge + commentary]` card, dashed box, or caption blurb. Always include exact manifest `alt_text` and leave visible captions absent.
-4. **Commercial license check:** Most pop-culture entries carry `license_status: "editorial_noncommercial"`. For paid ads, commercial products, or public brand campaigns, pass `--commercial-safe` to `select-meme.mjs` or flag the licensing caveat.
+4. **Commercial license check:** Most pop-culture entries carry `license_status: "editorial_noncommercial"`. Paid or commercial brand deliverables must also avoid copyrighted characters, **trademarked catchphrases**, and **real or AI-generated person/celebrity lookalikes** (right-of-publicity risk); never treat an AI lookalike as a workaround for `--commercial-safe`. Pass `--commercial-safe` to `select-meme.mjs` or stick to original visuals.
 
 ---
 
@@ -120,6 +127,15 @@ Vary placement across a multi-page deliverable instead of centering every meme a
   />
   ```
 - Keep `--unhinged` memes off public-facing commercial routes unless explicitly requested for an internal or friend-group app.
+
+### 5. Short-Form Social Posts (X / LinkedIn / Reddit / IG & Threads)
+
+| Platform | Meme Shape | Guardrail |
+| :--- | :--- | :--- |
+| **X / Twitter** | Pithy 1–2 line reactive setup + bare meme | Fast deadpan; zero thread padding or announcing lead-ins |
+| **LinkedIn** | Work/industry in-group humor (`1` meme max) | Classic-only, witty not edgy; pair with concrete substance |
+| **Reddit** | Subreddit-native, hyper-specific in-group framing | Participate genuinely; zero brand broadcasting or promo hooks |
+| **Instagram / Threads** | Compact macro or clean reaction beat | Keep carousels 1-beat per frame; honor `max_display` width |
 
 ---
 

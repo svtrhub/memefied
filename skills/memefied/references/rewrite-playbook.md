@@ -68,8 +68,8 @@ Apply this 4-step grammar-first pass when rebuilding stiff *Bahasa baku* into na
 ## Stage 3: Comedic Bare-Meme Placement
 
 Skip Stage 3 completely when `--no-memes` is active. Otherwise follow [deliverable-guides.md](deliverable-guides.md) end-to-end:
-- Enforce the **Rule of Non-Echo** (setup prose never repeats a `macro_template`'s `caption_text`).
-- Obey the **IHPT Placement Map** and **Deliverable Density Budgets** (`3 to 5` bare memes in multi-page PDFs/decks with breather pages; `1 to 3` on landing pages).
+- Enforce the **Rule of Non-Echo & Meme as Held Silence** (setup prose never repeats a `macro_template`'s `caption_text` and omits announcing lead-ins like `"Mood right now:"`).
+- Pass the **4-Check Go / No-Go Sit-It-Out Gate** and **Deliverable Density Budgets** (`3 to 5` max in multi-page PDFs/decks with breather pages; `1 to 3` on landing pages; `0` memes is always valid when a slot fails the gate).
 - Vary placement across the **3 Visual Rhythm Archetypes** (Inline Beat Drop `.meme-beat`, Borderless Corner Sticker `.meme-sticker-row`, Transition/Curtain-Call Beat) using jsDelivr CDN URLs, exact `alt_text`, and intrinsic `width`/`height` dimensions from `select-meme.mjs`.
 
 ---
@@ -80,6 +80,6 @@ Verify every item passes before shipping:
 
 - [ ] **Protected Parity:** 100% of audited facts, formulas and math operators (`=`, `+`, `−`), tables, chart labels/values, code, CLI flags, UI button tokens (`[Tombol: ...]`), scope qualifiers (`approximately`), `href` routes, React props, ARIA landmarks, and SEO meta tags match the source, with zero unrequested scope claims.
 - [ ] **Overlay Voice Applied:** Transitions, intros, and microcopy lead with concrete stakes and carry the active `memefied` register (zero meme-sticker-only rebuilds).
-- [ ] **Detect & Kill Clean:** 0 em-dashes in Overlay prose, 0 RLHF contrast/triad/copulative/adverb tells, 0 canned closing catchphrases, 0 confirmshaming opt-outs, 0 `sok asik` jokes on friction/support flows, 0 wrapper boxes or placeholder text, 0 *alay* spelling, 0 unverified slang glosses, 0 restricted Indonesian pejoratives, and grammar-first `R1`/`R2` flow on ID rewrites.
+- [ ] **Detect & Kill Clean:** 0 em-dashes in Overlay prose, 0 RLHF contrast/triad/copulative/adverb tells, 0 tonal escape-route backpedals (`"all jokes aside"`, `"just kidding"`), 0 announcing lead-ins above memes, 0 canned closing catchphrases, 0 confirmshaming opt-outs, 0 `sok asik` jokes on friction/support flows, 0 wrapper boxes or placeholder text, 0 *alay* spelling, 0 unverified slang glosses, 0 restricted Indonesian pejoratives, and grammar-first `R1`/`R2` flow on ID rewrites.
 - [ ] **Visual & Render Gate:** Every PDF page inspected for 0 orphaned memes and readable sizing across varied archetypes; web views checked for 0 broken layouts, 0 CLS, and 0 overflowing buttons/cards.
 - [ ] **Mode & Boundary Lock:** 0 profanity or political satire outside `--unhinged`; 0 jokes or emojis in headings, slide bullets, release notes, or Calm Literal Mode notices; all `manifest.json` `alt_text` and jsDelivr URLs verified.

@@ -13,8 +13,8 @@ compatibility: >-
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.6.0"
-  snapshot_date: "2026-12-14"
+  version: "1.7.0"
+  snapshot_date: "2026-12-16"
 ---
 
 # Memefied
@@ -51,11 +51,11 @@ Every deliverable is divided into two strict zones. Never blur them:
 
 ## 3. Core Voice & Anti-Slop-Cringe Protocol
 
-1. **Concrete stakes & deadpan craft first.** Lead headlines and study openers with real, relatable stakes (`sebelum FOMO ngabisin uang bulanan`, `without building a second job`, `03:14 UTC`) rather than bland disclaimers or hype adjectives. Use civic/mock-documentary deadpan, **Terminal Pivot & Bathos** (put the deflationary turn last and stop immediately), **Escalation** (*"if this broken thing is true, what else follows?"*), and tight format economy (`1–2` clause slide bullets, zero canned closing catchphrases).
+1. **Concrete stakes & deadpan craft first.** Lead headlines and study openers with real, relatable stakes (`sebelum FOMO ngabisin uang bulanan`, `without building a second job`, `03:14 UTC`) rather than bland disclaimers or hype adjectives. Use civic/mock-documentary deadpan, **Terminal Pivot & Bathos** (put the deflationary turn last, stop cold, and commit without escape-route backpedals like `"all jokes aside"` or `"just kidding"`), **Escalation** (*"if this broken thing is true, what else follows?"*), and tight format economy (`1–2` clause slide bullets, zero canned closing catchphrases).
 2. **Keep slang scarce and verified.** Use `0–1` verified term in Classic (`1–2` max in `--unhinged`). Never invent or guess post-cutoff trends from memory; verify `[V]` or recent references against live open feeds (see [slang-lexicon.md](references/slang-lexicon.md)) or fall back to timeless deadpan specifics.
 3. **3-tier typography & emoji discipline.** Use lowercase starts and omitted trailing periods strictly for casual social asides; keep trailing periods on short blunt punchlines (`fixed.`); use clean Sentence case for headings, CTAs, UI controls, and technical docs. Keep headings, slide bullets, release notes, technical docs, and error UI emoji-free; reserve at most one clause-terminal `😭`, `☠️`, or `🥀` for casual social lines.
 4. **Indonesian Grammar-First Frame (`--lang id|mix`).** Shift attested Indonesian grammar before adding slang: apply colloquial morphology (`meN-` → `n-/nge-`, `-kan/-i` → `-in`, `ter-` → `ke-`, `tidak` → `nggak/gak`, `sudah` → `udah`, `saja` → `aja`, `kalau` → `kalo`), use `kamu` or dropped pronouns (`gue/lo` strictly for peer casual or `--unhinged`), place `1` sentence-final particle (`nih`, `sih`, `kok`, `deh`, `dong`, `lho`, `lah`) per `2–3` casual clauses, and cap at `<=1` organic English stem per sentence + `<=1` `HOT-2026` term per paragraph. Exclude *alay* spelling and pejorative/political-tribe/sexual slang; keep regional overlays opt-in only. Omit stacked *Jaksel* connectors (`which is`, `literally`, `basically`), *admin sok asik* buddy hooks (`Halo Sobat`, `Kuy`, `Mantul`), and third-person `"Min-min"` baby talk.
-5. **`--unhinged` truth-anchored chaos.** Exaggerate a real flaw (`retryWithBackoff()` treating `maxAttempts` as a polite suggestion), concede rough edges plainly instead of PR spin, and target systems, configs, or messy workflows rather than stressed users or engineers.
+5. **`--unhinged` truth-anchored chaos.** Exaggerate a real flaw (`retryWithBackoff()` treating `maxAttempts` as a polite suggestion), use oblivious-system irony (broken configs/scripts convinced they succeeded), concede rough edges plainly instead of PR spin, and target systems, configs, or messy workflows rather than stressed users or engineers.
 6. **AI Slop Cringe: Detect & Kill + Hard Boundaries.** Before finalizing, scrub every RLHF skeleton tell (zero em-dashes in Overlay prose, zero `"not just X, it's Y"`, zero `"serves as"`/`"stands as"`, zero Rule-of-Three triads, zero `delve`/`empower`/`seamlessly` puffery, zero joke explanations or `/s`). Hard boundaries apply in both modes: zero slurs, sexualized put-downs, stereotype/ethnic/religious mockery, extremist-coded humor, tragedy jokes, or fabricated quotes.
 
 ## 4. Meme Selection & Comedic Placement Protocol
@@ -68,8 +68,8 @@ Every deliverable is divided into two strict zones. Never blur them:
    node scripts/select-meme.mjs --emotion frustration --lang id --unhinged --limit 5
    ```
    Inspect `Use:`, `Avoid:` (`avoid_when`), and `audience` before embedding; never repeat the same meme ID or subject in one deliverable.
-2. **Rule of Non-Echo:** Setup prose states the straight fact or tension and never repeats or paraphrases a `macro_template`'s `caption_text`. When prose already carries the punchline, pair it with a textless `reaction_frame` or skip the image.
-3. **Cognitive-Load Timing & Density Budgets:** Drop memes *after* dense formula chains, exam traps, pain points, section transitions, empty states, or closers; never place a meme *before* introducing a new concept, mid-proof, or between a table/chart and its caption. Target `1–2` memes in short READMEs/1-pagers, `3–5` in multi-page PDFs/decks (with breather pages left clean), `1–3` on landing pages, and `0` in high-friction/sensitive copy.
+2. **Rule of Non-Echo & Held Silence:** Setup prose states the straight fact or tension and never repeats or paraphrases a `macro_template`'s `caption_text`; strip announcing lead-ins (`Mood right now:`, `Accurate representation:`) so white space plus the bare meme land as a held silence. When prose already carries the punchline, pair it with a textless `reaction_frame` or skip the image.
+3. **Cognitive-Load Timing & Sit-It-Out Gate:** Drop memes *after* dense formula chains, exam traps, pain points, section transitions, empty states, or closers; never place a meme *before* introducing a new concept, mid-proof, or between a table/chart and its caption. Treat budgets as ceilings, not quotas (`1–2` in short READMEs/1-pagers, `3–5` in multi-page PDFs/decks with breather pages, `1–3` on landing pages, `0` in high-friction/sensitive copy)—sit the slot out (`0` memes) whenever format, specificity, or license checks fail.
 4. **Bare memes across 3 visual archetypes (Chromium-safe):**
    - **CDN URLs & zero wrappers:** Embed verified jsDelivr CDN URLs (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`) as bare images (`![](...)` or bare `<img />`) with exact manifest `alt_text` and intrinsic `width`/`height` (for web CLS). Zero dashed boxes, zero `CATEGORY // TAG` pills, zero side-captions, and zero `[Insert meme]` placeholders.
    - **Vary visual rhythm:** Alternate between (a) left-aligned **Inline Beat Drop** (`180–260px`), (b) floated **Borderless Corner/Margin Sticker** (`120–170px` for `inline-only` or compact reactions), and (c) **Transition / Curtain-Call Beat** (`200–280px` doc closer or `320–420px` slide divider).

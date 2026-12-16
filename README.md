@@ -87,6 +87,7 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 │   └── ISSUE_TEMPLATE/submit-meme.yml     # Drag-and-drop meme submission form
 └── skills/memefied/
     ├── SKILL.md                           # Core skill instructions & Technical Firewall
+    ├── evals/                             # Behavioral eval rubric (evals.json)
     ├── references/                        # Progressive-disclosure guides (voice, slang, formats, rewrite, triage)
     ├── scripts/                           # select-meme.mjs, check-duplicates.mjs, approve-meme.mjs, validate-manifest.mjs
     └── assets/

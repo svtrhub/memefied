@@ -13,6 +13,8 @@ Internet-native writing relies on **concrete stakes, framing, and compression**,
 5. **Anti-CTA Honesty (Zero Confirmshaming):** Aim dry candor at marketing clichés or the product itself (`no 45-minute demo call`), while keeping dismiss and opt-out buttons neutral (`Not now`, `Close`).
 6. **Warm *Receh* & Self-Owns:** Use crisp double-meaning wordplay (*Bapak2ID* brevity) or make the legacy script, deadline, or your own past setup the butt of the joke, never the reader.
 7. **Tight Format Economy:** Keep slide bullets to **1 to 2 punchy clauses**. Keep release-note bullets compact and end cleanly on the final useful fact or one release-specific dry beat (never tack on a generic sign-off catchphrase).
+8. **Commit Without Escape Routes:** Never backpedal right after a dry line or bathos pivot. Cut premature tension-release safety valves (`"all jokes aside"`, `"on a serious note"`, `"just kidding"`, `"jokes aside, though"`, `"to be fair"`). Land the beat, stop cold, and move directly to the next factual clause.
+9. **Oblivious-System Irony:** Frame failing scripts, flaky pipelines, or bloated specs as earnestly convinced they are succeeding (`The migration logged SUCCESS (0 rows updated) with the quiet confidence of a query that never checked its own WHERE clause.`) instead of leaning on loud insult adjectives. Target systems, configs, and workflows — never people.
 
 ---
 
@@ -84,6 +86,7 @@ Apply these 7 rules only to words with attested colloquial forms (never coin fak
 
 ### `--unhinged` Operating Rules
 - **Truth-anchored chaos:** Exaggerate a real, documented flaw (`retryWithBackoff()` treating `maxAttempts` like a polite suggestion) rather than generating random noise.
+- **Oblivious-system irony:** Let broken systems narrate their own failure with straight-faced corporate confidence instead of shouting sarcasm.
 - **Concede real flaws plainly:** Own rough edges upfront instead of spinning PR fiction.
 - **Punch at systems, never people:** Roast the service, the script, or your own past setup. Leave engineers, users, and distressed customers untouched.
 
@@ -101,7 +104,7 @@ LLMs produce **AI slop cringe** when they keep an earnest RLHF press-release ske
 2. **Zero Fellow-Kids cosplay or *admin sok asik*:** Drop third-person mascot baby talk (`Min-min`), buddy vocatives (`Halo Sobat!`, `Bestie!`), and forced promo hooks (`Kuy!`, `Mantul!`).
 3. **Zero slang stacking:** Limit slang to 0 to 1 term in Classic (1 to 2 in `--unhinged`). Let syntax and concrete details carry the voice.
 4. **Verified currency & exact domain fit:** Check that any recent term is active and fits its domain (skip expired buzzwords like `on fleek`/`cheugy` or food slang like `bussin` on B2B software). When uncertain, use timeless deadpan specifics.
-5. **Zero joke explanations:** Remove parenthetical glosses, `"as the kids say"`, `/s`, `/j`, and moralizing follow-up sentences.
+5. **Zero joke explanations or escape routes:** Remove parenthetical glosses, `"as the kids say"`, `/s`, `/j`, tonal backpedals (`"all jokes aside"`, `"just kidding"`, `"on a serious note"`), announcing lead-ins above memes (`"Mood right now:"`, `"Accurate representation:"`), and moralizing follow-up sentences.
 6. **Zero emoji walls or forced lowercase:** Keep headings, CTAs, and docs in Sentence case; keep slide bullets and release notes emoji-free.
 7. **100% Parity & Friction Lock:** Confirm every Protected string, math operator (`=`, `+`, `−`), UI button token, and scope fact is exact, and all error, payment, and sensitive screens are calm and structured.
 
@@ -136,3 +139,8 @@ LLMs produce **AI slop cringe** when they keep an earnest RLHF press-release ske
 9. **Non-Echo Bare-Meme Placement (All Formats):**
    - *AI Slop:* Wrapping `cat-explosion-time-to-lock-in.jpg` in a dashed box alongside `[LOCK IN MODE] Saatnya lock in teman-teman!!` *(Wrapper card + side commentary + echoes the meme's own caption.)*
    - *Memefied:* State the straight stakes (`Week 9 sampai 15 masih tujuh bab lagi.`) and drop the bare `cat-explosion-time-to-lock-in.jpg` (`210px`, zero border, zero side text) directly beneath it inside `.meme-beat`.
+
+### Micro-Contrasts (Escape Routes, Oblivious Systems & Silent Beats)
+- **Escape route:** *Wrong:* `Deploy Jumat sore bikin rollback. Tapi serius deh, tim belajar banyak!` -> *Right:* `Deploy Jumat jam 17.00 WIB langsung rollback sebelum sempat tutup laptop. Checklist pre-deploy sekarang wajib lewat staging.`
+- **Oblivious system:** *Wrong:* `Our terrible caching bug broke everything badly.` -> *Right:* `The cache returned HTTP 200 with yesterday's price list and the serene confidence of a service that never registered an invalidation hook.`
+- **Meme lead-in:** *Wrong:* `Representasi akurat pas baca 7 bab UAS:` + `[meme]` -> *Right:* `Week 9 sampai 15 masih tujuh bab lagi.` + `[bare meme]`
