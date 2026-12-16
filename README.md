@@ -78,7 +78,9 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 
 ---
 
-## Repo Layout
+## Architecture & Repo Layout
+
+[![Architecture diagram of svtrhub/memefied](https://gitdiagram.com/svtrhub/memefied/diagram.png)](https://gitdiagram.com/svtrhub/memefied?utm_source=readme&utm_medium=picture)
 
 ```text
 ├── docs/research/                         # Field guide & late-2026 meme research reports
