@@ -236,6 +236,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "belajar-tipis-self-reward-tebal",
+      "tier": "classic",
+      "file": "belajar-tipis-self-reward-tebal.jpg",
+      "rel_path": "meme-approved/meme-classic/belajar-tipis-self-reward-tebal.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/belajar-tipis-self-reward-tebal.jpg",
+      "source_filename": "belajar tipis-tipis.jpg",
+      "sha256": "5bc5dc6231a7198d17f238c36fba5c3496d7da380cb56ec390fefe94f3d4c039",
+      "dhash": "3115296b09040502",
+      "dimensions": {
+        "height": 300,
+        "width": 300
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "belajar tipis-tipis, self reward tebal-tebal",
+      "alt_text": "Minimalist white text card reading belajar tipis-tipis, self reward tebal-tebal",
+      "emotions": [
+        "procrastination",
+        "self-reward",
+        "campus",
+        "relatable"
+      ],
+      "use_when": [
+        "lighthearted study or sprint break joke",
+        "compact inline relatable academic/dev humor"
+      ],
+      "avoid_when": [
+        "strictly formal executive decks"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian ID-EN text-card meme about light studying and heavy self-rewards; 300px width auto-marks inline-only.",
+      "source": "id-text-card-meme",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "blackbeard-writing-quill",
       "tier": "classic",
       "file": "blackbeard-writing-quill.jpg",
@@ -750,6 +796,96 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "cat-kalo-ini-sih-tergantung",
+      "tier": "classic",
+      "file": "cat-kalo-ini-sih-tergantung.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-kalo-ini-sih-tergantung.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-kalo-ini-sih-tergantung.jpg",
+      "source_filename": "kalo ini sih tergantung.jpg",
+      "sha256": "54f180d2dae18a9ace8cd4d2f9eba117243615f01f31e1b265b57b8c68063001",
+      "dhash": "d0080b0b8b990802",
+      "dimensions": {
+        "height": 708,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "KALO INI SIH TERGANTUNG",
+      "alt_text": "Cat dangling by its paws from a hanging plastic bag in a shop beside plushies with Indonesian pun caption KALO INI SIH TERGANTUNG",
+      "emotions": [
+        "pun",
+        "nuance",
+        "depends",
+        "playful"
+      ],
+      "use_when": [
+        "clean Indonesian pun for it-depends architectural trade-off answers"
+      ],
+      "avoid_when": [
+        "sensitive self-harm topics"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian hanging-bag cat wordplay on tergantung (depends / hanging); small avatar watermark in top-left.",
+      "source": "id-cat-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": "small top-left avatar",
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "cat-lalala-cant-hear-you",
+      "tier": "classic",
+      "file": "cat-lalala-cant-hear-you.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-lalala-cant-hear-you.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-lalala-cant-hear-you.jpg",
+      "source_filename": "lalala i cant hear you.jpg",
+      "sha256": "ee4ef358251c1296cf5f5cfb425a44e615447949258ea8fec688fed9b8c8b7d9",
+      "dhash": "58586973554f9733",
+      "dimensions": {
+        "height": 636,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "LALALA I CAN'T HEAR YOU",
+      "alt_text": "White-and-orange cat sticking its tongue out while yellow emoji hands plug its ears under caption LALALA I CANT HEAR YOU",
+      "emotions": [
+        "denial",
+        "ignoring-warnings",
+        "stubborn",
+        "playful"
+      ],
+      "use_when": [
+        "poking fun at ignoring deprecation warnings, linter errors, or tech debt"
+      ],
+      "avoid_when": [
+        "critical safety or accessibility warnings"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Bleh cat with emoji hands covering ears meme; clean English reaction.",
+      "source": "cat-bleh-ears-covered",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "cat-let-me-think",
       "tier": "classic",
       "file": "cat-let-me-think.jpg",
@@ -1030,6 +1166,97 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "cat-pointing-at-watch",
+      "tier": "classic",
+      "file": "cat-pointing-at-watch.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-pointing-at-watch.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-pointing-at-watch.jpg",
+      "source_filename": "cat its about time.jpg",
+      "sha256": "517802bb9ebb668a402c1becde8e6f94f201886f5d4bbf17655e785ec67eb1f3",
+      "dhash": "3f5f5f0f2b371f10",
+      "dimensions": {
+        "height": 512,
+        "width": 512
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Wide-eyed cream-and-white cat on white background with emoji hands pointing at a wristwatch",
+      "emotions": [
+        "impatient",
+        "deadline",
+        "reminder",
+        "deadpan"
+      ],
+      "use_when": [
+        "nudging overdue tasks, SLA clocks, or clock-is-ticking beats",
+        "waiting on slow builds or delayed deploys"
+      ],
+      "avoid_when": [
+        "empathetic grief or medical contexts"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Reaction cat edited with emoji pointing hands and wristwatch; textless and clean.",
+      "source": "cat-pointing-watch",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "cat-puanaseee-yaallah",
+      "tier": "classic",
+      "file": "cat-puanaseee-yaallah.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-puanaseee-yaallah.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-puanaseee-yaallah.jpg",
+      "source_filename": "puanasee yaallahhh.jpg",
+      "sha256": "e13c1295c9c61328092b5b76895a66712d6ba348eef30f93d23086d46021e941",
+      "dhash": "b4161e92b76d3edc",
+      "dimensions": {
+        "height": 731,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "PUANASEEEE YAALLAHHHH",
+      "alt_text": "Screaming white cat clutching its head in front of roaring flames with Indonesian caption PUANASEEEE YAALLAHHHH",
+      "emotions": [
+        "overwhelmed",
+        "panic",
+        "hot-takes",
+        "heat"
+      ],
+      "use_when": [
+        "reacting to server thermal throttling, hot production incidents, or brutal heat"
+      ],
+      "avoid_when": [
+        "literal fire disasters or mocking religion"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian screaming-cat-in-flames macro with BERSUWARA watermark in bottom-left.",
+      "source": "cat-flames-panic",
+      "license_status": "editorial_noncommercial",
+      "watermark": "BERSUWARA (bottom-left)",
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "cat-sajadah-ya-allah-tolong",
       "tier": "classic",
       "file": "cat-sajadah-ya-allah-tolong.jpg",
@@ -1074,6 +1301,97 @@
       "watermark": "@yaelahbadut",
       "date_added": "2026-12-14",
       "review_after": "2027-03-14"
+    },
+    {
+      "id": "cat-salute-yessir",
+      "tier": "classic",
+      "file": "cat-salute-yessir.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-salute-yessir.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-salute-yessir.jpg",
+      "source_filename": "yessir.jpg",
+      "sha256": "748cc188f736bd7630ab1430c6e99382c914a9c2ca9224a7fdae48ad31a90b13",
+      "dhash": "33322969332f5b0f",
+      "dimensions": {
+        "height": 736,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "yessir",
+      "alt_text": "Grey cat wearing an olive military cap saluting with a drawn paw and caption yessir",
+      "emotions": [
+        "obedience",
+        "acknowledgment",
+        "affirmative",
+        "playful"
+      ],
+      "use_when": [
+        "crisp playful roger-that acknowledgment for checklists, runbooks, or commands"
+      ],
+      "avoid_when": [
+        "solemn military or crisis topics"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Saluting cap cat macro with clean yessir caption.",
+      "source": "cat-salute",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "cat-skeptical-eyebrow",
+      "tier": "classic",
+      "file": "cat-skeptical-eyebrow.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-skeptical-eyebrow.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-skeptical-eyebrow.jpg",
+      "source_filename": "cat look.jpg",
+      "sha256": "19673811e9fe845c8d0fe0a7b2f1aa02926be8dc503d5c6b8804057b9fe56fb1",
+      "dhash": "9cccc8d833b2f0f0",
+      "dimensions": {
+        "height": 738,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Close-up white cat raising one suspicious eyebrow in a deadpan glare at the camera",
+      "emotions": [
+        "skepticism",
+        "suspicion",
+        "raised-eyebrow",
+        "deadpan"
+      ],
+      "use_when": [
+        "questioning a suspicious metric, PR claim, or works-on-my-machine excuse",
+        "captionless side-eye skepticism"
+      ],
+      "avoid_when": [
+        "formal congratulatory messages"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Viral raised-eyebrow white cat close-up reaction; textless and clean.",
+      "source": "cat-raised-eyebrow",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "cat-sorry-praying",
@@ -1403,6 +1721,141 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "divers-deep-talk",
+      "tier": "classic",
+      "file": "divers-deep-talk.jpg",
+      "rel_path": "meme-approved/meme-classic/divers-deep-talk.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/divers-deep-talk.jpg",
+      "source_filename": "deep talk.jpg",
+      "sha256": "a4cabc049d56db5e15e5c931a29e87f3b1ecab44ce12fac6eb13b54dc2bd1989",
+      "dhash": "818567696bead0d0",
+      "dimensions": {
+        "height": 490,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Deep Talk",
+      "alt_text": "Three scuba divers lying face-to-face on the bottom of a swimming pool with caption Deep Talk",
+      "emotions": [
+        "pun",
+        "deep-dive",
+        "dad-joke",
+        "reflective"
+      ],
+      "use_when": [
+        "visual pun introducing an architecture deep dive or serious postmortem"
+      ],
+      "avoid_when": [
+        "literal diving safety advisories"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Pool scuba divers literal pun meme Deep Talk; clean pun sibling to underwater-deep-learning.",
+      "source": "scuba-deep-talk",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "dog-statement-so-trash",
+      "tier": "classic",
+      "file": "dog-statement-so-trash.jpg",
+      "rel_path": "meme-approved/meme-classic/dog-statement-so-trash.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/dog-statement-so-trash.jpg",
+      "source_filename": "he made a statement.jpg",
+      "sha256": "7d66004542547835dae6848b7b1f66d2ed80b60267dd3f495bf85749cf1df08a",
+      "dhash": "62ece7ca6a4bcc9c",
+      "dimensions": {
+        "height": 783,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "HE MADE A STATEMENT SO TRASH even HIS GANG CLOWNED HIM",
+      "alt_text": "Fluffy poodle standing upright on two thin shaved legs beside text HE MADE A STATEMENT SO TRASH even HIS GANG CLOWNED HIM",
+      "emotions": [
+        "roast",
+        "bad-take",
+        "clowning",
+        "disbelief"
+      ],
+      "use_when": [
+        "reacting to an objectively terrible hot take, broken spec, or bad config"
+      ],
+      "avoid_when": [
+        "attacking real private individuals"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Viral shaved-leg poodle TikTok caption meme; clean English roast.",
+      "source": "tiktok-statement-so-trash",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "eminem-throwing-ring",
+      "tier": "classic",
+      "file": "eminem-throwing-ring.jpg",
+      "rel_path": "meme-approved/meme-classic/eminem-throwing-ring.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/eminem-throwing-ring.jpg",
+      "source_filename": "eminem its about time.jpg",
+      "sha256": "b0b1c2e2639db0e431efec2d0e8d78d1e9dcc10d8507a5a93551500bc6b0dce4",
+      "dhash": "3333373e3f3b1818",
+      "dimensions": {
+        "height": 800,
+        "width": 717
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Eminem tossing a diamond engagement ring toward the viewer on a white background",
+      "emotions": [
+        "proposal",
+        "commitment",
+        "offer",
+        "dramatic"
+      ],
+      "use_when": [
+        "locking in a tech stack, committing to a spec, or playful commitment gag"
+      ],
+      "avoid_when": [
+        "serious relationship or legal contract disclaimers"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Woe, X Be Upon Ye Eminem throwing template edited with a diamond ring; textless.",
+      "source": "eminem-throwing-meme",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "emo-mewing",
       "tier": "classic",
       "file": "emo-mewing.jpg",
@@ -1541,6 +1994,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "gallon-man-gila-kamu",
+      "tier": "classic",
+      "file": "gallon-man-gila-kamu.jpg",
+      "rel_path": "meme-approved/meme-classic/gallon-man-gila-kamu.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/gallon-man-gila-kamu.jpg",
+      "source_filename": "gila kamu.jpg",
+      "sha256": "2781bb873742d182601688566fbc80abc59336ae6c1e13b08c750a9e12d94666",
+      "dhash": "e0b0b27070d0b8e3",
+      "dimensions": {
+        "height": 346,
+        "width": 353
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "GILA KAMU !!!",
+      "alt_text": "Motion-blurred man lifting an empty blue water dispenser jug with Indonesian caption GILA KAMU !!!",
+      "emotions": [
+        "shock",
+        "disbelief",
+        "absurd",
+        "exaggerated"
+      ],
+      "use_when": [
+        "Indonesian comedic disbelief at wild scope, crazy math, or chaotic diffs"
+      ],
+      "avoid_when": [
+        "mental health topics or directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian motion-blur water-gallon reaction meme; clean colloquial expression.",
+      "source": "id-gallon-man",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "gauge-truth-lie",
       "tier": "classic",
       "file": "gauge-truth-lie.jpg",
@@ -1586,6 +2084,97 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "gecko-not-everyone-can-be-funny",
+      "tier": "classic",
+      "file": "gecko-not-everyone-can-be-funny.jpg",
+      "rel_path": "meme-approved/meme-classic/gecko-not-everyone-can-be-funny.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/gecko-not-everyone-can-be-funny.jpg",
+      "source_filename": "its ok bro, not everyone can be funny.jpg",
+      "sha256": "8ad5550f49e4ec1917aa533d6f9db602870ef71f31df3b5252cf89e69816f8b3",
+      "dhash": "0f06040c0c0c160f",
+      "dimensions": {
+        "height": 567,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "ITS OK BRO NOT EVERYONE CAN BE FUNNY",
+      "alt_text": "Standing green gecko with wide eyes on white background with caption ITS OK BRO NOT EVERYONE CAN BE FUNNY",
+      "emotions": [
+        "deadpan",
+        "dry-roast",
+        "unimpressed",
+        "teasing"
+      ],
+      "use_when": [
+        "deflating a flat joke or over-clever naming attempt",
+        "deadpan comeback"
+      ],
+      "avoid_when": [
+        "formal feedback or sensitive reviews"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Standing gecko Impact macro; verified unrelated to bahlil-terus-terang.",
+      "source": "gecko-reaction-macro",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "goku-listen-fam-we-dont-care",
+      "tier": "classic",
+      "file": "goku-listen-fam-we-dont-care.jpg",
+      "rel_path": "meme-approved/meme-classic/goku-listen-fam-we-dont-care.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/goku-listen-fam-we-dont-care.jpg",
+      "source_filename": "listen fam we dont care.jpg",
+      "sha256": "394b470b2d58aa69dd9dc1acd813a0d7c71b077df954d5086098aad36509f34c",
+      "dhash": "9af839557478294f",
+      "dimensions": {
+        "height": 684,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Listen fam We don't care",
+      "alt_text": "Dragon Ball Z Goku kneeling to rest a hand on Gohan shoulder with caption Listen fam We dont care",
+      "emotions": [
+        "dismissive",
+        "blunt",
+        "deadpan",
+        "unbothered"
+      ],
+      "use_when": [
+        "dismissing irrelevant bikeshedding or noisy non-blocking boilerplate"
+      ],
+      "avoid_when": [
+        "user bug reports or serious accessibility complaints"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Dragon Ball Z Goku and Gohan anime macro; clean English dismissive beat.",
+      "source": "dbz-goku-gohan",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "hamster-brainrot-unicorn",
@@ -2053,6 +2642,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "krabs-ts-not-tuff",
+      "tier": "classic",
+      "file": "krabs-ts-not-tuff.jpg",
+      "rel_path": "meme-approved/meme-classic/krabs-ts-not-tuff.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/krabs-ts-not-tuff.jpg",
+      "source_filename": "whos gonna tell me.jpg",
+      "sha256": "16b0c01625f4397aee221b1453f0a0277c3a688f4807968f05add4c57fa4c052",
+      "dhash": "25a30b2b041c2b6a",
+      "dimensions": {
+        "height": 605,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Who's gonna tell em ts not tuff 🥀💔",
+      "alt_text": "Mr. Krabs gesturing skeptically toward Squidward in the Krusty Krab under caption Whos gonna tell em ts not tuff",
+      "emotions": [
+        "cringe",
+        "second-hand-embarrassment",
+        "deflate",
+        "deadpan"
+      ],
+      "use_when": [
+        "calling out forced hype, cringe landing-page copy, or faux-edgy features"
+      ],
+      "avoid_when": [
+        "sincere praise or formal corporate memos"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob Mr. Krabs and Squidward macro with TikTok slang caption; placed in classic per user override.",
+      "source": "spongebob-krabs",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "leclerc-ekspektasinya-tolong-dijaga",
       "tier": "classic",
       "file": "leclerc-ekspektasinya-tolong-dijaga.jpg",
@@ -2192,6 +2826,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "lion-how-bro-felt",
+      "tier": "classic",
+      "file": "lion-how-bro-felt.jpg",
+      "rel_path": "meme-approved/meme-classic/lion-how-bro-felt.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/lion-how-bro-felt.jpg",
+      "source_filename": "how bro felt.jpg",
+      "sha256": "bd3f7dacd822e25c583f009c7f3c036917ec90c63b513e16245069f93b4678c7",
+      "dhash": "cc9cb4ccd4cc1625",
+      "dimensions": {
+        "height": 800,
+        "width": 574
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "How bro felt after saying that",
+      "alt_text": "Muscular anthropomorphic lion sitting intensely on a gym bench under caption How bro felt after saying that",
+      "emotions": [
+        "ironic-cool",
+        "sigma-parody",
+        "smug",
+        "teasing"
+      ],
+      "use_when": [
+        "mocking over-dramatic confidence after a tiny commit or obvious take"
+      ],
+      "avoid_when": [
+        "solemn security advisories"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Buff gym lion parody of How bro felt after saying that; visual variant of minion-hoverboard-how-bro-felt.",
+      "source": "how-bro-felt",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "mail-kebal-when-yah",
       "tier": "classic",
       "file": "mail-kebal-when-yah.jpg",
@@ -2239,6 +2918,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "man-crying-snapping-phone",
+      "tier": "classic",
+      "file": "man-crying-snapping-phone.jpg",
+      "rel_path": "meme-approved/meme-classic/man-crying-snapping-phone.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/man-crying-snapping-phone.jpg",
+      "source_filename": "man crying break phone 4 panel.jpg",
+      "sha256": "a1f3320d8b3b10c187a9299698d9b51aa5b60649ac5269586a2f85b59034402d",
+      "dhash": "d7d57a70737175e3",
+      "dimensions": {
+        "height": 800,
+        "width": 564
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Four-panel sequence of a man smiling at his phone, frowning, bursting into tears, and snapping the smartphone in half",
+      "emotions": [
+        "frustration",
+        "escalation",
+        "heartbreak",
+        "rage-quit"
+      ],
+      "use_when": [
+        "escalating pain reading bad news, failed deploys, or breaking changes"
+      ],
+      "avoid_when": [
+        "genuine grief or tragedy"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Four-panel man snapping phone reaction meme; textless.",
+      "source": "man-snapping-phone-4panel",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "minion-hoverboard-how-bro-felt",
       "tier": "classic",
       "file": "minion-hoverboard-how-bro-felt.jpg",
@@ -2283,6 +3007,53 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "minus-satu-literasi",
+      "tier": "classic",
+      "file": "minus-satu-literasi.jpg",
+      "rel_path": "meme-approved/meme-classic/minus-satu-literasi.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/minus-satu-literasi.jpg",
+      "source_filename": "-1 literasi.jpg",
+      "sha256": "7cba8137a233100515062f72ed03bff1a4ea016fdd049b126f62761daa2a6522",
+      "dhash": "005165dd03020300",
+      "dimensions": {
+        "height": 720,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "-1 literasi",
+      "alt_text": "Minimalist white graphic with bold black sans-serif text reading -1 literasi",
+      "emotions": [
+        "exasperation",
+        "callout",
+        "deadpan",
+        "rtfm"
+      ],
+      "use_when": [
+        "calling out skipped docs, misread specs, or missing requirements in Indonesian",
+        "deadpan RTFM reaction"
+      ],
+      "avoid_when": [
+        "insulting real private individuals",
+        "non-Indonesian audiences"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian minimalist text-card meme mocking low reading comprehension; clean classic.",
+      "source": "id-text-card-meme",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "monkey-mischievous-wink",
@@ -2471,6 +3242,52 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "patrick-berniat-jahat",
+      "tier": "classic",
+      "file": "patrick-berniat-jahat.jpg",
+      "rel_path": "meme-approved/meme-classic/patrick-berniat-jahat.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-berniat-jahat.jpg",
+      "source_filename": "berniat jahat.jpg",
+      "sha256": "701f083a21f57e76ee9870fa9fc4e3bd2e5b4ebae23c702cd91105bd69f5926a",
+      "dhash": "11a4746c5c14240c",
+      "dimensions": {
+        "height": 237,
+        "width": 234
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "*berniat jahat",
+      "alt_text": "Patrick Star grinning mischievously with furrowed eyebrows and caption *berniat jahat",
+      "emotions": [
+        "mischief",
+        "scheming",
+        "cheeky",
+        "playful"
+      ],
+      "use_when": [
+        "teasing a sneaky shortcut, cheeky refactor, or adversarial test case",
+        "playful scheming aside"
+      ],
+      "avoid_when": [
+        "security incidents or malicious behavior"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob Patrick Star mischievous grin frame with Indonesian caption *berniat jahat; 234px width auto-marks inline-only.",
+      "source": "spongebob-patrick",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "patrick-drooling-dumb",
@@ -2753,6 +3570,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "reza-auditore-apasih-bang",
+      "tier": "classic",
+      "file": "reza-auditore-apasih-bang.jpg",
+      "rel_path": "meme-approved/meme-classic/reza-auditore-apasih-bang.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/reza-auditore-apasih-bang.jpg",
+      "source_filename": "reza auditore apasih bang.jpg",
+      "sha256": "3e1237219e340b7c9920811b9397dafb354f30b3c153e0947cdaf63339ff7da0",
+      "dhash": "2169232b23230600",
+      "dimensions": {
+        "height": 753,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "APASIH BANG",
+      "alt_text": "Long-haired man with glasses and beard staring blankly at the camera with Indonesian caption APASIH BANG",
+      "emotions": [
+        "confusion",
+        "unimpressed",
+        "deadpan",
+        "skepticism"
+      ],
+      "use_when": [
+        "Indonesian what-are-you-talking-about reaction to bizarre specs or unhinged pitches"
+      ],
+      "avoid_when": [
+        "directed rudely at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian creator Reza Auditore deadpan APASIH BANG reaction macro.",
+      "source": "id-creator-reza-auditore",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "rock-mona-lisa-eyebrow",
@@ -3222,6 +4084,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "squid-game-cheering-to-panic",
+      "tier": "classic",
+      "file": "squid-game-cheering-to-panic.jpg",
+      "rel_path": "meme-approved/meme-classic/squid-game-cheering-to-panic.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/squid-game-cheering-to-panic.jpg",
+      "source_filename": "squid game 3 panel.jpg",
+      "sha256": "e9cce74724e7f935d6ad081f269145124077415e44b4fe3551bd37b8e1a05585",
+      "dhash": "bb7ab25bd2d56ba3",
+      "dimensions": {
+        "height": 800,
+        "width": 557
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Three-panel Squid Game progression showing Gi-hun and Front Man cheering excitedly, freezing in shock, and exchanging worried side-eye glances",
+      "emotions": [
+        "plot-twist",
+        "celebration-ruined",
+        "panic",
+        "side-eye"
+      ],
+      "use_when": [
+        "passing local tests then watching production fail or edge cases hit"
+      ],
+      "avoid_when": [
+        "purely positive celebration without twist"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Three-panel Squid Game Season 2 progression; distinct narrative variant of squid-game-cheering.",
+      "source": "squid-game-s2",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "squidward-kelas-king",
       "tier": "classic",
       "file": "squidward-kelas-king.jpg",
@@ -3268,6 +4175,96 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "squidward-nelen-fakta",
+      "tier": "classic",
+      "file": "squidward-nelen-fakta.jpg",
+      "rel_path": "meme-approved/meme-classic/squidward-nelen-fakta.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/squidward-nelen-fakta.jpg",
+      "source_filename": "nelen fakta.jpg",
+      "sha256": "dd9d3a90ce3bbe9a0b0744b82530e5a714dce27be2e843a62ae86d152a6554c2",
+      "dhash": "6845cb3a7a223470",
+      "dimensions": {
+        "height": 270,
+        "width": 270
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Nelen Fakta",
+      "alt_text": "Squidward grimacing while swallowing a fork labeled fakta with Indonesian caption Nelen Fakta",
+      "emotions": [
+        "hard-truth",
+        "bitter-pill",
+        "reluctant-acceptance",
+        "deadpan"
+      ],
+      "use_when": [
+        "Indonesian hard-to-swallow facts beat before uncomfortable metrics or benchmarks"
+      ],
+      "avoid_when": [
+        "medical emergencies"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob Squidward swallowing fork meme localized to Indonesian Nelen Fakta; 270px width auto-marks inline-only.",
+      "source": "spongebob-squidward",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "stick-figures-damn-this-is-crazy",
+      "tier": "classic",
+      "file": "stick-figures-damn-this-is-crazy.jpg",
+      "rel_path": "meme-approved/meme-classic/stick-figures-damn-this-is-crazy.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/stick-figures-damn-this-is-crazy.jpg",
+      "source_filename": "damn this is crazy.jpg",
+      "sha256": "92372fad1bfc0c19b02c24920f3db68f3a9fd24f1d58fe64a9a864f9ad890354",
+      "dhash": "6d2d2f6de9cb402b",
+      "dimensions": {
+        "height": 721,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Damn this is crazy",
+      "alt_text": "Two 3D white stick figures labeled Damn and Crazy shaking hands under caption Damn this is crazy",
+      "emotions": [
+        "deadpan",
+        "disbelief",
+        "ironic-calm",
+        "understatement"
+      ],
+      "use_when": [
+        "dry understatement reacting to wild logs, surprising trade-offs, or chaotic specs"
+      ],
+      "avoid_when": [
+        "solemn tragedies or high-stakes safety disclaimers"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "3D white figure handshake pun meme labeled Damn and Crazy; placed in classic per user override.",
+      "source": "3d-figure-handshake",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "streamers-feels-the-aura",
       "tier": "classic",
       "file": "streamers-feels-the-aura.jpg",
@@ -3312,6 +4309,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "study-hard-istirahard",
+      "tier": "classic",
+      "file": "study-hard-istirahard.jpg",
+      "rel_path": "meme-approved/meme-classic/study-hard-istirahard.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/study-hard-istirahard.jpg",
+      "source_filename": "study hard istiraHARD.jpg",
+      "sha256": "e79069f2730eedf73c5abb2a3abffd8d8488633daebc0464d4a3209bbc10e03d",
+      "dhash": "0061290003040704",
+      "dimensions": {
+        "height": 300,
+        "width": 300
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "study HARD istiraHARD",
+      "alt_text": "Minimalist light-grey text card reading study HARD istiraHARD",
+      "emotions": [
+        "burnout",
+        "rest",
+        "campus",
+        "pun"
+      ],
+      "use_when": [
+        "study-guide breather or work-life balance pun in ID-EN docs"
+      ],
+      "avoid_when": [
+        "urgent incident runbooks"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian ID-EN wordplay card combining study hard and istirahat; 300px width auto-marks inline-only.",
+      "source": "id-text-card-meme",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "subway-magnifying-glass-peak",
@@ -4051,6 +5093,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "cj-ah-shit-here-we-go-again",
+      "tier": "unhinged",
+      "file": "cj-ah-shit-here-we-go-again.jpg",
+      "rel_path": "meme-approved/meme-unhinged/cj-ah-shit-here-we-go-again.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cj-ah-shit-here-we-go-again.jpg",
+      "source_filename": "cj ah shit here we go again.jpg",
+      "sha256": "84ec93047d793807570a60b8819a93a71434d1bb2390ffe11b7613af48a80f8b",
+      "dhash": "1fe84f4f4f979ea4",
+      "dimensions": {
+        "height": 487,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "Ah shit, here we go again.",
+      "alt_text": "CJ from GTA San Andreas walking down an alley with subtitle Ah shit, here we go again.",
+      "emotions": [
+        "resignation",
+        "dread",
+        "recurring-bug",
+        "exasperation"
+      ],
+      "use_when": [
+        "recurring regressions, flaky CI loops, or another legacy rewrite in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "solemn or crisis topics"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "GTA San Andreas opening cutscene meme with mild profanity; routed to unhinged.",
+      "source": "gta-san-andreas",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
       "id": "cow-wah-singentot",
       "tier": "unhinged",
       "file": "cow-wah-singentot.jpg",
@@ -4184,6 +5272,97 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "gibran-aku-raja-kau-rakyat-biasa",
+      "tier": "unhinged",
+      "file": "gibran-aku-raja-kau-rakyat-biasa.jpg",
+      "rel_path": "meme-approved/meme-unhinged/gibran-aku-raja-kau-rakyat-biasa.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/gibran-aku-raja-kau-rakyat-biasa.jpg",
+      "source_filename": "gibran aku raja kau rakyat biasa.jpg",
+      "sha256": "bd30719ff4c84cb1e9a6d2033f06f5f6bc3185cc9efcc89d8924760d08cfec64",
+      "dhash": "da9135b1357161c1",
+      "dimensions": {
+        "height": 730,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Aku raja Kau rakyat biasa",
+      "alt_text": "Indonesian Vice President Gibran Rakabuming Raka seated smugly in a wooden armchair with Indonesian caption Aku raja Kau rakyat biasa",
+      "emotions": [
+        "satire",
+        "smug",
+        "hierarchy-joke",
+        "unhinged"
+      ],
+      "use_when": [
+        "Indonesian political satire on authoritarian defaults or rigid ownership in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "partisan campaigning or non-satirical news"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": true,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Public Indonesian political figure (VP Gibran Rakabuming Raka) meme with IG/TikTok editor overlay on right; political: true routes to unhinged.",
+      "source": "indonesian-political-satire",
+      "license_status": "editorial_noncommercial",
+      "watermark": "IG/TikTok editor UI overlay (right)",
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
+    },
+    {
+      "id": "joh-nggateli",
+      "tier": "unhinged",
+      "file": "joh-nggateli.jpg",
+      "rel_path": "meme-approved/meme-unhinged/joh-nggateli.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/joh-nggateli.jpg",
+      "source_filename": "joh nggateli.jpg",
+      "sha256": "4d61f25a5fe2bd3b4ef114eb8b0ff4256fa0ea06ac7a8335cb16ba3d8ab2c4c9",
+      "dhash": "0f0f3b39452d0b8f",
+      "dimensions": {
+        "height": 533,
+        "width": 532
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "JOH NGGATELI",
+      "alt_text": "Man wearing a knit cap and tinted glasses looking shocked with East Javanese caption JOH NGGATELI",
+      "emotions": [
+        "exasperation",
+        "annoyed",
+        "shock",
+        "unhinged"
+      ],
+      "use_when": [
+        "East Javanese exasperation at maddeningly annoying bugs or edge cases in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "East Javanese reaction macro containing coarse slang nggateli; routed to unhinged.",
+      "source": "id-javanese-reaction",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "jokowi-tinju-dibalas-tinju",
@@ -4364,6 +5543,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "prabowo-aku-raja-kau-wni",
+      "tier": "unhinged",
+      "file": "prabowo-aku-raja-kau-wni.jpg",
+      "rel_path": "meme-approved/meme-unhinged/prabowo-aku-raja-kau-wni.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/prabowo-aku-raja-kau-wni.jpg",
+      "source_filename": "prabowo aku raja kau wni.jpg",
+      "sha256": "58cee384418b32464bd5421e6a85d039cc5e47ebd7dac9f53f5dbf9b33038942",
+      "dhash": "b93b33b7545c8c1c",
+      "dimensions": {
+        "height": 397,
+        "width": 421
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "AKU RAJA 👑 KAU WNI 😂",
+      "alt_text": "Indonesian President Prabowo Subianto sitting at a dining table in suit and peci with Indonesian caption AKU RAJA KAU WNI",
+      "emotions": [
+        "satire",
+        "smug",
+        "hierarchy-joke",
+        "unhinged"
+      ],
+      "use_when": [
+        "Indonesian political satire on top-down overrides or strict admin privileges in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "partisan campaigning or non-satirical news"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": true,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Public Indonesian political figure (President Prabowo Subianto) meme; political: true routes strictly to unhinged.",
+      "source": "indonesian-political-satire",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "prabowo-udah-nyawitnya",
@@ -4676,6 +5900,52 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "squidward-panjenengan-dancok",
+      "tier": "unhinged",
+      "file": "squidward-panjenengan-dancok.jpg",
+      "rel_path": "meme-approved/meme-unhinged/squidward-panjenengan-dancok.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/squidward-panjenengan-dancok.jpg",
+      "source_filename": "panjenengaan dancok.jpg",
+      "sha256": "09a4da067e459b99fa438ff09530fe35f7a7c12879e5f745d169d2448ce1b0a9",
+      "dhash": "278def4d4d15cf8e",
+      "dimensions": {
+        "height": 728,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "PANJENENGAN DANCOK",
+      "alt_text": "Squidward edited in traditional Javanese blangkon and surjan holding a keris with caption PANJENENGAN DANCOK",
+      "emotions": [
+        "outrage",
+        "mock-polite",
+        "roast",
+        "unhinged"
+      ],
+      "use_when": [
+        "mock-polite Javanese outrage paired with explicit profanity for chaotic bugs in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "explicit",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Javanese-dressed Squidward edit pairing polite panjenengan with explicit profanity; strictly unhinged.",
+      "source": "spongebob-squidward",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-16",
+      "review_after": "2027-03-16"
     },
     {
       "id": "suka-suka-lu-kontol",
