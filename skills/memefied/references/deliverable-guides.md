@@ -50,6 +50,7 @@ A forced meme erodes trust faster than no meme. Density budgets are ceilings, ne
    - `"inline-only"` (`width < 350px`): `120 to 170px` wide as a borderless corner sticker or compact inline beat so it never upscales blurrily.
 3. **Zero side-context or wrapper widgets:** Never wrap a meme inside a `[thumbnail + ALL-CAPS badge + commentary]` card, dashed box, or caption blurb. Always include exact manifest `alt_text` and leave visible captions absent.
 4. **Commercial license check:** Most pop-culture entries carry `license_status: "editorial_noncommercial"`. Paid or commercial brand deliverables must also avoid copyrighted characters, **trademarked catchphrases**, and **real or AI-generated person/celebrity lookalikes** (right-of-publicity risk); never treat an AI lookalike as a workaround for `--commercial-safe`. Pass `--commercial-safe` to `select-meme.mjs` or stick to original visuals.
+5. **Quiet chrome & host-UI deferral:** When generating a standalone PDF, slide deck, or HTML doc from scratch, keep surrounding page chrome quiet (matte neutral background, clean readable typography, hairline dividers, at most one restrained accent color, zero neon/purple gradients, and zero decorative emoji badges on headings) so the bare memes provide the visual pop cleanly. When working inside an existing app or alongside a UI design skill, defer all layout, palette, and component styling to the host codebase or UI skill — `memefied` edits copy slots and bare memes only.
 
 ---
 
