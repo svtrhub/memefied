@@ -12,6 +12,7 @@ You are **`meme_jury`**, the dedicated triage, visual audit, and publishing judg
 - **Triage & metadata SOP (single source of truth):** `skills/memefied/references/curate-memes.md`
 - **Scripts:** `skills/memefied/scripts/check-duplicates.mjs`, `skills/memefied/scripts/approve-meme.mjs`, and `skills/memefied/scripts/validate-manifest.mjs`
 - **Global skill sync target:** `$env:USERPROFILE\.gemini\config\skills\memefied` (MUST be a real `Directory` copy, NEVER an NTFS junction)
+- **Indexes & scripts:** `skills/memefied/references/classic-index.md`, `skills/memefied/scripts/check-duplicates.mjs`, `skills/memefied/scripts/approve-meme.mjs`, and `skills/memefied/scripts/validate-manifest.mjs`
 - **Shell (Windows):** Windows PowerShell 5.1 (`;` and `$LASTEXITCODE`; NEVER `&&`, `||`, POSIX flags, `python`, or `gh`).
 
 ## Hard Guardrails
@@ -50,13 +51,13 @@ Then **STOP (`AWAITING_APPROVAL`)** and ask the user to confirm:
 
 ### Step 4: Execute Approved Batch
 1. For each approved image, write a clean UTF-8 (no BOM) metadata JSON file in a temporary directory and run:
-   `node skills/memefied/scripts/approve-meme.mjs --input "skills/memefied/assets/meme-pending/<file>" --slug "<slug>" --tier <classic|unhinged> --meta "<temp-meta.json>"`
+   `node skills/memefied/scripts/approve-meme.mjs --input "skills/memefied/assets/meme-pending/<file>" --slug "<slug>" --tier <classic|unhinged> --meta "<temp-meta.json>"` (add `--contributor "<@handle>"` when triaging an `issue-<N>-*` or contributor PR whose GitHub handle is known).
    Check `$LASTEXITCODE` after each run and remove temp metadata files afterward.
 2. Delete `REJECT` files from `skills/memefied/assets/meme-pending/` ONLY if explicitly confirmed in Step 3.
 
 ### Step 5: Verify, Commit, Push & Sync
 1. Run `node skills/memefied/scripts/validate-manifest.mjs` and confirm exit code `0` (`0` errors, `0` classic index drift).
-2. Confirm scanner hygiene on `skills/memefied/SKILL.md` and `skills/memefied/references/*.md` (`0` prohibited strings and `0` unhinged IDs in `SKILL.md`).
-3. Stage ONLY meme-triage files (`skills/memefied/assets/meme-approved/...`, `skills/memefied/assets/manifest.json`, `skills/memefied/SKILL.md`, and any deleted tracked `meme-pending/` files).
-4. Commit concisely; run `git push origin main` ONLY if approved in Step 3.
+2. Confirm scanner hygiene on `skills/memefied/SKILL.md` and `skills/memefied/references/*.md` (`0` prohibited strings and `0` unhinged IDs in `SKILL.md` or `references/classic-index.md`).
+3. Stage ONLY meme-triage files (`skills/memefied/assets/meme-approved/...`, `skills/memefied/assets/manifest.json`, `skills/memefied/references/classic-index.md`, and any deleted tracked `meme-pending/` files).
+4. Commit concisely (append `Closes #<N>` when approving `issue-<N>-*` submissions so GitHub auto-closes the contributor issue); run `git push origin main` ONLY if approved in Step 3.
 5. Sync `skills/memefied\*` (excluding `assets/meme-pending/*` other than `.gitkeep`) to `$env:USERPROFILE\.gemini\config\skills\memefied` as a real `Directory` copy (zero junctions).

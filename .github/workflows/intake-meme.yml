@@ -1,0 +1,178 @@
+name: Intake Submitted Meme
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: intake-meme
+  cancel-in-progress: false
+
+jobs:
+  intake:
+    if: >-
+      ${{ !github.event.issue.pull_request &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) &&
+      contains(github.event.comment.body, '/intake') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Ensure ffmpeg is installed
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Download, duplicate-check, and commit to meme-pending
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_ID: ${{ github.event.comment.id }}
+        run: |
+          node --input-type=module <<'EOF'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import { execFileSync } from 'node:child_process';
+
+          const { GITHUB_TOKEN, REPO, ISSUE_NUMBER, COMMENT_ID } = process.env;
+          const API_BASE = `https://api.github.com/repos/${REPO}`;
+          const PENDING_DIR = 'skills/memefied/assets/meme-pending';
+
+          async function ghJson(url, accept = 'application/vnd.github+json') {
+            const res = await fetch(url, {
+              headers: {
+                Authorization: `Bearer ${GITHUB_TOKEN}`,
+                Accept: accept,
+                'User-Agent': 'memefied-intake-bot'
+              }
+            });
+            if (!res.ok) throw new Error(`GitHub API ${res.status} on ${url}`);
+            return res.json();
+          }
+
+          async function postComment(body) {
+            const res = await fetch(`${API_BASE}/issues/${ISSUE_NUMBER}/comments`, {
+              method: 'POST',
+              headers: {
+                Authorization: `Bearer ${GITHUB_TOKEN}`,
+                Accept: 'application/vnd.github+json',
+                'Content-Type': 'application/json',
+                'User-Agent': 'memefied-intake-bot'
+              },
+              body: JSON.stringify({ body })
+            });
+            if (!res.ok) throw new Error(`Failed to post comment (${res.status})`);
+          }
+
+          function detectExt(buf) {
+            if (buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return 'jpg';
+            if (buf.length >= 4 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return 'png';
+            if (buf.length >= 12 && buf.subarray(0, 4).toString('ascii') === 'RIFF' && buf.subarray(8, 12).toString('ascii') === 'WEBP') return 'webp';
+            return null;
+          }
+
+          function extractImageUrl(issue) {
+            const html = issue.body_html || '';
+            for (const m of html.matchAll(/<img[^>]+src="([^"]+)"/gi)) {
+              const src = m[1].replace(/&amp;/g, '&');
+              if (!src.startsWith('https://')) continue;
+              if (/\/avatars\.githubusercontent\.com\/|\/images\/icons\/emoji\//.test(src)) continue;
+              return src;
+            }
+            const md = issue.body || '';
+            const mdMatch = md.match(/!\[[^\]]*\]\((https:\/\/[^)\s]+)\)/) || md.match(/(https:\/\/github\.com\/user-attachments\/assets\/[a-zA-Z0-9-]+)/);
+            return mdMatch ? mdMatch[1] : null;
+          }
+
+          const comment = await ghJson(`${API_BASE}/issues/comments/${COMMENT_ID}`);
+          if ((comment.body || '').trim() !== '/intake') {
+            console.log('Ignoring comment: body does not strictly equal "/intake".');
+            process.exit(0);
+          }
+
+          const issue = await ghJson(`${API_BASE}/issues/${ISSUE_NUMBER}`, 'application/vnd.github.html+json');
+          const imageUrl = extractImageUrl(issue);
+          if (!imageUrl) {
+            await postComment('Could not find an uploaded image attachment (`https://...`) in this issue. Drag-and-drop a `.jpg`, `.png`, or `.webp` image into the issue description and comment `/intake` again.');
+            process.exit(0);
+          }
+
+          const imgRes = await fetch(imageUrl, { headers: { 'User-Agent': 'memefied-intake-bot' } });
+          if (!imgRes.ok) {
+            await postComment(`Failed to download attached image (HTTP ${imgRes.status}). If this was a private attachment link, retry or submit via a quick PR to \`${PENDING_DIR}/\`.`);
+            process.exit(0);
+          }
+
+          const buf = Buffer.from(await imgRes.arrayBuffer());
+          if (buf.length > 10 * 1024 * 1024) {
+            await postComment(`Image exceeds 10 MB limit (${(buf.length / 1048576).toFixed(2)} MB). Please upload a smaller image.`);
+            process.exit(0);
+          }
+
+          const ext = detectExt(buf);
+          if (!ext) {
+            await postComment('Unsupported or corrupt image bytes. Please upload a valid `.jpg`, `.png`, or `.webp` image.');
+            process.exit(0);
+          }
+
+          const slugRaw = (issue.title || '')
+            .replace(/^\[meme\]:?\s*/i, '')
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-+|-+$/g, '')
+            .slice(0, 40)
+            .replace(/-+$/, '');
+          const slug = slugRaw || 'submission';
+          const filename = `issue-${ISSUE_NUMBER}-${slug}.${ext}`;
+          const targetPath = path.join(PENDING_DIR, filename);
+
+          fs.writeFileSync(targetPath, buf);
+
+          const dupOut = execFileSync('node', ['skills/memefied/scripts/check-duplicates.mjs', '--input', targetPath, '--json'], {
+            encoding: 'utf8'
+          });
+          const dupReport = JSON.parse(dupOut);
+          const entry = dupReport.results[0];
+
+          if (entry && (entry.status === 'EXACT_DUP' || entry.status === 'VISUAL_DUP')) {
+            fs.unlinkSync(targetPath);
+            const hit = entry.exactMatches[0] || entry.visualMatches[0];
+            const detail = hit ? `\`${hit.id}\` (\`${hit.rel_path}\`, ${entry.status === 'EXACT_DUP' ? hit.kind : `dist=${hit.distance}/64`})` : entry.status;
+            await postComment(`Duplicate detected (**${entry.status}**) matching existing approved meme ${detail}. No file was added to \`meme-pending/\`.`);
+            process.exit(0);
+          }
+
+          const author = issue.user?.login || 'contributor';
+          execFileSync('git', ['config', 'user.name', 'github-actions[bot]']);
+          execFileSync('git', ['config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com']);
+          execFileSync('git', ['add', '--', targetPath]);
+          execFileSync('git', ['commit', '-m', `chore(pending): intake meme from #${ISSUE_NUMBER} (@${author})`]);
+          execFileSync('git', ['push', 'origin', 'main']);
+
+          let dupNote = 'CLEAR (no matches)';
+          if (entry?.status === 'NEAR_MATCH' && entry.visualMatches.length > 0) {
+            const top = entry.visualMatches[0];
+            dupNote = `NEAR_MATCH (\`${top.id}\`, dist=${top.distance}/64 — compare side-by-side during triage)`;
+          }
+
+          await postComment(
+            `Added to [\`${targetPath}\`](${`https://github.com/${REPO}/blob/main/${targetPath}`}) (contributor: @${author}).\n\n` +
+            `- **Duplicate screen:** ${dupNote}\n` +
+            `- **Next:** Run \`git pull\` locally and say \`run the meme jury\` (commit with \`Closes #${ISSUE_NUMBER}\` on approval).`
+          );
+          EOF

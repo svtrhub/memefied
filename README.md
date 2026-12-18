@@ -21,8 +21,8 @@ Your agent splits each deliverable into two zones:
 
 ### Two Modes
 
-- **`/memefied` (default):** dry, understated internet prose plus `meme-approved/meme-classic/` (81 clean memes). No profanity, no politics, safe for docs and client decks.
-- **`/memefied --unhinged`:** roasty banter aimed at broken builds, legacy code, and 2 a.m. deadlines, plus `meme-approved/meme-unhinged/` (21 explicit, mild-insult, and political-satire memes). Hard limits stay locked: zero slurs, hate speech, or tragedy jokes.
+- **`/memefied` (default):** dry, understated internet prose plus `meme-approved/meme-classic/` (104 clean memes). No profanity, no politics, safe for docs and client decks.
+- **`/memefied --unhinged`:** roasty banter aimed at broken builds, legacy code, and 2 a.m. deadlines, plus `meme-approved/meme-unhinged/` (26 explicit, mild-insult, and political-satire memes). Hard limits stay locked: zero slurs, hate speech, or tragedy jokes.
 
 ### Built for EN + Indonesian (*Campur Kode*)
 
@@ -53,7 +53,7 @@ Copy `skills/memefied/` into `.claude/skills/memefied/` (or your agent's skills 
 
 ### Web Agents (Gemini / ChatGPT / Claude)
 
-Paste or import the raw [SKILL.md](https://raw.githubusercontent.com/svtrhub/memefied/main/skills/memefied/SKILL.md) file (source: [skills/memefied/SKILL.md](skills/memefied/SKILL.md)). All 81 classic meme IDs and CDN URLs live inside that single file.
+Paste or import the raw [SKILL.md](https://raw.githubusercontent.com/svtrhub/memefied/main/skills/memefied/SKILL.md) file (source: [skills/memefied/SKILL.md](skills/memefied/SKILL.md)). It bundles 20 evergreen starters inline and links to [classic-index.md](https://raw.githubusercontent.com/svtrhub/memefied/main/skills/memefied/references/classic-index.md) for all 104 classic CDN URLs.
 
 ---
 
@@ -90,30 +90,26 @@ node skills/memefied/scripts/select-meme.mjs --emotion frustration --lang id --u
 └── skills/memefied/
     ├── SKILL.md                           # Core skill instructions & Technical Firewall
     ├── evals/                             # Behavioral eval rubric (evals.json)
-    ├── references/                        # Progressive-disclosure guides (voice, slang, formats, rewrite, triage)
+    ├── references/                        # Progressive-disclosure guides (voice, slang, formats, rewrite, triage, classic-index)
     ├── scripts/                           # select-meme.mjs, check-duplicates.mjs, approve-meme.mjs, validate-manifest.mjs
     └── assets/
-        ├── manifest.json                  # CHIME-enhanced metadata index (102 memes)
+        ├── manifest.json                  # CHIME-enhanced metadata index (130 memes)
         ├── meme-approved/
-        │   ├── meme-classic/              # 81 clean memes (default)
-        │   └── meme-unhinged/             # 21 explicit / mild-insult / political-satire memes
-        └── meme-pending/                  # Drop zone for new & PR-submitted memes awaiting review
+        │   ├── meme-classic/              # 104 clean memes (default)
+        │   └── meme-unhinged/             # 26 explicit / mild-insult / political-satire memes
+        └── meme-pending/                  # Drop zone for new, PR, & /intake submissions awaiting review
 ```
 
 ---
 
 ## Add Your Own Memes
 
-1. Drop raw images (`.jpg`, `.png`, `.webp`) into `skills/memefied/assets/meme-pending/`.
-2. Tell your agent `triage meme-pending`. It inspects each image for hidden profanity or watermarks, proposes a clean kebab-case slug and tags, waits for your green light, and runs `approve-meme.mjs`.
-3. Validate and push:
-   ```bash
-   node skills/memefied/scripts/validate-manifest.mjs
-   git add -A && git commit -m "feat(memes): add <slug>" && git push
-   ```
-   Push to `main` and jsDelivr serves the new `.jpg` within seconds.
+1. **Issue Form (no git required):** Open the **Submit a Meme** issue form and drag-and-drop your image. When a maintainer comments `/intake`, GitHub Actions runs duplicate checks and puts it into `skills/memefied/assets/meme-pending/`.
+2. **Direct / PR:** Or drop raw images (`.jpg`, `.png`, `.webp`) into `skills/memefied/assets/meme-pending/` directly.
+3. Tell your agent `run the meme jury` (or `triage meme-pending`). It inspects each image for hidden profanity or watermarks, proposes a clean kebab-case slug and tags, waits for your green light, and runs `approve-meme.mjs` (crediting `--contributor @handle`).
+4. Validate and push (`validate-manifest.mjs` runs automatically on push), and jsDelivr serves the new `.jpg` within seconds.
 
-Got a reaction image worth keeping? Open a Pull Request or use the **Submit a Meme** issue form. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full checklist.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission checklist.
 
 ---
 

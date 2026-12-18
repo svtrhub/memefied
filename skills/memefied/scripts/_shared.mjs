@@ -10,6 +10,7 @@ export const ASSETS_DIR = path.resolve(__dirname, '..', 'assets');
 export const PENDING_DIR = path.join(ASSETS_DIR, 'meme-pending');
 export const MANIFEST_PATH = path.join(ASSETS_DIR, 'manifest.json');
 export const SKILL_MD_PATH = path.resolve(__dirname, '..', 'SKILL.md');
+export const CLASSIC_INDEX_PATH = path.resolve(__dirname, '..', 'references', 'classic-index.md');
 
 export const EXPECTED_CDN_BASE = 'https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets';
 export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

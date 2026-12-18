@@ -14,7 +14,7 @@ import {
   ASSETS_DIR,
   PENDING_DIR,
   MANIFEST_PATH,
-  SKILL_MD_PATH,
+  CLASSIC_INDEX_PATH,
   SLUG_RE,
   VALID_TIERS,
   VALID_FORMAT_TYPES,
@@ -29,18 +29,19 @@ import {
 } from './_shared.mjs';
 
 function printHelp() {
-  console.log(`Usage: node approve-meme.mjs --input <file> --slug <kebab-case> --tier <classic|unhinged> --meta <json-or-file> [--dry-run]
+  console.log(`Usage: node approve-meme.mjs --input <file> --slug <kebab-case> --tier <classic|unhinged> --meta <json-or-file> [--contributor <handle>] [--dry-run]
 
 Options:
-  --input <path>    Path to raw image (relative to CWD or inside assets/meme-pending/)
-  --slug <id>       ASCII kebab-case ID (without .jpg)
-  --tier <tier>     classic | unhinged
-  --meta <val>      JSON string or path to .json file containing required metadata:
-                    { format_type, language, caption_text, alt_text, emotions[],
-                      use_when[], avoid_when[], audience[], profanity, political,
-                      origin_checked: true, origin_notes, source, license_status, watermark }
-  --dry-run         Validate, optimize to temp file, and preview manifest entry without mutating repo
-  --help, -h        Show this help message`);
+  --input <path>        Path to raw image (relative to CWD or inside assets/meme-pending/)
+  --slug <id>           ASCII kebab-case ID (without .jpg)
+  --tier <tier>         classic | unhinged
+  --meta <val>          JSON string or path to .json file containing required metadata:
+                        { format_type, language, caption_text, alt_text, emotions[],
+                          use_when[], avoid_when[], audience[], profanity, political,
+                          origin_checked: true, origin_notes, source, license_status, watermark }
+  --contributor <user>  Optional GitHub handle for open-source attribution (stored as @user)
+  --dry-run             Validate, optimize to temp file, and preview manifest entry without mutating repo
+  --help, -h            Show this help message`);
 }
 
 function parseArgs(argv) {
@@ -55,6 +56,7 @@ function parseArgs(argv) {
         slug: { type: 'string' },
         tier: { type: 'string' },
         meta: { type: 'string' },
+        contributor: { type: 'string' },
         'dry-run': { type: 'boolean', default: false },
         help: { type: 'boolean', short: 'h', default: false }
       }
@@ -74,6 +76,7 @@ function parseArgs(argv) {
     slug: values.slug?.trim(),
     tier: values.tier?.trim(),
     meta: values.meta,
+    contributor: values.contributor?.trim(),
     dryRun: values['dry-run']
   };
 }
@@ -151,8 +154,8 @@ function optimizeToJpeg(srcPath, tmpDst) {
 }
 
 function syncSkillClassicIndex(manifest, entry) {
-  if (entry.tier !== 'classic' || !fs.existsSync(SKILL_MD_PATH)) return;
-  const raw = fs.readFileSync(SKILL_MD_PATH, 'utf8');
+  if (entry.tier !== 'classic' || !fs.existsSync(CLASSIC_INDEX_PATH)) return;
+  const raw = fs.readFileSync(CLASSIC_INDEX_PATH, 'utf8');
   const eol = raw.includes('\r\n') ? '\r\n' : '\n';
   const metaTag = entry.max_display === 'inline-only' ? `${entry.language}, inline-only` : entry.language;
   const cleanCaption = entry.caption_text
@@ -163,7 +166,7 @@ function syncSkillClassicIndex(manifest, entry) {
   const sectionRe = /^(### Classic \(\d+ — default `\/memefied`\)\r?\n\r?\n)((?:- `[^`]+`[^\r\n]*(?:\r?\n|$))+)/m;
   const match = raw.match(sectionRe);
   if (!match) {
-    throw new Error('Could not locate Section 6 Classic index in SKILL.md');
+    throw new Error('Could not locate Classic index section in references/classic-index.md');
   }
 
   const bullets = match[2].split(/\r?\n/).filter((line) => line.trim().length > 0);
@@ -181,9 +184,9 @@ function syncSkillClassicIndex(manifest, entry) {
   const replacement = `### Classic (${classicCount} — default \`/memefied\`)${eol}${eol}${bullets.join(eol)}${eol}`;
   const updated = raw.replace(sectionRe, replacement);
 
-  const tmpSkill = `${SKILL_MD_PATH}.${process.pid}.tmp`;
-  fs.writeFileSync(tmpSkill, updated, 'utf8');
-  fs.renameSync(tmpSkill, SKILL_MD_PATH);
+  const tmpIndex = `${CLASSIC_INDEX_PATH}.${process.pid}.tmp`;
+  fs.writeFileSync(tmpIndex, updated, 'utf8');
+  fs.renameSync(tmpIndex, CLASSIC_INDEX_PATH);
 }
 
 function main() {
@@ -236,6 +239,11 @@ function main() {
     const file = `${opts.slug}.jpg`;
     const relPath = `meme-approved/meme-${opts.tier}/${file}`;
     const today = new Date().toISOString().slice(0, 10);
+    const contributorHandle = opts.contributor
+      ? opts.contributor.startsWith('@')
+        ? opts.contributor
+        : `@${opts.contributor}`
+      : undefined;
 
     const entry = {
       id: opts.slug,
@@ -244,6 +252,7 @@ function main() {
       rel_path: relPath,
       url: `${manifest.cdn_base}/${relPath}`,
       source_filename: path.basename(srcPath),
+      ...(contributorHandle ? { contributed_by: contributorHandle } : {}),
       sha256,
       dhash,
       dimensions: dims,
@@ -289,8 +298,8 @@ function main() {
       }
     } catch (writeErr) {
       if (fs.existsSync(tmpManifest)) fs.unlinkSync(tmpManifest);
-      const tmpSkill = `${SKILL_MD_PATH}.${process.pid}.tmp`;
-      if (fs.existsSync(tmpSkill)) fs.unlinkSync(tmpSkill);
+      const tmpIndex = `${CLASSIC_INDEX_PATH}.${process.pid}.tmp`;
+      if (fs.existsSync(tmpIndex)) fs.unlinkSync(tmpIndex);
       fs.writeFileSync(MANIFEST_PATH, prevManifestRaw, 'utf8');
       if (fs.existsSync(dstPath)) fs.unlinkSync(dstPath);
       throw writeErr;

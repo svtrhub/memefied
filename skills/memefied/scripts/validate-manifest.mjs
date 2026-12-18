@@ -13,6 +13,7 @@ import {
   PENDING_DIR,
   MANIFEST_PATH,
   SKILL_MD_PATH,
+  CLASSIC_INDEX_PATH,
   EXPECTED_CDN_BASE,
   SLUG_RE,
   DATE_RE,
@@ -246,16 +247,18 @@ function main() {
       }
     }
 
-    if (fs.existsSync(SKILL_MD_PATH)) {
-      const skillText = fs.readFileSync(SKILL_MD_PATH, 'utf8');
+    if (!fs.existsSync(CLASSIC_INDEX_PATH)) {
+      errors.push(`Missing full classic index file: ${CLASSIC_INDEX_PATH}`);
+    } else {
+      const indexText = fs.readFileSync(CLASSIC_INDEX_PATH, 'utf8');
       const sectionRe = /^### Classic \((\d+) — default `\/memefied`\)\r?\n\r?\n((?:- `[^`]+`[^\r\n]*(?:\r?\n|$))+)/m;
-      const sectionMatch = skillText.match(sectionRe);
+      const sectionMatch = indexText.match(sectionRe);
       if (!sectionMatch) {
-        errors.push('Could not locate SKILL.md Section 6 Classic index');
+        errors.push('Could not locate Classic index section in references/classic-index.md');
       } else {
         const headerCount = Number.parseInt(sectionMatch[1], 10);
         if (headerCount !== classicCount) {
-          errors.push(`SKILL.md Section 6 header count (${headerCount}) does not match classicCount (${classicCount})`);
+          errors.push(`references/classic-index.md header count (${headerCount}) does not match classicCount (${classicCount})`);
         }
         const listedIds = new Set();
         for (const line of sectionMatch[2].split(/\r?\n/)) {
@@ -264,12 +267,28 @@ function main() {
         }
         for (const id of classicIds) {
           if (!listedIds.has(id)) {
-            errors.push(`${id}: missing from SKILL.md Section 6 inline classic index`);
+            errors.push(`${id}: missing from references/classic-index.md`);
           }
         }
         for (const id of listedIds) {
           if (!classicIds.has(id)) {
-            errors.push(`${id}: stale or non-classic ID listed in SKILL.md Section 6 inline classic index`);
+            errors.push(`${id}: stale or non-classic ID listed in references/classic-index.md`);
+          }
+        }
+      }
+    }
+
+    if (fs.existsSync(SKILL_MD_PATH)) {
+      const skillText = fs.readFileSync(SKILL_MD_PATH, 'utf8');
+      const starterRe = /^### Classic Starter Core[^\r\n]*\r?\n\r?\n((?:- `[^`]+`[^\r\n]*(?:\r?\n|$))+)/m;
+      const starterMatch = skillText.match(starterRe);
+      if (!starterMatch) {
+        errors.push('Could not locate Classic Starter Core section in SKILL.md');
+      } else {
+        for (const line of starterMatch[1].split(/\r?\n/)) {
+          const m = line.match(/^-\s*`([^`]+)`/);
+          if (m && !classicIds.has(m[1])) {
+            errors.push(`${m[1]}: Starter Core ID in SKILL.md is not a classic entry in manifest.json`);
           }
         }
       }

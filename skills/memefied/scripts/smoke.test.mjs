@@ -128,6 +128,7 @@ test('approve-meme.mjs --dry-run: parses BOM metadata, validates output, and rej
       '--slug', 'test-smoke-pixel',
       '--tier', 'classic',
       '--meta', metaPath,
+      '--contributor', 'octocat',
       '--dry-run'
     ]);
     assert.equal(dryRes.status, 0, dryRes.stderr);
@@ -136,6 +137,7 @@ test('approve-meme.mjs --dry-run: parses BOM metadata, validates output, and rej
     const entry = JSON.parse(dryRes.stdout.slice(jsonStart));
     assert.equal(entry.id, 'test-smoke-pixel');
     assert.equal(entry.max_display, 'inline-only');
+    assert.equal(entry.contributed_by, '@octocat');
     if (HAS_FFMPEG) {
       assert.match(entry.dhash, DHASH_RE);
     }
@@ -157,17 +159,18 @@ test('approve-meme.mjs --dry-run: parses BOM metadata, validates output, and rej
 test('skill hygiene, size budget, and evals.json schema', () => {
   const skillRoot = path.resolve(__dirname, '..');
   const skillText = fs.readFileSync(path.join(skillRoot, 'SKILL.md'), 'utf8');
+  const classicIndexText = fs.readFileSync(path.join(skillRoot, 'references', 'classic-index.md'), 'utf8');
   const manifest = JSON.parse(fs.readFileSync(path.join(skillRoot, 'assets', 'manifest.json'), 'utf8'));
   const evalsDoc = JSON.parse(fs.readFileSync(path.join(skillRoot, 'evals', 'evals.json'), 'utf8'));
 
   const skillLines = skillText.split(/\r?\n/).length;
-  assert.ok(skillLines <= 220, `SKILL.md exceeded 220 lines (${skillLines})`);
+  assert.ok(skillLines <= 160, `SKILL.md exceeded 160 lines (${skillLines})`);
 
-  const leakedUnhinged = manifest.memes
-    .filter((m) => m.tier === 'unhinged')
-    .map((m) => m.id)
-    .filter((id) => skillText.includes(id));
-  assert.deepEqual(leakedUnhinged, []);
+  const unhingedIds = manifest.memes.filter((m) => m.tier === 'unhinged').map((m) => m.id);
+  const leakedInSkill = unhingedIds.filter((id) => skillText.includes(id));
+  const leakedInClassicIndex = unhingedIds.filter((id) => classicIndexText.includes(id));
+  assert.deepEqual(leakedInSkill, []);
+  assert.deepEqual(leakedInClassicIndex, []);
 
   assert.equal(evalsDoc.skill, 'memefied');
   assert.ok(Array.isArray(evalsDoc.evals) && evalsDoc.evals.length >= 8);
