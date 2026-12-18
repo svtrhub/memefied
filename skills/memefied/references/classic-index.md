@@ -2,7 +2,7 @@
 
 URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/{id}.jpg`
 
-### Classic (104 — default `/memefied`)
+### Classic (129 — default `/memefied`)
 
 - `akal-akalan-hopeless-romantic` (id-en) — teasing, hopeless-romantic, ironic-excuse, playful | "akal-akalan hopeless romantic"
 - `aku-unair` (id) — pride, hype, campus-flex, ironic-flex | "AKU UNAIR"
@@ -16,6 +16,7 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `cat-crt-locked-in` (en) — focus, locked-in, grind, determination | "LOCKED IN"
 - `cat-explosion-life-update` (en) — chaotic-calm, status-update, irony, unfazed | "Life update."
 - `cat-explosion-time-to-lock-in` (en) — focus, determination, crunch, locked-in | "time to lock in."
+- `cat-fist-njaluk-diantemi` (id, inline-only) — annoyed, feisty, frustration, playful | "NJALUK DIANTEMI"
 - `cat-gacor-shaka` (textless) — win, approval, hype, gacor
 - `cat-gavel-approved` (en, inline-only) — approval, stamp, consensus, verdict | "Approved!"
 - `cat-gigachad-sigma` (textless) — smug, aura, stoic, locked-in
@@ -32,32 +33,42 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `cat-pointing-at-watch` (textless) — impatient, deadline, reminder, deadpan
 - `cat-puanaseee-yaallah` (id) — overwhelmed, panic, hot-takes, heat | "PUANASEEEE YAALLAHHHH"
 - `cat-sajadah-ya-allah-tolong` (id-en) — pleading, overwhelmed, desperation, relatable-pain | "i know i'm strong but, ya Allah tolong"
+- `cat-salute-respect` (en) — respect, salute, approval, gratitude | "RESPECT"
 - `cat-salute-yessir` (en) — obedience, acknowledgment, affirmative, playful | "yessir"
 - `cat-skeptical-eyebrow` (textless) — skepticism, suspicion, raised-eyebrow, deadpan
 - `cat-sorry-praying` (textless) — apology, pleading, humility, caveat
 - `cat-thinking-chin-paw` (textless) — thinking, curiosity, pondering, skepticism
 - `chill-dog-sunset` (textless) — peace, acceptance, unbothered, relief
 - `chimp-no-thanks-i-use-ai` (en) — self-deprecation, satire, irony, tech-humor | "No thanks i use ai"
+- `classroom-kedudukan-tertinggi` (id) — superiority, flex, campus, hierarchy | "Kedudukan tertinggi"
 - `classroom-sekedar-informasi` (id) — announcement, deadpan, mock-formal, fyi | "sekedar informasi"
 - `crow-an-iq-too-high` (en) — clever, ironic-genius, smug, nerd | "AN IQ TOO HIGH?"
 - `crying-glowing-paper-peak` (textless) — awe, masterpiece, moved, peak
+- `dikeroyok-tugas-books` (id) — overwhelmed, burnout, campus, backlog | "DIKEROYOK TUGAS"
 - `divers-deep-talk` (en) — pun, deep-dive, dad-joke, reflective | "Deep Talk"
+- `dog-blangkon-gelak-jawa` (id) — amused, chuckle, deadpan, playful | "GELAK JAWA"
 - `dog-statement-so-trash` (en) — roast, bad-take, clowning, disbelief | "HE MADE A STATEMENT SO TRASH even HIS GANG CLOWNED HIM"
+- `einstein-astaghfirullah` (id) — shock, disbelief, facepalm, deadpan | "Astaghfirullah - Albert Einstein"
 - `eminem-throwing-ring` (textless) — proposal, commitment, offer, dramatic
 - `emo-mewing` (textless) — smug, aura, locked-in, playful
 - `emo-sad-downcast` (textless) — sad, defeat, disappointment, overwhelmed
 - `emo-shrug-dont-know` (textless) — indifference, shrug, deadpan, uncertain
+- `firehose-mendinginkan-suasana` (id) — pun, de-escalation, slapstick, playful | "mendingin kan suasana 😂"
+- `fish-classroom-kelas-kakap` (id, inline-only) — pun, big-league, heavyweight, campus | "KELAS KAKAP"
 - `gallon-man-gila-kamu` (id) — shock, disbelief, absurd, exaggerated | "GILA KAMU !!!"
 - `gauge-truth-lie` (en) — skepticism, cap, callout, irony | "TRUTH / LIE"
 - `gecko-not-everyone-can-be-funny` (en) — deadpan, dry-roast, unimpressed, teasing | "ITS OK BRO NOT EVERYONE CAN BE FUNNY"
 - `goku-listen-fam-we-dont-care` (en) — dismissive, blunt, deadpan, unbothered | "Listen fam We don't care"
 - `hamster-brainrot-unicorn` (textless) — delulu, whimsy, joy, optimism
 - `hamster-sip-sya-catat` (id) — noted, diligent, playful, takeaways | "SIP SYA CATAT"
+- `harry-potter-harry-jumat` (id) — pun, friday-vibes, playful, campus | "Harry Jumat"
 - `ipk-lu-gimana-aman` (id) — teasing, campus-dread, self-deprecation, nervous | "IPK LU GIMANA aman?"
+- `ishowspeed-jawa-monggo` (id) — polite, welcome, go-ahead, playful | "MONGGO"
 - `ishowspeed-suspicious-point` (textless) — suspicion, skepticism, callout, side-eye
 - `ishowspeed-trying-not-to-laugh` (textless) — stifled-laugh, deadpan, sympathetic-cringe, amused
 - `itu-gak-respek-banget-wok` (id) — disapproval, teasing, disappointment, playful | "ITU GAK RESPEK BANGET WOK.. 😓"
 - `jarvis-balas-semester-depan` (id) — determination, copium, comeback, campus | "Jarvis, kita balas semester depan"
+- `javanese-batik-ndadak-takon` (id) — exasperation, obvious, teasing, playful | "Ndadak TAKON 😂"
 - `jcole-hold-up` (textless) — pause, curiosity, let-him-cook, skepticism
 - `jerry-cheese-gak-ngotak` (id) — disbelief, absurd, exasperation, surreal | "GAK NGOTAK.."
 - `kevin-hart-yth-kesuksesan` (id) — mock-formal, manifesting, ambition, ready | "Yth. Kesuksesan Ditunggu kehadirannya, saya sudah siap."
@@ -66,28 +77,37 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `lego-bruce-wayne-awe` (textless) — awe, admiration, speechless, starstruck
 - `lego-bukankah-ini-my` (id-en) — admiration, awe, excitement, crush | "BUKANKAH INI... MY..."
 - `lion-how-bro-felt` (en) — ironic-cool, sigma-parody, smug, teasing | "How bro felt after saying that"
+- `lion-screaming-at-blep-cat` (textless) — unfazed, ragebait, deadpan, calm
 - `mail-kebal-when-yah` (id-en) — tired, melodrama, burnout, relatable-pain | "KEBAL WHEN YAH"
 - `man-crying-snapping-phone` (textless) — frustration, escalation, heartbreak, rage-quit
+- `man-hand-up-ignoring-woman` (textless) — dismissive, hold-up, unbothered, busy
 - `minion-hoverboard-how-bro-felt` (en) — ironic-cool, teasing, smug, deadpan | "how bro felt after saying that"
 - `minus-satu-literasi` (id) — exasperation, callout, deadpan, rtfm | "-1 literasi"
 - `monkey-mischievous-wink` (textless) — mischief, scheming, playful, smug
 - `monkey-neuron-activation` (en) — realization, curiosity, triggered-focus, insight | "Neuron activation"
 - `monkey-verifikasi-berhasil` (id) — approval, passed, auth, deadpan | "VERIFIKASI BERHASIL"
 - `nerd-owalah-iya-paham` (id) — realization, understanding, nerd, ironic-nod | "OWALAH IYA PAHAM PAHAM"
+- `ngejar-deadline-four-laptops` (id) — crunch, deadline, multitasking, panic | "NGEJAR DEADLINE"
 - `patrick-berniat-jahat` (id, inline-only) — mischief, scheming, cheeky, playful | "*berniat jahat"
 - `patrick-drooling-dumb` (textless) — confusion, brain-melt, 404-coded, overwhelmed
 - `patrick-mantap-jejak-digital` (id) — callout, receipts, smug, caught-in-4k | "MANTAP JEJAK DIGITAL"
 - `patrick-monk-peak` (en) — praise, awe, masterpiece, deadpan | "Peak."
+- `patrick-nggih-ndoro` (id) — compliance, mock-deferential, yes-boss, playful | "NGGIH NDORO"
 - `patrick-syap-sya-catat` (id) — noted, deadpan, reluctant-compliance, takeaways | "SYAP SYA CATAT"
 - `patrick-water-jug-dumb` (textless) — clueless, brain-empty, 404-coded, goofy
 - `physics-banyak-gaya` (id) — teasing, pun, receh, skepticism | "banyak gaya"
+- `ratatouille-radatuli` (id) — pun, misheard, confusion, playful | "RADATULI"
 - `reza-auditore-apasih-bang` (id) — confusion, unimpressed, deadpan, skepticism | "APASIH BANG"
 - `rock-mona-lisa-eyebrow` (textless) — skepticism, deadpan, suspicion, absurd-class
 - `roll-safe-cerdas` (id, inline-only) — clever, ironic-genius, smug, sarcastic | "CERDAS"
+- `rooster-peci-ndi-ndelok` (id) — curiosity, inspection, skepticism, playful | "ndi ndelok"
 - `shakespeare-peeking-you` (en) — praise, poetic, ironic-genius, writing | "Shakespeare You"
 - `shannon-sharpe-suit-welcome` (textless) — confidence, ready, welcome, smug
 - `shaq-semester-aint-done` (en) — burnout, exhaustion, timeout, deadpan | "the semester ain't done but i am"
+- `singa-kong-singkong` (id) — pun, absurd, wordplay, receh | "SINGKONG"
 - `skeleton-duh-gusti` (id, inline-only) — exasperation, drama, despair, tired | "DUH GUSTI 😭"
+- `skeleton-kerangka-berpikir` (id) — pun, thinking, academic, methodology | "Kerangka Berpikir"
+- `skeleton-kerangka-penelitian` (id) — pun, research, debugging, academic | "KERANGKA PENELITIAN"
 - `smiley-cihuyyy` (id) — celebration, relief, playful-win, hype | "CIHUYYY"
 - `sonic-singkat-ajh` (id) — irony, tldr, verbose, self-aware | "SINGKAT AJH"
 - `spongebob-reading-long-script` (textless) — deadpan, exhaustion, overwhelmed, unimpressed
@@ -95,18 +115,23 @@ URL template: `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied
 - `squid-game-cheering-to-panic` (textless) — plot-twist, celebration-ruined, panic, side-eye
 - `squidward-kelas-king` (id-en) — praise, classy, smug, respect | "KELAS KING 👑"
 - `squidward-nelen-fakta` (id, inline-only) — hard-truth, bitter-pill, reluctant-acceptance, deadpan | "Nelen Fakta"
+- `squidward-weird-walk-scared-fish` (textless) — weirded-out, unhinged-energy, chaos, cringe
 - `stick-figures-damn-this-is-crazy` (en) — deadpan, disbelief, ironic-calm, understatement | "Damn this is crazy"
 - `streamers-feels-the-aura` (en) — aura, awe, hype, dramatic | "*FEELS THE AURA*"
 - `study-hard-istirahard` (id-en, inline-only) — burnout, rest, campus, pun | "study HARD istiraHARD"
 - `subway-magnifying-glass-peak` (textless) — discovery, gem, praise, curiosity
+- `succeed-because-im-crazy` (en) — delulu, determination, chaotic-optimism, whimsy | "i'm going to succeed because i'm crazy"
 - `tai-lung-shocked-mild` (textless) — shock, disbelief, concern, debugging
 - `tai-lung-shocked-panic` (textless) — panic, horror, meltdown, debugging
 - `telepathic-brains-connection` (textless) — sync, shared-braincell, scheming, telepathy
+- `tesla-kurang-tau-jg-sih` (id) — shrug, uncertain, deadpan, honest | "'kurang tau jg sih' - Nikola Tesla"
 - `thousand-yard-stare-war` (textless) — shellshocked, exhaustion, dread, traumatized-by-code
 - `tom-lu-itu-ga-diajak` (id, inline-only) — dismissive, teasing, deadpan, scope-creep | "LU ITU GA DI AJAK"
 - `udah-yapping-nya` (id-en) — impatient, tldr, deadpan, exasperation | "UDAH YAPPING NYA?"
 - `umbrella-wo-ya-boleh-wong-ditawari` (id) — eager, yes, opportunistic, playful | "WO YA BOLEH WONG DITAWARI"
 - `underwater-deep-learning` (en, inline-only) — pun, nerd, study, deadpan | "DEEP LEARNING"
+- `welding-ke-las-king` (id, inline-only) — pun, dad-joke, praise, craft | "Ke Las King 👑"
+- `wojak-blangkon-wis-rampung` (id-en) — defeat, doomer, resignation, playful | "ITS OVER wis rampung"
 - `yellow-man-son-crying` (en) — dying-laughing, disbelief, comedic-despair, overwhelmed | "Son 😭"
 
 > **Unhinged tier (`meme-approved/meme-unhinged/`):** Accessed locally via `node scripts/select-meme.mjs --unhinged` (or `assets/manifest.json`) and omitted from this index.

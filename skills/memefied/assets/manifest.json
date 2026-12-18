@@ -561,6 +561,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "cat-fist-njaluk-diantemi",
+      "tier": "classic",
+      "file": "cat-fist-njaluk-diantemi.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-fist-njaluk-diantemi.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-fist-njaluk-diantemi.jpg",
+      "source_filename": "jawa njaluk diantemi.jpg",
+      "sha256": "daad16b4d9804a41bb735586a76dd21da3850e568295b4620c1e2bd7485cb092",
+      "dhash": "de73a737dce4f4f8",
+      "dimensions": {
+        "height": 321,
+        "width": 298
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "NJALUK DIANTEMI",
+      "alt_text": "White cat glaring sideways with one front paw curled into a tiny fist and Javanese caption NJALUK DIANTEMI",
+      "emotions": [
+        "annoyed",
+        "feisty",
+        "frustration",
+        "playful"
+      ],
+      "use_when": [
+        "compact inline warning at stubborn bugs, flaky tests, or recurring regressions"
+      ],
+      "avoid_when": [
+        "real violence or threatening private people"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Angry clenched-paw white cat meme with playful Javanese caption; 298px width auto-marks inline-only.",
+      "source": "cat-fist-glare",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "cat-gacor-shaka",
       "tier": "classic",
       "file": "cat-gacor-shaka.jpg",
@@ -1303,6 +1348,52 @@
       "review_after": "2027-03-14"
     },
     {
+      "id": "cat-salute-respect",
+      "tier": "classic",
+      "file": "cat-salute-respect.jpg",
+      "rel_path": "meme-approved/meme-classic/cat-salute-respect.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-salute-respect.jpg",
+      "source_filename": "cat respect.jpg",
+      "sha256": "dd4d981797b878e9666347b9ec5dd3a528bfbeba8584e58e71a74dcf552a785d",
+      "dhash": "7080a1b08183c663",
+      "dimensions": {
+        "height": 509,
+        "width": 512
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "RESPECT",
+      "alt_text": "Tabby cat raising one paw to its forehead in a crisp salute with bottom caption RESPECT",
+      "emotions": [
+        "respect",
+        "salute",
+        "approval",
+        "gratitude"
+      ],
+      "use_when": [
+        "acknowledging clutch bug fixes, clean PRs, or solid engineering effort",
+        "playful salute to a teammate"
+      ],
+      "avoid_when": [
+        "solemn memorial or military crisis topics"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Saluting tabby cat macro with RESPECT caption; distinct from cat-salute-yessir.",
+      "source": "cat-salute",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "cat-salute-yessir",
       "tier": "classic",
       "file": "cat-salute-yessir.jpg",
@@ -1579,6 +1670,51 @@
       "review_after": "2027-03-14"
     },
     {
+      "id": "classroom-kedudukan-tertinggi",
+      "tier": "classic",
+      "file": "classroom-kedudukan-tertinggi.jpg",
+      "rel_path": "meme-approved/meme-classic/classroom-kedudukan-tertinggi.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/classroom-kedudukan-tertinggi.jpg",
+      "source_filename": "kedudukan tertinggi.jpg",
+      "sha256": "4794c72a1835d58ea78385ff49b024f6abc0593d1e9ea15db33b0d376e716ab4",
+      "dhash": "889c585ada8e09c6",
+      "dimensions": {
+        "height": 685,
+        "width": 685
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Kedudukan tertinggi",
+      "alt_text": "Student sitting at a school desk perched high on top of a classroom entryway above classmates with caption Kedudukan tertinggi",
+      "emotions": [
+        "superiority",
+        "flex",
+        "campus",
+        "hierarchy"
+      ],
+      "use_when": [
+        "joking about top-tier priority, root access, or highest rank in Indonesian"
+      ],
+      "avoid_when": [
+        "serious HR hierarchy complaints"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Latin American classroom elevated-desk meme localized to Indonesian Kedudukan tertinggi; distinct from classroom-sekedar-informasi.",
+      "source": "classroom-elevated-desk",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "classroom-sekedar-informasi",
       "tier": "classic",
       "file": "classroom-sekedar-informasi.jpg",
@@ -1721,6 +1857,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "dikeroyok-tugas-books",
+      "tier": "classic",
+      "file": "dikeroyok-tugas-books.jpg",
+      "rel_path": "meme-approved/meme-classic/dikeroyok-tugas-books.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/dikeroyok-tugas-books.jpg",
+      "source_filename": "dikeroyok tugas.jpg",
+      "sha256": "fcf0142924ca4eeaedd321447629a0dd507337c9c52e0598022c5cb0fa44af77",
+      "dhash": "0e1607070b0b0923",
+      "dimensions": {
+        "height": 477,
+        "width": 477
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "DIKEROYOK TUGAS",
+      "alt_text": "3D white stick figure sprawled flat under four open red hardcover books with caption DIKEROYOK TUGAS",
+      "emotions": [
+        "overwhelmed",
+        "burnout",
+        "campus",
+        "backlog"
+      ],
+      "use_when": [
+        "buried under piling tasks, tickets, or coursework in Indonesian",
+        "companion to bed-of-nails-beban-akademik"
+      ],
+      "avoid_when": [
+        "literal workplace injury"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "3D stick figure buried under books template localized to Indonesian DIKEROYOK TUGAS.",
+      "source": "3d-stick-figure-books",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "divers-deep-talk",
       "tier": "classic",
       "file": "divers-deep-talk.jpg",
@@ -1766,6 +1948,51 @@
       "review_after": "2027-03-16"
     },
     {
+      "id": "dog-blangkon-gelak-jawa",
+      "tier": "classic",
+      "file": "dog-blangkon-gelak-jawa.jpg",
+      "rel_path": "meme-approved/meme-classic/dog-blangkon-gelak-jawa.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/dog-blangkon-gelak-jawa.jpg",
+      "source_filename": "gelak jawa.jpg",
+      "sha256": "b7a6f798a76cb8de6902dc2a4ecd700b1b0b8cb26213125989c49f017658853f",
+      "dhash": "ca0e0fcdccb29661",
+      "dimensions": {
+        "height": 354,
+        "width": 354
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "GELAK JAWA",
+      "alt_text": "Smiling white dog wearing a brown batik Javanese blangkon with caption GELAK JAWA",
+      "emotions": [
+        "amused",
+        "chuckle",
+        "deadpan",
+        "playful"
+      ],
+      "use_when": [
+        "dry Javanese chuckle at absurd dev or campus moments",
+        "playful understated amusement"
+      ],
+      "avoid_when": [
+        "solemn topics or ethnic stereotyping"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Smiling white dog edited with Javanese blangkon and clean GELAK JAWA caption.",
+      "source": "id-dog-blangkon",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "dog-statement-so-trash",
       "tier": "classic",
       "file": "dog-statement-so-trash.jpg",
@@ -1809,6 +2036,51 @@
       "watermark": null,
       "date_added": "2026-12-16",
       "review_after": "2027-03-16"
+    },
+    {
+      "id": "einstein-astaghfirullah",
+      "tier": "classic",
+      "file": "einstein-astaghfirullah.jpg",
+      "rel_path": "meme-approved/meme-classic/einstein-astaghfirullah.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/einstein-astaghfirullah.jpg",
+      "source_filename": "quotes astagfirullah.jpg",
+      "sha256": "0d6ce77f42e95f9feb9a73a01c420287a56a1b2a51c23f815c6a978b09ff0238",
+      "dhash": "f3d8d8d89ad8dcec",
+      "dimensions": {
+        "height": 349,
+        "width": 622
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Astaghfirullah - Albert Einstein",
+      "alt_text": "Black-and-white portrait of Albert Einstein paired with fake quote Astaghfirullah",
+      "emotions": [
+        "shock",
+        "disbelief",
+        "facepalm",
+        "deadpan"
+      ],
+      "use_when": [
+        "reacting to cursed code or wild architecture choices in Indonesian"
+      ],
+      "avoid_when": [
+        "actual historical citations or mocking religion"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian fake-quote meme pairing Albert Einstein with Astaghfirullah.",
+      "source": "fake-einstein-quote",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "eminem-throwing-ring",
@@ -1992,6 +2264,96 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "firehose-mendinginkan-suasana",
+      "tier": "classic",
+      "file": "firehose-mendinginkan-suasana.jpg",
+      "rel_path": "meme-approved/meme-classic/firehose-mendinginkan-suasana.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/firehose-mendinginkan-suasana.jpg",
+      "source_filename": "mendinginkan suasana.jpg",
+      "sha256": "aa383b7885a90c207d8c098d90b06788cd8c826d418aeb3ab25ae7aa2df54b85",
+      "dhash": "50948da5e989fcda",
+      "dimensions": {
+        "height": 326,
+        "width": 356
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "mendingin kan suasana 😂",
+      "alt_text": "Firefighter spraying a high-pressure water hose directly at another person in an orange jumpsuit with caption mendingin kan suasana",
+      "emotions": [
+        "pun",
+        "de-escalation",
+        "slapstick",
+        "playful"
+      ],
+      "use_when": [
+        "literal Indonesian pun on cooling down a tense room during heated code/design debates"
+      ],
+      "avoid_when": [
+        "real fire emergencies or harassment topics"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Slapstick Indonesian firehose training photo with mendinginkan suasana wordplay.",
+      "source": "id-firehose-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
+      "id": "fish-classroom-kelas-kakap",
+      "tier": "classic",
+      "file": "fish-classroom-kelas-kakap.jpg",
+      "rel_path": "meme-approved/meme-classic/fish-classroom-kelas-kakap.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/fish-classroom-kelas-kakap.jpg",
+      "source_filename": "kelas kakap.jpg",
+      "sha256": "622d3d1102fc15c4c0a6be8e8af9d1086f77936c1f172e51e4c782e1e6472234",
+      "dhash": "00eabe64e4f65700",
+      "dimensions": {
+        "height": 320,
+        "width": 320
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "KELAS KAKAP",
+      "alt_text": "Green Indonesian classroom edited with giant snapper fish sitting on every wooden desk with caption KELAS KAKAP",
+      "emotions": [
+        "pun",
+        "big-league",
+        "heavyweight",
+        "campus"
+      ],
+      "use_when": [
+        "compact inline literal pun for big-league specs, bugs, or achievements in Indonesian"
+      ],
+      "avoid_when": [
+        "non-Indonesian audiences"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian fish-in-classroom wordplay on kelas kakap; 320px width auto-marks inline-only.",
+      "source": "id-classroom-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "gallon-man-gila-kamu",
@@ -2271,6 +2633,51 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "harry-potter-harry-jumat",
+      "tier": "classic",
+      "file": "harry-potter-harry-jumat.jpg",
+      "rel_path": "meme-approved/meme-classic/harry-potter-harry-jumat.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/harry-potter-harry-jumat.jpg",
+      "source_filename": "harry jumat.jpg",
+      "sha256": "0a0db8f212448bd3fb0bf091a3f214ae529ea73e8638d81efccb14706c78760e",
+      "dhash": "0c0e16160c0d5155",
+      "dimensions": {
+        "height": 781,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Harry Jumat",
+      "alt_text": "Harry Potter edited wearing a grey knit peci, green prayer cloth over shoulder, and sarung under Harry-Potter-font title Harry Jumat",
+      "emotions": [
+        "pun",
+        "friday-vibes",
+        "playful",
+        "campus"
+      ],
+      "use_when": [
+        "lighthearted Friday-deploy or Indonesian campus/office wordplay pun",
+        "Jumat vibes"
+      ],
+      "avoid_when": [
+        "mocking religion or non-Indonesian audiences"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian Twitter wordplay edit of Harry Potter for Hari Jumat; contains faint @convomf watermark.",
+      "source": "harry-potter-parody",
+      "license_status": "editorial_noncommercial",
+      "watermark": "@convomf",
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "ipk-lu-gimana-aman",
       "tier": "classic",
       "file": "ipk-lu-gimana-aman.jpg",
@@ -2315,6 +2722,52 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "ishowspeed-jawa-monggo",
+      "tier": "classic",
+      "file": "ishowspeed-jawa-monggo.jpg",
+      "rel_path": "meme-approved/meme-classic/ishowspeed-jawa-monggo.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/ishowspeed-jawa-monggo.jpg",
+      "source_filename": "jawa monggo.jpg",
+      "sha256": "ad19d327acf1c23ddbbcff58172274155d69b679b87d2cd02f75ed64e7a1f5a6",
+      "dhash": "e3ddd1d3ccec81d1",
+      "dimensions": {
+        "height": 736,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "MONGGO",
+      "alt_text": "IShowSpeed wearing a Javanese blangkon and floral shirt gesturing politely beside another man in lurik with caption MONGGO",
+      "emotions": [
+        "polite",
+        "welcome",
+        "go-ahead",
+        "playful"
+      ],
+      "use_when": [
+        "inviting someone to proceed, review a PR, or take the floor in Indonesian",
+        "playful go-ahead"
+      ],
+      "avoid_when": [
+        "formal royal protocol"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "IShowSpeed Indonesia Yogyakarta livestream clip in Javanese attire with MONGGO caption.",
+      "source": "ishowspeed-livestream",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "ishowspeed-suspicious-point",
@@ -2500,6 +2953,52 @@
       "watermark": "UNS.ULTRAPOSTING",
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "javanese-batik-ndadak-takon",
+      "tier": "classic",
+      "file": "javanese-batik-ndadak-takon.jpg",
+      "rel_path": "meme-approved/meme-classic/javanese-batik-ndadak-takon.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/javanese-batik-ndadak-takon.jpg",
+      "source_filename": "jawa ndadak takon.jpg",
+      "sha256": "944632d2a05dac3584101f9d2ff4e109d9e6db96e2210be95914a9ea1fb68e01",
+      "dhash": "331c9eb656ce4f42",
+      "dimensions": {
+        "height": 522,
+        "width": 522
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Ndadak TAKON 😂",
+      "alt_text": "Man edited into brown Javanese batik shirt and blangkon laughing with fist raised and Indonesian caption Ndadak TAKON",
+      "emotions": [
+        "exasperation",
+        "obvious",
+        "teasing",
+        "playful"
+      ],
+      "use_when": [
+        "reacting when someone asks an obvious RTFM question in Indonesian",
+        "playful why-even-ask teasing"
+      ],
+      "avoid_when": [
+        "onboarding beginners harshly"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Edited clothed Javanese batik parody of viral meme figure with black scribble under Ndadak; confirmed classic by user.",
+      "source": "id-javanese-edit",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "jcole-hold-up",
@@ -2871,6 +3370,52 @@
       "review_after": "2027-03-16"
     },
     {
+      "id": "lion-screaming-at-blep-cat",
+      "tier": "classic",
+      "file": "lion-screaming-at-blep-cat.jpg",
+      "rel_path": "meme-approved/meme-classic/lion-screaming-at-blep-cat.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/lion-screaming-at-blep-cat.jpg",
+      "source_filename": "cat lion ragebait.jpg",
+      "sha256": "c22e95279dd40b5af2b6980ea08e62ffcd860c8f8a61fdff1b165be58d0b771e",
+      "dhash": "99991932b95b1ddf",
+      "dimensions": {
+        "height": 474,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Greyscale photo of a roaring lioness screaming directly at a calm tabby cat sticking out a tiny blep tongue",
+      "emotions": [
+        "unfazed",
+        "ragebait",
+        "deadpan",
+        "calm"
+      ],
+      "use_when": [
+        "calm blep response to angry complaints, noisy alerts, or ragebait",
+        "staying unbothered during dramatic bike-shedding"
+      ],
+      "avoid_when": [
+        "urgent safety or outage postmortems"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Viral roaring lion screaming at unbothered blep cat reaction meme; textless.",
+      "source": "lion-screaming-blep-cat",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "mail-kebal-when-yah",
       "tier": "classic",
       "file": "mail-kebal-when-yah.jpg",
@@ -2961,6 +3506,52 @@
       "watermark": null,
       "date_added": "2026-12-16",
       "review_after": "2027-03-16"
+    },
+    {
+      "id": "man-hand-up-ignoring-woman",
+      "tier": "classic",
+      "file": "man-hand-up-ignoring-woman.jpg",
+      "rel_path": "meme-approved/meme-classic/man-hand-up-ignoring-woman.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/man-hand-up-ignoring-woman.jpg",
+      "source_filename": "hold up woman.jpg",
+      "sha256": "b1424d737bff249d7123fdb6472e08d1fc73f6f12e38d6232071eb6981416255",
+      "dhash": "397870b0b5b1f0f0",
+      "dimensions": {
+        "height": 560,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Man in vest looking down at his phone while holding a flat palm up to pause a smiling woman beside him",
+      "emotions": [
+        "dismissive",
+        "hold-up",
+        "unbothered",
+        "busy"
+      ],
+      "use_when": [
+        "ignoring unsolicited hot takes or scope creep while checking logs",
+        "captionless hold-on reaction"
+      ],
+      "avoid_when": [
+        "gender-hostile framing or sincere feedback reviews"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Stock photo man holding hand up while checking phone meme; textless and distinct from jcole-hold-up.",
+      "source": "stock-hand-up-phone",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "minion-hoverboard-how-bro-felt",
@@ -3244,6 +3835,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "ngejar-deadline-four-laptops",
+      "tier": "classic",
+      "file": "ngejar-deadline-four-laptops.jpg",
+      "rel_path": "meme-approved/meme-classic/ngejar-deadline-four-laptops.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/ngejar-deadline-four-laptops.jpg",
+      "source_filename": "dikejar deadline.jpg",
+      "sha256": "3bbb0cac572dcdf79f7d5a36c868650bafe5a8673d5b446ed920e307148f433a",
+      "dhash": "8e9f370b0f0d97cd",
+      "dimensions": {
+        "height": 589,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "NGEJAR DEADLINE",
+      "alt_text": "Overhead motion-blurred shot of a person typing frantically across four open laptops simultaneously with caption NGEJAR DEADLINE",
+      "emotions": [
+        "crunch",
+        "deadline",
+        "multitasking",
+        "panic"
+      ],
+      "use_when": [
+        "SKS or last-minute shipping sprint across multiple screens",
+        "high-velocity Indonesian crunch joke"
+      ],
+      "avoid_when": [
+        "encouraging healthy rest or calm onboarding"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian four-laptop motion-blur multitasking meme; no visible face.",
+      "source": "id-multitask-laptops",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "patrick-berniat-jahat",
       "tier": "classic",
       "file": "patrick-berniat-jahat.jpg",
@@ -3430,6 +4067,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "patrick-nggih-ndoro",
+      "tier": "classic",
+      "file": "patrick-nggih-ndoro.jpg",
+      "rel_path": "meme-approved/meme-classic/patrick-nggih-ndoro.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/patrick-nggih-ndoro.jpg",
+      "source_filename": "jawa nggih ndoro.jpg",
+      "sha256": "56fb39a5c298e39afa899fa5cae495f10f90e67ef917a0c160a6e6ada5cce88d",
+      "dhash": "e765e2dd9e181d1e",
+      "dimensions": {
+        "height": 357,
+        "width": 368
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "NGGIH NDORO",
+      "alt_text": "Patrick Star wearing a Javanese blangkon bowing with palms together and caption NGGIH NDORO",
+      "emotions": [
+        "compliance",
+        "mock-deferential",
+        "yes-boss",
+        "playful"
+      ],
+      "use_when": [
+        "jokingly obeying strict linter, PM, or reviewer orders in Indonesian",
+        "mock-deferential aye-aye"
+      ],
+      "avoid_when": [
+        "serious labor or hierarchy disputes"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob Patrick Star bowing edited with Javanese blangkon and polite Javanese NGGIH NDORO.",
+      "source": "spongebob-patrick",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "patrick-syap-sya-catat",
       "tier": "classic",
       "file": "patrick-syap-sya-catat.jpg",
@@ -3572,6 +4255,50 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "ratatouille-radatuli",
+      "tier": "classic",
+      "file": "ratatouille-radatuli.jpg",
+      "rel_path": "meme-approved/meme-classic/ratatouille-radatuli.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/ratatouille-radatuli.jpg",
+      "source_filename": "radatuli.jpg",
+      "sha256": "62cccb0cf735e48fd2c4b80bf6ba3acbdc14899ca3077539cb43952b5c78d8c2",
+      "dhash": "32920754174c5978",
+      "dimensions": {
+        "height": 736,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "RADATULI",
+      "alt_text": "Ratatouille movie poster edited so the blue title oval reads RADATULI",
+      "emotions": [
+        "pun",
+        "misheard",
+        "confusion",
+        "playful"
+      ],
+      "use_when": [
+        "playful huh-say-that-again Indonesian wordplay pun"
+      ],
+      "avoid_when": [
+        "disability or hearing-loss mockery"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian Javanese/slang pun on Ratatouille poster (rada tuli -> RADATULI).",
+      "source": "movie-poster-parody",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "reza-auditore-apasih-bang",
       "tier": "classic",
       "file": "reza-auditore-apasih-bang.jpg",
@@ -3707,6 +4434,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "rooster-peci-ndi-ndelok",
+      "tier": "classic",
+      "file": "rooster-peci-ndi-ndelok.jpg",
+      "rel_path": "meme-approved/meme-classic/rooster-peci-ndi-ndelok.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/rooster-peci-ndi-ndelok.jpg",
+      "source_filename": "jawa ndi ndelok.jpg",
+      "sha256": "533a2b8520b57d21a12f204170df97c43e08545d6e124b1b7fcbf20f000570fd",
+      "dhash": "396951d1991a3f3d",
+      "dimensions": {
+        "height": 355,
+        "width": 355
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "ndi ndelok",
+      "alt_text": "Rooster edited wearing a black peci and white dress shirt with Javanese caption ndi ndelok",
+      "emotions": [
+        "curiosity",
+        "inspection",
+        "skepticism",
+        "playful"
+      ],
+      "use_when": [
+        "let-me-take-a-look beat before inspecting a PR, diff, or bug in Indonesian"
+      ],
+      "avoid_when": [
+        "formal executive reviews"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Rooster wearing peci and white shirt Indonesian/Javanese meme asking ndi ndelok (let me see).",
+      "source": "id-rooster-peci",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "shakespeare-peeking-you",
@@ -3848,6 +4620,50 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "singa-kong-singkong",
+      "tier": "classic",
+      "file": "singa-kong-singkong.jpg",
+      "rel_path": "meme-approved/meme-classic/singa-kong-singkong.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/singa-kong-singkong.jpg",
+      "source_filename": "singkong.jpg",
+      "sha256": "7d9a9c532b3844a5addae0207f858409b4691c8465353092ad6ed6fec8f93397",
+      "dhash": "7727d4a7c6d2e6c3",
+      "dimensions": {
+        "height": 607,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "SINGKONG",
+      "alt_text": "Composite creature combining a black gorilla body with a roaring lion head on grass with caption SINGKONG",
+      "emotions": [
+        "pun",
+        "absurd",
+        "wordplay",
+        "receh"
+      ],
+      "use_when": [
+        "pure Indonesian Singa + Kong = Singkong visual dad joke"
+      ],
+      "avoid_when": [
+        "serious analytical claims"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian portmanteau pun combining Singa and King Kong with SINGKONG caption.",
+      "source": "id-portmanteau-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "skeleton-duh-gusti",
       "tier": "classic",
       "file": "skeleton-duh-gusti.jpg",
@@ -3893,6 +4709,96 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "skeleton-kerangka-berpikir",
+      "tier": "classic",
+      "file": "skeleton-kerangka-berpikir.jpg",
+      "rel_path": "meme-approved/meme-classic/skeleton-kerangka-berpikir.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/skeleton-kerangka-berpikir.jpg",
+      "source_filename": "kerangka berpikir.jpg",
+      "sha256": "705d24a9ffcebbdb9add8aee581c78f14f2b4d4cea8d85a498bd3fddf4b775f6",
+      "dhash": "555306cccce65626",
+      "dimensions": {
+        "height": 720,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Kerangka Berpikir",
+      "alt_text": "Anatomical skeleton resting its skull on its hands in deep thought with Indonesian caption Kerangka Berpikir",
+      "emotions": [
+        "pun",
+        "thinking",
+        "academic",
+        "methodology"
+      ],
+      "use_when": [
+        "Indonesian conceptual-framework visual pun for methodology or architecture docs"
+      ],
+      "avoid_when": [
+        "medical trauma contexts"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Literal Indonesian academic pun combining kerangka (skeleton/framework) and berpikir; distinct from skeleton-duh-gusti.",
+      "source": "id-skeleton-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
+      "id": "skeleton-kerangka-penelitian",
+      "tier": "classic",
+      "file": "skeleton-kerangka-penelitian.jpg",
+      "rel_path": "meme-approved/meme-classic/skeleton-kerangka-penelitian.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/skeleton-kerangka-penelitian.jpg",
+      "source_filename": "kerangka penelitian.jpg",
+      "sha256": "163c8450594bf8898a556e4f7c64c1793daf44e72f9b0bc325749882f439d85f",
+      "dhash": "110d0d0d010b0610",
+      "dimensions": {
+        "height": 751,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "KERANGKA PENELITIAN",
+      "alt_text": "Anatomical skeleton peering intently into a black laboratory microscope with Indonesian caption KERANGKA PENELITIAN",
+      "emotions": [
+        "pun",
+        "research",
+        "debugging",
+        "academic"
+      ],
+      "use_when": [
+        "Indonesian research-framework pun or deep-inspection debugging jokes"
+      ],
+      "avoid_when": [
+        "medical trauma contexts"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Literal Indonesian academic pun pairing skeleton with microscope for Kerangka Penelitian.",
+      "source": "id-skeleton-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "smiley-cihuyyy",
@@ -4220,6 +5126,52 @@
       "review_after": "2027-03-16"
     },
     {
+      "id": "squidward-weird-walk-scared-fish",
+      "tier": "classic",
+      "file": "squidward-weird-walk-scared-fish.jpg",
+      "rel_path": "meme-approved/meme-classic/squidward-weird-walk-scared-fish.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/squidward-weird-walk-scared-fish.jpg",
+      "source_filename": "squidward weird.jpg",
+      "sha256": "8bbd33e5b4da5adacc7e8c6c0d6fe0eb950faee60e08b91c292a904da3a3f97f",
+      "dhash": "497338bade1eb81a",
+      "dimensions": {
+        "height": 464,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "reaction_frame",
+      "language": "textless",
+      "caption_text": null,
+      "alt_text": "Concerned Bikini Bottom mother fish shielding two young fish while staring at Squidward grinning wildly and strutting strangely",
+      "emotions": [
+        "weirded-out",
+        "unhinged-energy",
+        "chaos",
+        "cringe"
+      ],
+      "use_when": [
+        "watching cursed code or chaotic behavior walk right into production",
+        "captionless weirded-out reaction"
+      ],
+      "avoid_when": [
+        "child-safety topics"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "SpongeBob SquarePants edited Squidward strutting past scared fish family; faint cropped handle at bottom-right.",
+      "source": "spongebob-squidward",
+      "license_status": "editorial_noncommercial",
+      "watermark": "cropped handle (bottom-right)",
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "stick-figures-damn-this-is-crazy",
       "tier": "classic",
       "file": "stick-figures-damn-this-is-crazy.jpg",
@@ -4403,6 +5355,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "succeed-because-im-crazy",
+      "tier": "classic",
+      "file": "succeed-because-im-crazy.jpg",
+      "rel_path": "meme-approved/meme-classic/succeed-because-im-crazy.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/succeed-because-im-crazy.jpg",
+      "source_filename": "I’m going to succeed because I’m crazy.jpg",
+      "sha256": "74d87429aa1cd2f758bfcab5d6d517443d9ce509a8670817c005bcc5ba2cf241",
+      "dhash": "33922f2f2f6f31ba",
+      "dimensions": {
+        "height": 727,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "i'm going to succeed because i'm crazy",
+      "alt_text": "Man lying on his stomach typing on a laptop over a pastel rainbow background with rainbow text im going to succeed because im crazy",
+      "emotions": [
+        "delulu",
+        "determination",
+        "chaotic-optimism",
+        "whimsy"
+      ],
+      "use_when": [
+        "shipping ambitious plans on pure stubbornness and caffeine",
+        "wholesome delulu optimism"
+      ],
+      "avoid_when": [
+        "clinical mental health contexts"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Viral rainbow stock-photo laptop optimism meme; clean English text.",
+      "source": "rainbow-laptop-optimism",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "tai-lung-shocked-mild",
       "tier": "classic",
       "file": "tai-lung-shocked-mild.jpg",
@@ -4541,6 +5539,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "tesla-kurang-tau-jg-sih",
+      "tier": "classic",
+      "file": "tesla-kurang-tau-jg-sih.jpg",
+      "rel_path": "meme-approved/meme-classic/tesla-kurang-tau-jg-sih.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/tesla-kurang-tau-jg-sih.jpg",
+      "source_filename": "quotes kurang tau jg sih.jpg",
+      "sha256": "5f162f3985ed18078d494fec928158c6af613f80b918b891cff55bcbb750fb99",
+      "dhash": "1ee7e24627060606",
+      "dimensions": {
+        "height": 497,
+        "width": 513
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "\"kurang tau jg sih\" - Nikola Tesla",
+      "alt_text": "Black-and-white portrait of Nikola Tesla paired with fake Indonesian quote kurang tau jg sih",
+      "emotions": [
+        "shrug",
+        "uncertain",
+        "deadpan",
+        "honest"
+      ],
+      "use_when": [
+        "ironic not-sure-tbh caveat on open unknowns in Indonesian tech docs"
+      ],
+      "avoid_when": [
+        "actual historical citations"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian fake-quote meme pairing Nikola Tesla with casual kurang tau jg sih.",
+      "source": "fake-quote-portrait",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "thousand-yard-stare-war",
@@ -4776,6 +5819,97 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "welding-ke-las-king",
+      "tier": "classic",
+      "file": "welding-ke-las-king.jpg",
+      "rel_path": "meme-approved/meme-classic/welding-ke-las-king.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/welding-ke-las-king.jpg",
+      "source_filename": "kelas king.jpg",
+      "sha256": "51cfb78c984fe01b575dbff5a642aca608b62ead8cd6349f1967958d28be7205",
+      "dhash": "879af8fa52ced2e4",
+      "dimensions": {
+        "height": 257,
+        "width": 343
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Ke Las King 👑",
+      "alt_text": "Two workers welding sparking metal on a workshop floor with Indonesian pun caption Ke Las King and crown icon",
+      "emotions": [
+        "pun",
+        "dad-joke",
+        "praise",
+        "craft"
+      ],
+      "use_when": [
+        "compact inline literal wordplay on kelas king when praising solid craft"
+      ],
+      "avoid_when": [
+        "workplace electrical safety warnings"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian welding pun (ke las) playing on kelas king; 343px width auto-marks inline-only.",
+      "source": "id-welding-pun",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
+      "id": "wojak-blangkon-wis-rampung",
+      "tier": "classic",
+      "file": "wojak-blangkon-wis-rampung.jpg",
+      "rel_path": "meme-approved/meme-classic/wojak-blangkon-wis-rampung.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/wojak-blangkon-wis-rampung.jpg",
+      "source_filename": "jawa wis rampung.jpg",
+      "sha256": "eaf653d6f5813aea0cfd5ce83c5aae9185cebca8fc798b612fdd656af68f9fbb",
+      "dhash": "06060e0f07c74969",
+      "dimensions": {
+        "height": 512,
+        "width": 499
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "ITS OVER wis rampung",
+      "alt_text": "Crying glasses Wojak wearing a Javanese blangkon beneath crossed-out ITS OVER replaced by wis rampung",
+      "emotions": [
+        "defeat",
+        "doomer",
+        "resignation",
+        "playful"
+      ],
+      "use_when": [
+        "Javanese spin on its-over when a deploy or build fails",
+        "comedic doomer aside"
+      ],
+      "avoid_when": [
+        "serious grief or tragedy"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Doomer Wojak in Javanese blangkon localizing Its Over to wis rampung.",
+      "source": "wojak-blangkon",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "yellow-man-son-crying",
       "tier": "classic",
       "file": "yellow-man-son-crying.jpg",
@@ -4914,6 +6048,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "bill-gates-bacot-lu-miskin",
+      "tier": "unhinged",
+      "file": "bill-gates-bacot-lu-miskin.jpg",
+      "rel_path": "meme-approved/meme-unhinged/bill-gates-bacot-lu-miskin.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/bill-gates-bacot-lu-miskin.jpg",
+      "source_filename": "quotes bacot lu miskin.jpg",
+      "sha256": "77e77b6d1a8a545561a62c71491db306246da51a294d92e357b884577089e0a8",
+      "dhash": "0040c0c8cac04000",
+      "dimensions": {
+        "height": 500,
+        "width": 500
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Bacot lu miskin -Bill Gates",
+      "alt_text": "Smiling portrait of Bill Gates paired with fake Indonesian quote Bacot lu miskin",
+      "emotions": [
+        "roast",
+        "smug",
+        "dismissive",
+        "unhinged"
+      ],
+      "use_when": [
+        "unhinged banter about compute budgets, API bills, or enterprise pricing"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "poverty mockery toward real people"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian fake-quote meme pairing Bill Gates with mild insult banter; strictly unhinged.",
+      "source": "fake-quote-portrait",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "cartoon-buat-baik-dibalas-kontol",
       "tier": "unhinged",
       "file": "cartoon-buat-baik-dibalas-kontol.jpg",
@@ -5003,6 +6183,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "cat-nerd-jawa-odgj",
+      "tier": "unhinged",
+      "file": "cat-nerd-jawa-odgj.jpg",
+      "rel_path": "meme-approved/meme-unhinged/cat-nerd-jawa-odgj.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/cat-nerd-jawa-odgj.jpg",
+      "source_filename": "jawa odgj.jpg",
+      "sha256": "da029d9f00240fba0c632d6a372b00895998479fd5840c6283c877d325feedf6",
+      "dhash": "dcd0ecc8c8c8f2e8",
+      "dimensions": {
+        "height": 693,
+        "width": 705
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "GW ODGJ ORANG DENGAN GENETIK JAWA",
+      "alt_text": "Nerd-glasses cat wearing a black cap pointing upward with Indonesian wordplay caption GW ODGJ ORANG DENGAN GENETIK JAWA",
+      "emotions": [
+        "absurd",
+        "self-deprecation",
+        "wordplay",
+        "unhinged"
+      ],
+      "use_when": [
+        "absurd Indonesian acronym wordplay in unhinged banter only"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "clinical mental-health topics or ethnic mockery"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "none",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Nerd-cat derivative with Indonesian acronym pun; kept in unhinged by explicit user override.",
+      "source": "cat-nerd-glasses",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "cat-okeee-hidden-profanity",
@@ -5274,6 +6499,98 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "einstein-kapan-gua-ngomong-gitu-goblog",
+      "tier": "unhinged",
+      "file": "einstein-kapan-gua-ngomong-gitu-goblog.jpg",
+      "rel_path": "meme-approved/meme-unhinged/einstein-kapan-gua-ngomong-gitu-goblog.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/einstein-kapan-gua-ngomong-gitu-goblog.jpg",
+      "source_filename": "quotes kapan gua ngomong gitu goblog.jpg",
+      "sha256": "cd0f662ebddc4b2cc52bf7600be913ebddddd1c1b2756cd880cb9b0eafc1cd0b",
+      "dhash": "34f25bf8d8c8ac14",
+      "dimensions": {
+        "height": 405,
+        "width": 540
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "kapan gua ngomong gitu goblok - Albert Einstein",
+      "alt_text": "Portrait of Albert Einstein paired with fake Indonesian roast quote kapan gua ngomong gitu goblok",
+      "emotions": [
+        "misquoted",
+        "callout",
+        "disbelief",
+        "unhinged"
+      ],
+      "use_when": [
+        "calling out hallucinated citations or misattributed specs in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian fake-quote callout meme pairing Albert Einstein with mild profanity; strictly unhinged.",
+      "source": "fake-einstein-quote",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
+      "id": "einstein-stupidest-shit-ever-seen",
+      "tier": "unhinged",
+      "file": "einstein-stupidest-shit-ever-seen.jpg",
+      "rel_path": "meme-approved/meme-unhinged/einstein-stupidest-shit-ever-seen.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/einstein-stupidest-shit-ever-seen.jpg",
+      "source_filename": "quotes this is the stupidest shit.jpg",
+      "sha256": "d5fda238b56358efb6936355c94634cf07a6440052ef14611559baf30472e78a",
+      "dhash": "34d0b38b18eacccc",
+      "dimensions": {
+        "height": 479,
+        "width": 735
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "en",
+      "caption_text": "THIS IS THE STUPIDEST SHIT I'VE EVER FUCKING SEEN -Albert Einstein, 1940",
+      "alt_text": "Portrait of Albert Einstein paired with fake explicit English quote THIS IS THE STUPIDEST SHIT IVE EVER FUCKING SEEN",
+      "emotions": [
+        "outrage",
+        "roast",
+        "disbelief",
+        "unhinged"
+      ],
+      "use_when": [
+        "unhinged English reaction to catastrophic anti-patterns or cursed configs"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "global",
+        "tech"
+      ],
+      "profanity": "explicit",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "English fake-quote meme pairing Albert Einstein with explicit profanity; strictly unhinged.",
+      "source": "fake-einstein-quote",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "gibran-aku-raja-kau-rakyat-biasa",
       "tier": "unhinged",
       "file": "gibran-aku-raja-kau-rakyat-biasa.jpg",
@@ -5317,6 +6634,51 @@
       "watermark": "IG/TikTok editor UI overlay (right)",
       "date_added": "2026-12-16",
       "review_after": "2027-03-16"
+    },
+    {
+      "id": "javanese-beskap-halah-nyocot",
+      "tier": "unhinged",
+      "file": "javanese-beskap-halah-nyocot.jpg",
+      "rel_path": "meme-approved/meme-unhinged/javanese-beskap-halah-nyocot.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/javanese-beskap-halah-nyocot.jpg",
+      "source_filename": "jawa halah nyocot.jpg",
+      "sha256": "b0e0422d19b7c0da47d0c4b886daa6034f1af3cc3aa854f7fce50d95057330e4",
+      "dhash": "07090e6563b67713",
+      "dimensions": {
+        "height": 714,
+        "width": 720
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Halah nyocot 💔",
+      "alt_text": "Man in black Javanese beskap and blangkon raising both middle fingers beside text Halah nyocot and broken heart emoji",
+      "emotions": [
+        "dismissive",
+        "unimpressed",
+        "roast",
+        "unhinged"
+      ],
+      "use_when": [
+        "shutting down empty yapping or bogus excuses in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "AI-generated Javanese beskap character raising middle fingers with @anomali_kelas_atas TikTok watermark.",
+      "source": "id-javanese-ai-meme",
+      "license_status": "editorial_noncommercial",
+      "watermark": "@anomali_kelas_atas",
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "joh-nggateli",
@@ -5453,6 +6815,52 @@
       "review_after": "2027-03-13"
     },
     {
+      "id": "mbti-tidak-pintar-bego",
+      "tier": "unhinged",
+      "file": "mbti-tidak-pintar-bego.jpg",
+      "rel_path": "meme-approved/meme-unhinged/mbti-tidak-pintar-bego.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/mbti-tidak-pintar-bego.jpg",
+      "source_filename": "tidak pintar bego.jpg",
+      "sha256": "7c2fac17e216d3e77cf58c8e0751132f4e63cf742f780e1cf68d862d72139d55",
+      "dhash": "26122606040c1617",
+      "dimensions": {
+        "height": 771,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id-en",
+      "caption_text": "Your personality type is: Tidak Pintar BEGO",
+      "alt_text": "16Personalities-style INFP illustration beneath ID-EN text Your personality type is Tidak Pintar BEGO",
+      "emotions": [
+        "self-roast",
+        "brain-empty",
+        "sarcasm",
+        "unhinged"
+      ],
+      "use_when": [
+        "unhinged self-deprecation after missing an obvious bug or roasting bad takes"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "insulting real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "16Personalities MBTI parody localized to Indonesian mild insult BEGO; strictly unhinged.",
+      "source": "mbti-parody",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
+    },
+    {
       "id": "ngetik-apa-ngentot",
       "tier": "unhinged",
       "file": "ngetik-apa-ngentot.jpg",
@@ -5543,6 +6951,52 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "penguin-cocote",
+      "tier": "unhinged",
+      "file": "penguin-cocote.jpg",
+      "rel_path": "meme-approved/meme-unhinged/penguin-cocote.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/penguin-cocote.jpg",
+      "source_filename": "jawa cocote.jpg",
+      "sha256": "28b0c93fe08c38bf6370ed4008c6bc6b500d1165d8398edfa614cd464796e289",
+      "dhash": "13174aea7d1b9b8f",
+      "dimensions": {
+        "height": 220,
+        "width": 220
+      },
+      "max_display": "inline-only",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "COCOTE",
+      "alt_text": "Cartoon penguin staring blankly forward with bold white Javanese caption COCOTE",
+      "emotions": [
+        "exasperation",
+        "shut-up",
+        "roast",
+        "unhinged"
+      ],
+      "use_when": [
+        "compact inline callout for noisy takes or log spam in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Madagascar penguin frame with coarse Javanese slang COCOTE; 220px width auto-marks inline-only.",
+      "source": "madagascar-penguin",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "prabowo-aku-raja-kau-wni",
@@ -5722,6 +7176,51 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "saya-suka-ini-tololnya",
+      "tier": "unhinged",
+      "file": "saya-suka-ini-tololnya.jpg",
+      "rel_path": "meme-approved/meme-unhinged/saya-suka-ini-tololnya.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/saya-suka-ini-tololnya.jpg",
+      "source_filename": "saya suka ini.jpg",
+      "sha256": "2b672970fc20bb18eb0399c385ade4005dedc76736714b7ac9494c73b5fad781",
+      "dhash": "4bc3931bcb4982a0",
+      "dimensions": {
+        "height": 715,
+        "width": 715
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "Saya suka ini, tololnya murni pemberian tuhan",
+      "alt_text": "Cropped social media comment screenshot reading Saya suka ini, tololnya murni pemberian tuhan",
+      "emotions": [
+        "roast",
+        "sarcasm",
+        "disbelief",
+        "unhinged"
+      ],
+      "use_when": [
+        "unhinged Indonesian sarcastic roast of bafflingly broken code or absurd bugs"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "aimed at real private individuals"
+      ],
+      "audience": [
+        "id-en"
+      ],
+      "profanity": "mild",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian comment screenshot meme with mild insult; kept in unhinged by explicit user override.",
+      "source": "id-comment-screenshot",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     },
     {
       "id": "small-dih-big-dreams",
@@ -5991,6 +7490,52 @@
       "watermark": null,
       "date_added": "2026-12-13",
       "review_after": "2027-03-13"
+    },
+    {
+      "id": "zuckerberg-bagi-linknya-bangsat",
+      "tier": "unhinged",
+      "file": "zuckerberg-bagi-linknya-bangsat.jpg",
+      "rel_path": "meme-approved/meme-unhinged/zuckerberg-bagi-linknya-bangsat.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-unhinged/zuckerberg-bagi-linknya-bangsat.jpg",
+      "source_filename": "quotes bagi linknya bangsat.jpg",
+      "sha256": "158a7c649c677206a077743e67b2475e847c2d64d08e0acdc7f9b9d7bba10086",
+      "dhash": "c0c240dad2c9c281",
+      "dimensions": {
+        "height": 468,
+        "width": 736
+      },
+      "max_display": "card",
+      "format_type": "macro_template",
+      "language": "id",
+      "caption_text": "\"Bagi Linknya Bangsat\" -Mark Zuckerberg-",
+      "alt_text": "Laughing portrait of Mark Zuckerberg paired with fake explicit Indonesian quote Bagi Linknya Bangsat",
+      "emotions": [
+        "impatient",
+        "source-request",
+        "roast",
+        "unhinged"
+      ],
+      "use_when": [
+        "demanding missing docs, PR, or repo links in unhinged mode"
+      ],
+      "avoid_when": [
+        "classic mode",
+        "directed at real private individuals"
+      ],
+      "audience": [
+        "id-en",
+        "tech"
+      ],
+      "profanity": "explicit",
+      "political": false,
+      "lifecycle": "evergreen",
+      "origin_checked": true,
+      "origin_notes": "Indonesian fake-quote meme pairing Mark Zuckerberg with explicit profanity; strictly unhinged.",
+      "source": "fake-quote-portrait",
+      "license_status": "editorial_noncommercial",
+      "watermark": null,
+      "date_added": "2026-12-18",
+      "review_after": "2027-03-18"
     }
   ]
 }
