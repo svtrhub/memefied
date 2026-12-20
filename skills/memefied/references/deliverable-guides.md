@@ -44,7 +44,7 @@ A forced meme erodes trust faster than no meme. Density budgets are ceilings, ne
 
 ## 2. Universal Embedding & Anti-Slop Rules
 
-1. **CDN URLs & selector check:** Always query `node scripts/select-meme.mjs` (or Section 6 fallback) and verify `Use:`, `Avoid:` (`avoid_when`), `audience`, and `dimensions`. Embed `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...` URLs only; never embed local paths, Google Drive links, or `[Insert meme]` placeholders, and never repeat the same meme ID or subject in one deliverable.
+1. **CDN URLs & selector check:** Always query `node scripts/select-meme.mjs` (or Section 6 fallback) and verify `Use:`, `Avoid:` (`avoid_when`), `audience`, and `dimensions`. Embed `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...` URLs only; never embed local paths, Google Drive links, or `[Insert meme]` placeholders, and never repeat the same meme ID or subject in one deliverable. On standalone HTML/PDF `<img>` embeds, omit `loading="lazy"` and attach the 1-line native `onerror` fallback to `raw.githubusercontent.com` (use React `onError` in strict-CSP web apps; leave Markdown Section 4.1 `<img>` examples without `onerror`). When working from an existing local file, save the output beside it as `<name>-memefied.<ext>` unless explicitly asked to edit in place, and report the exact output path.
 2. **Respect `max_display`:**
    - `"card"` / `macro_template`: `180 to 260px` wide in docs/PDFs (`320 to 420px` on dedicated reaction slides/web cards) so embedded text stays sharp.
    - `"inline-only"` (`width < 350px`): `120 to 170px` wide as a borderless corner sticker or compact inline beat so it never upscales blurrily.
@@ -95,6 +95,7 @@ Vary placement across a multi-page deliverable instead of centering every meme a
         src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/hamster-sip-sya-catat.jpg"
         alt="Cartoon hamster furiously jotting notes on a small notepad with bold caption SIP SYA CATAT"
         style="width: 210px; height: auto; border-radius: 6px; display: block;"
+        onerror="this.onerror=null;this.src=this.src.replace('https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/','https://raw.githubusercontent.com/svtrhub/memefied/main/')"
       />
     </figure>
   </div>
@@ -105,6 +106,7 @@ Vary placement across a multi-page deliverable instead of centering every meme a
       src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-ingpo-diterima.jpg"
       alt="Blurry tuxedo cat giving an oversized yellow thumbs-up emoji with caption INGPO DITERIMA"
       style="float: right; width: 145px; height: auto; margin: 0 0 0.5rem 1rem; border-radius: 6px;"
+      onerror="this.onerror=null;this.src=this.src.replace('https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/','https://raw.githubusercontent.com/svtrhub/memefied/main/')"
     />
     <p><strong>Checklist H-1:</strong> Pastikan rumus IHK Laspeyres, identitas S = I + NCO, dan kurva AD-AS sudah nempel sebelum tidur.</p>
   </div>
@@ -116,17 +118,17 @@ Vary placement across a multi-page deliverable instead of centering every meme a
 
 ### 4. Landing Pages & Web Apps (React / Next.js / Static HTML)
 - **Best high-ROI slots:** Empty states, 404 pages, non-critical changelog cards, and FAQ asides, while keeping checkout flows, pricing math, legal footers, and accessibility landmarks 100% clear.
-- Copy exact `width` and `height` from `select-meme.mjs` (`dimensions`) alongside `loading="lazy"` and exact `alt_text` to prevent Cumulative Layout Shift (CLS):
+- Copy exact `width` and `height` from `select-meme.mjs` (`dimensions`) and exact `alt_text` to prevent Cumulative Layout Shift (CLS). Omit `loading="lazy"` on standalone HTML articles/reports (`loading="lazy"` is optional only for heavy below-the-fold web apps):
   ```html
   <img
     src="https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/meme-classic/cat-gacor-shaka.jpg"
     alt="Wide-eyed happy tabby cat smiling with a yellow shaka hand emoji in the corner"
     width="360"
     height="337"
-    loading="lazy"
     style="max-width: 100%; height: auto;"
   />
   ```
+  *(In strict-CSP / React web apps, avoid inline HTML `onerror="..."` attributes and use a React `onError` prop that swaps `https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/` to `https://raw.githubusercontent.com/svtrhub/memefied/main/`.)*
 - Keep `--unhinged` memes off public-facing commercial routes unless explicitly requested for an internal or friend-group app.
 
 ### 5. Short-Form Social Posts (X / LinkedIn / Reddit / IG & Threads)
@@ -142,8 +144,9 @@ Vary placement across a multi-page deliverable instead of centering every meme a
 
 ## 5. Post-Render Visual Gate
 
-Verify four checks on rendered output before shipping:
+Verify five checks on rendered output before shipping:
 1. **Zero orphaned reactions:** Inspect every PDF page break to confirm no meme sits alone at the top of a page detached from its setup line.
 2. **Legible sizing:** Confirm embedded caption text in `macro_template` memes reads cleanly at render width and `inline-only` assets are not upscaled blurrily.
 3. **Zero wrapper slop:** Confirm every meme stands bare (no borders, badges, dashed boxes, or explanatory side-captions) and does not echo its own caption in prose.
 4. **Clear layout:** Confirm zero overlap or awkward wrapping against charts, data tables, buttons, and WCAG landmarks.
+5. **Images actually load:** Confirm every embedded `<img>` resolves (`complete && naturalWidth > 0` in browser/headless check or HTTP 200), not stalled on cold CDN cache.

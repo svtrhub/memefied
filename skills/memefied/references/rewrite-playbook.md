@@ -27,6 +27,7 @@ Read and inventory the full source document or component tree before editing a s
    - Document intros, executive summary framing, section transitions, callout/tip titles, FAQ framing, hero subheads, feature blurbs, empty states, 404s, and non-critical changelogs.
 3. **Apply the High-Friction & Sensitive-Context Lock:**
    - Lock checkout flows, payment failures, refunds, security breaches, distressed support, and compliance copy to **Calm Literal Mode** and the **Structured Restraint Format** defined in [voice-and-code-mixing.md](voice-and-code-mixing.md#4-memefied-vs-memefied---unhinged--calm-restraint).
+4. **Local-file output target:** When rebuilding an existing local file, save the output beside it as `<name>-memefied.<ext>` (non-destructive) unless explicitly asked to edit in place, and report the exact output path.
 
 ---
 

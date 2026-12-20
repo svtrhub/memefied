@@ -13,8 +13,8 @@ compatibility: >-
   reading assets/manifest.json directly.
 metadata:
   author: svtrhub
-  version: "1.8.0"
-  snapshot_date: "2026-12-18"
+  version: "1.8.1"
+  snapshot_date: "2026-12-21"
 ---
 
 # Memefied
@@ -71,7 +71,8 @@ Every deliverable is divided into two strict zones. Never blur them:
 2. **Rule of Non-Echo & Held Silence:** Setup prose states the straight fact or tension and never repeats or paraphrases a `macro_template`'s `caption_text`; strip announcing lead-ins (`Mood right now:`, `Accurate representation:`) so white space plus the bare meme land as a held silence. When prose already carries the punchline, pair it with a textless `reaction_frame` or skip the image.
 3. **Cognitive-Load Timing & Sit-It-Out Gate:** Drop memes *after* dense formula chains, exam traps, pain points, section transitions, empty states, or closers; never place a meme *before* introducing a new concept, mid-proof, or between a table/chart and its caption. Treat budgets as ceilings, not quotas (`1–2` in short READMEs/1-pagers, `3–5` in multi-page PDFs/decks with breather pages, `1–3` on landing pages, `0` in high-friction/sensitive copy)—sit the slot out (`0` memes) whenever format, specificity, or license checks fail.
 4. **Bare memes across 3 visual archetypes (Chromium-safe):**
-   - **CDN URLs & zero wrappers:** Embed verified jsDelivr CDN URLs (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`) as bare images (`![](...)` or bare `<img />`) with exact manifest `alt_text` and intrinsic `width`/`height` (for web CLS). Zero dashed boxes, zero `CATEGORY // TAG` pills, zero side-captions, and zero `[Insert meme]` placeholders.
+   - **CDN URLs, fallback & zero wrappers:** Embed verified jsDelivr CDN URLs (`https://cdn.jsdelivr.net/gh/svtrhub/memefied@main/skills/memefied/assets/meme-approved/...`) as bare images (`![](...)` or bare `<img />`) with exact manifest `alt_text` and intrinsic `width`/`height` (for web CLS). On standalone HTML/PDF `<img>` embeds, omit `loading="lazy"` and attach the 1-line `onerror` fallback to `raw.githubusercontent.com` (see [deliverable-guides.md](references/deliverable-guides.md); use React `onError` in strict-CSP web apps). Zero dashed boxes, zero `CATEGORY // TAG` pills, zero side-captions, and zero `[Insert meme]` placeholders.
+   - **Local-file output target:** When the user references an existing local file, save the output beside it as `<name>-memefied.<ext>` (non-destructive) unless explicitly asked to edit in place, and report the exact output path.
    - **Vary visual rhythm:** Alternate between (a) left-aligned **Inline Beat Drop** (`180–260px`), (b) floated **Borderless Corner/Margin Sticker** (`120–170px` for `inline-only` or compact reactions), and (c) **Transition / Curtain-Call Beat** (`200–280px` doc closer or `320–420px` slide divider).
    - **Never orphan a reaction across a page break:** Group the immediately preceding setup line/bullet and bare `<figure>` inside a block-level `.meme-beat` container (`display: block; break-inside: avoid; page-break-inside: avoid; overflow: visible;`) outside flex/grid ancestors so Chromium print layout never detaches a meme onto a new page top. Check `license_status` (`--commercial-safe`) for public commercial use.
 
